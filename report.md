@@ -5,21 +5,21 @@ Houses: Horde 114, Blackwater 117
 
 ## Buy now
 
-1. Mithril Gyro-Shot
-   1. Buy: up to 5883 at 10c or less (cheapest now 8c)
-   2. Sell at: 12c
-   3. Profit: ~2g 18s 63c
-   - History: 72h low 7c | median 13c | high 25c | last 24h (every 3h): 25c, 22c, 13c, 12c, 12c, 12c, 10c, 8c · bounced back 6/8 dips · ~71292 sold/day · normal · 8% relisted · yours sell in ~11h
-2. Holy Candle
+1. Holy Candle
    1. Buy: up to 48 at 12s 86c or less (cheapest now 10s 0c)
    2. Sell at: 14s 90c
    3. Profit: ~1g 99s 21c
    - History: 72h low 5s 0c | median 14s 90c | high 60s 0c | last 24h (every 3h): 15s 0c, 13s 54c, 14s 99c, 14s 99c, 14s 95c, 14s 94c, 14s 66c, 10s 0c · bounced back 6/7 dips · ~530 sold/day · normal · 13% relisted · yours sell in ~13h
+2. Mithril Gyro-Shot
+   1. Buy: up to 5883 at 10c or less (cheapest now 8c)
+   2. Sell at: 12c
+   3. Profit: ~1g 90s 68c
+   - History: 72h low 7c | median 13c | high 25c | last 24h (every 3h): 25c, 22c, 13c, 12c, 12c, 12c, 10c, 8c · bounced back 7/8 dips · ~56691 sold/day · normal · 8% relisted · yours sell in ~12h
 3. Magister's Belt
    1. Buy: up to 1 at 2g 57s 14c or less (cheapest now 2g 0s 0c)
    2. Sell at: 2g 97s 74c
    3. Profit: ~82s 86c
-   - History: 72h low 2g 0s 0c | median 3g 0s 0c | high 23g 0s 0c | last 24h (every 3h): 2g 98s 96c, 3g 15s 0c, 3g 90s 0c, 2g 30s 0c, 2g 99s 98c, 2g 99s 99c, 2g 90s 99c, 2g 0s 0c · bounced back 5/5 dips · ~146 sold/day · fast · 45% relisted · yours sell in ~1h
+   - History: 72h low 2g 0s 0c | median 3g 0s 0c | high 23g 0s 0c | last 24h (every 3h): 2g 98s 96c, 3g 15s 0c, 3g 90s 0c, 2g 30s 0c, 2g 99s 98c, 2g 99s 99c, 2g 90s 99c, 2g 0s 0c · bounced back 5/5 dips · ~142 sold/day · fast · 45% relisted · yours sell in ~1h
 4. Royal Tea
    1. Buy: up to 4 at 2s 45c or less (cheapest now 1s 0c)
    2. Sell at: 2s 84c
@@ -29,12 +29,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 51 at 55c or less (cheapest now 50c)
    2. Sell at: 64c
    3. Profit: ~5s 51c
-   - History: 72h low 18c | median 64c | high 1s 75c | last 24h (every 3h): 68c, 59c, 78c, 1s 49c, 97c, 85c, 65c, 50c · bounced back 9/10 dips · ~3970 sold/day · normal · 23% relisted · yours sell in ~4h
+   - History: 72h low 18c | median 64c | high 1s 75c | last 24h (every 3h): 68c, 59c, 78c, 1s 49c, 97c, 85c, 65c, 50c · bounced back 9/10 dips · ~2744 sold/day · normal · 24% relisted · yours sell in ~6h
 6. Raw Spotted Yellowtail
    1. Buy: up to 31 at 28c or less (cheapest now 25c)
    2. Sell at: 33c
    3. Profit: ~1s 97c
-   - History: 72h low 16c | median 33c | high 99c | last 24h (every 3h): 32c, 35c, 40c, 87c, 67c, 65c, 55c, 25c · bounced back 11/12 dips · ~8956 sold/day · normal · 15% relisted · yours sell in ~0h
+   - History: 72h low 16c | median 33c | high 99c | last 24h (every 3h): 32c, 35c, 40c, 87c, 67c, 65c, 55c, 25c · bounced back 11/12 dips · ~8844 sold/day · normal · 15% relisted · yours sell in ~0h
 7. Burnt Leather Vest
    1. Buy: up to 1 at 1s 70c or less (cheapest now 1s 50c)
    2. Sell at: 1s 97c
@@ -44,9 +44,9 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 19 at 3c or less (cheapest now 3c)
    2. Sell at: 4c
    3. Profit: ~15c
-   - History: 72h low 1c | median 4c | high 36c | last 24h (every 3h): 3c, 5c, 4c, 3c, 3c, 4c, 3c, 3c · bounced back 30/30 dips · ~13886 sold/day · fast · 13% relisted · yours sell in ~0h
+   - History: 72h low 1c | median 4c | high 36c | last 24h (every 3h): 3c, 5c, 4c, 3c, 3c, 4c, 3c, 3c · bounced back 30/30 dips · ~12985 sold/day · fast · 13% relisted · yours sell in ~0h
 
-Total: 11g 99s 30c spent, ~5g 15s 49c profit.
+Total: 11g 99s 30c spent, ~4g 87s 54c profit.
 
 ## Your holdings
 
@@ -76,10 +76,10 @@ Total: 11g 99s 30c spent, ~5g 15s 49c profit.
 - Craftsman's Writ: Gordok Ogre Suit: 40s 0c vs usual ~61c
 - Potion of Venomous Blood: 9g 69s 69c vs usual ~33s 0c
 - Libram of Tenacity: 99s 0c vs usual ~3s 44c
-- Charger's Bindings: 8s 99c vs usual ~35c
 - Pattern: Colorful Kilt: 94s 50c vs usual ~3s 80c
 - Plans: Dark Iron Plate: 9g 0s 0c vs usual ~40s 0c
 - Pattern: Trapper's Leather Helm: 2g 95s 0c vs usual ~13s 86c
+- Sharpened Letter Opener: 10s 0c vs usual ~48c
 
 ## Blackwater (buy on Horde, sell at a neutral AH, 15% cut)
 
