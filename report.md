@@ -9,12 +9,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 94 at 6s 90c or less (cheapest now 4s 0c)
    2. Sell at: 7s 99c
    3. Profit: ~2g 35s 48c
-   - History: 72h low 3s 75c | median 9s 82c | high 54s 99c | last 24h (every 3h): 11s 50c, 11s 98c, 10s 69c, 9s 89c, 9s 10c, 6s 50c, 6s 75c, 4s 0c · bounced back 4/4 dips · ~740 sold/day · normal · 38% relisted · yours sell in ~12h
+   - History: 72h low 3s 75c | median 9s 82c | high 54s 99c | last 24h (every 3h): 11s 50c, 11s 98c, 10s 69c, 9s 89c, 9s 10c, 6s 50c, 6s 75c, 4s 0c · bounced back 4/4 dips · ~699 sold/day · normal · 38% relisted · yours sell in ~12h
 2. Earthen Silk Shoulders
    1. Buy: up to 3 at 1g 3s 63c or less (cheapest now 50s 0c)
    2. Sell at: 1g 20s 0c
    3. Profit: ~1g 92s 0c
-   - History: 72h low 49s 99c | median 1g 20s 0c | high 1g 49s 99c | last 24h (every 3h): 1g 49s 99c, 1g 49s 99c, 1g 49s 99c, 1g 49s 0c, 1g 40s 99c, 50s 0c, 49s 99c, 50s 0c · bounced back 3/3 dips · ~16 sold/day · fast · 40% relisted · yours sell in ~8h
+   - History: 72h low 49s 99c | median 1g 20s 0c | high 1g 49s 99c | last 24h (every 3h): 1g 49s 99c, 1g 49s 99c, 1g 49s 99c, 1g 49s 0c, 1g 40s 99c, 50s 0c, 49s 99c, 50s 0c · bounced back 3/3 dips · ~12 sold/day · fast · 42% relisted · yours sell in ~10h
 3. Goblin Screwdriver
    1. Buy: up to 2 at 2g 59s 9c or less (cheapest now 2g 0s 50c)
    2. Sell at: 3g 0s 0c
@@ -34,17 +34,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 3 at 16s 40c or less (cheapest now 90c)
    2. Sell at: 19s 0c
    3. Profit: ~51s 45c
-   - History: 72h low 90c | median 19s 0c | high 5g 9s 99c | last 24h (every 3h): 5g 9s 99c, 19s 99c, 19s 99c, 22s 99c, 19s 3c, 3g 3s 3c, 25s 0c, 90c · bounced back 6/6 dips · ~15 sold/day · normal · 38% relisted · yours sell in ~10h
+   - History: 72h low 90c | median 19s 0c | high 5g 9s 99c | last 24h (every 3h): 5g 9s 99c, 19s 99c, 19s 99c, 22s 99c, 19s 3c, 3g 3s 3c, 25s 0c, 90c · bounced back 6/6 dips · ~15 sold/day · normal · 37% relisted · yours sell in ~10h
 7. Tough Jerky
    1. Buy: up to 104 at 1c or less (cheapest now 1c)
    2. Sell at: 2c
    3. Profit: ~94c
-   - History: 72h low 1c | median 2c | high 30c | last 24h (every 3h): 1c, 2c, 2c, 2c, 9c, 3c, 1c, 1c · bounced back 15/15 dips · ~586 sold/day · normal · 16% relisted · yours sell in ~4h
+   - History: 72h low 1c | median 2c | high 30c | last 24h (every 3h): 1c, 2c, 2c, 2c, 9c, 3c, 1c, 1c · bounced back 15/15 dips · ~586 sold/day · normal · 15% relisted · yours sell in ~4h
 8. Raw Rockscale Cod
    1. Buy: up to 25 at 4c or less (cheapest now 4c)
    2. Sell at: 5c
    3. Profit: ~19c
-   - History: 72h low 4c | median 5c | high 1s 19c | last 24h (every 3h): 10c, 5c, 4c, 4c, 4c, 5c, 5c, 4c · bounced back 24/24 dips · ~14290 sold/day · fast · 14% relisted · yours sell in ~0h
+   - History: 72h low 4c | median 5c | high 1s 19c | last 24h (every 3h): 10c, 5c, 4c, 4c, 4c, 5c, 5c, 4c · bounced back 24/24 dips · ~14236 sold/day · fast · 14% relisted · yours sell in ~0h
 
 Total: 11g 99s 52c spent, ~7g 69s 21c profit.
 
@@ -90,8 +90,8 @@ Total: 11g 99s 52c spent, ~7g 69s 21c profit.
 - Star Wood: now 17s 0c · flags no-recovery
 - Pattern: Blue Suede Shoes: now 1g 55s 0c · flags falling-24h, no-recovery, sticky
 - Pattern: Brightcloth Cloak: now 1g 11s 11c · flags falling-24h, no-recovery
-- Pattern: Blue Suede Hat: now 1g 25s 0c · flags falling-24h, no-recovery, sticky
 - Decoded Twilight Text: now 66s 0c · flags falling-24h, no-recovery, sticky
 - Cloudy Skyforged Wristguards: now 30s 0c · flags no-recovery, sticky
+- Blackmaw Pouch: now 40s 0c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
