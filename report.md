@@ -9,7 +9,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 48 at 12s 66c or less (cheapest now 10s 0c)
    2. Sell at: 14s 66c
    3. Profit: ~1g 88s 50c
-   - History: 72h low 5s 97c | median 14s 66c | high 30s 0c | last 24h (every 3h): 14s 99c, 14s 95c, 14s 95c, 14s 95c, 14s 65c, 10s 0c, 10s 0c, 10s 0c · bounced back 4/5 dips · ~552 sold/day · fast · 13% relisted · yours sell in ~10h
+   - History: 72h low 5s 97c | median 14s 66c | high 30s 0c | last 24h (every 3h): 14s 99c, 14s 95c, 14s 95c, 14s 95c, 14s 65c, 10s 0c, 10s 0c, 10s 0c · bounced back 4/5 dips · ~532 sold/day · fast · 12% relisted · yours sell in ~11h
 2. Formula: Enchant Chest - Lesser Intellect
    1. Buy: up to 3 at 1g 72s 71c or less (cheapest now 1g 30s 0c)
    2. Sell at: 1g 99s 99c
@@ -19,17 +19,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 162 at 69c or less (cheapest now 22c)
    2. Sell at: 80c
    3. Profit: ~87s 48c
-   - History: 72h low 22c | median 80c | high 1s 22c | last 24h (every 3h): 80c, 79c, 1s 22c, 90c, 44c, 75c, 1s 0c, 22c · bounced back 20/21 dips · ~2032 sold/day · fast · 20% relisted · yours sell in ~2h
+   - History: 72h low 22c | median 80c | high 1s 22c | last 24h (every 3h): 80c, 79c, 1s 22c, 90c, 44c, 75c, 1s 0c, 22c · bounced back 20/21 dips · ~2016 sold/day · fast · 19% relisted · yours sell in ~2h
 4. item 286745
    1. Buy: up to 1 at 3g 28s 47c or less (cheapest now 2g 89s 99c)
    2. Sell at: 3g 80s 34c
    3. Profit: ~71s 33c
-   - History: 72h low 1g 2s 98c | median 3g 80s 34c | high 97g 0s 0c | last 24h (every 3h): 1g 99s 98c, 97g 0s 0c, 97g 0s 0c, 97g 0s 0c, 4g 1s 0c, 4g 49s 0c, 2g 99s 99c, 2g 89s 99c · bounced back 5/7 dips · ~13 sold/day · normal · 40% relisted · yours sell in ~6h
+   - History: 72h low 1g 2s 98c | median 3g 80s 34c | high 97g 0s 0c | last 24h (every 3h): 1g 99s 98c, 97g 0s 0c, 97g 0s 0c, 97g 0s 0c, 4g 1s 0c, 4g 49s 0c, 2g 99s 99c, 2g 89s 99c · bounced back 5/7 dips · ~12 sold/day · normal · 40% relisted · yours sell in ~6h
 5. Embossed Leather Boots
    1. Buy: up to 1 at 2s 37c or less (cheapest now 2s 0c)
    2. Sell at: 2s 74c
    3. Profit: ~61c
-   - History: 72h low 2s 0c | median 2s 74c | high 10s 25c | last 24h (every 3h): 3s 99c, 3s 0c, 3s 20c, 3s 15c, 3s 19c, 3s 14c, 2s 50c, 2s 0c · bounced back 2/2 dips · ~144 sold/day · normal · 48% relisted · yours sell in ~0h
+   - History: 72h low 2s 0c | median 2s 74c | high 10s 25c | last 24h (every 3h): 3s 99c, 3s 0c, 3s 20c, 3s 15c, 3s 19c, 3s 14c, 2s 50c, 2s 0c · bounced back 2/2 dips · ~122 sold/day · normal · 49% relisted · yours sell in ~0h
 
 Total: 11g 98s 61c spent, ~5g 26s 90c profit.
 
@@ -51,7 +51,7 @@ Total: 11g 98s 61c spent, ~5g 26s 90c profit.
 - Formula: Enchant Cloak - Superior Defense: now 20g 0s 0c, buy at 21g 59s 8c or less · 72h low 15g 89s 99c | median 25g 0s 0c | high 75g 0s 0c | last 24h (every 3h): 34g 99s 99c, 34g 99s 99c, 34g 99s 99c, 29g 99s 99c, 29g 99s 99c, 25g 0s 0c, 17g 99s 99c, 20g 0s 0c
 - The Butcher: now 5g 0s 0c, buy at 5g 9s 52c or less · 72h low 4g 0s 0c | median 5g 89s 98c | high 9g 50s 0c | last 24h (every 3h): 4g 80s 90c, 4g 99s 98c, 5g 99s 98c, 5g 89s 98c, 7g 50s 0c, 6g 99s 0c, 5g 0s 0c, 5g 0s 0c
 - Magician's Mantle: now 2g 50s 0c, buy at 2g 49s 59c or less · 72h low 1g 95s 0c | median 2g 89s 50c | high 9g 74s 0c | last 24h (every 3h): 2g 89s 50c, 2g 70s 50c, 2g 80s 50c, 2g 90s 0c, 2g 90s 0c, 2g 90s 0c, 2g 89s 0c, 2g 50s 0c
-- Pattern: Wicked Leather Pants: now 80s 0c, buy at 79s 45c or less · 72h low 69s 69c | median 92s 0c | high 3g 69s 99c | last 24h (every 3h): 94s 0c, 93s 0c, 92s 0c, 92s 0c, 92s 0c, 74s 0c, 92s 0c, 80s 0c
+- Raw Winter Squid: now 3s 4c, buy at 3s 1c or less · 72h low 1s 35c | median 3s 50c | high 18s 80c | last 24h (every 3h): 5s 59c, 4s 0c, 3s 90c, 3s 74c, 3s 25c, 7s 74c, 3s 32c, 3s 4c
 
 ## High now (sell if you hold)
 
