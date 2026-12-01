@@ -9,37 +9,37 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 3107 at 19c or less (cheapest now 15c)
    2. Sell at: 23c
    3. Profit: ~1g 98s 95c
-   - History: 72h low 13c | median 23c | high 98c | last 24h (every 3h): 26c, 98c, 40c, 13c, 57c, 39c, 35c, 15c · bounced back 15/15 dips · ~25180 sold/day · normal · 16% relisted · yours sell in ~6h
+   - History: 72h low 13c | median 23c | high 98c | last 24h (every 3h): 26c, 98c, 40c, 13c, 57c, 39c, 35c, 15c · bounced back 15/15 dips · ~25180 sold/day · normal · 15% relisted · yours sell in ~6h
 2. Sparkleshell Mantle
    1. Buy: up to 3 at 1g 60s 7c or less (cheapest now 1g 26s 66c)
    2. Sell at: 1g 85s 35c
    3. Profit: ~1g 48s 27c
-   - History: 72h low 1g 0s 0c | median 1g 90s 0c | high 15g 44s 98c | last 24h (every 3h): 1g 80s 0c, 1g 92s 85c, 1g 89s 85c, 1g 79s 99c, 1g 89s 85c, 1g 92s 85c, 1g 20s 33c, 1g 26s 66c · bounced back 9/13 dips · ~22 sold/day · normal · 50% relisted · yours sell in ~9h
+   - History: 72h low 1g 0s 0c | median 1g 90s 0c | high 15g 44s 98c | last 24h (every 3h): 1g 80s 0c, 1g 92s 85c, 1g 89s 85c, 1g 79s 99c, 1g 89s 85c, 1g 92s 85c, 1g 20s 33c, 1g 26s 66c · bounced back 9/13 dips · ~22 sold/day · normal · 49% relisted · yours sell in ~9h
 3. Glorious Bindings
    1. Buy: up to 3 at 1g 32s 99c or less (cheapest now 1g 0s 0c)
    2. Sell at: 1g 53s 99c
    3. Profit: ~1g 38s 87c
-   - History: 72h low 99s 99c | median 1g 53s 99c | high 2g 99s 99c | last 24h (every 3h): 1g 0s 0c, 2g 33s 99c, 2g 30s 0c, 2g 30s 0c, 2g 30s 0c, 2g 30s 0c, 1g 0s 0c, 1g 0s 0c · bounced back 7/7 dips · ~12 sold/day · normal · 49% relisted · yours sell in ~10h
+   - History: 72h low 99s 99c | median 1g 53s 99c | high 2g 99s 99c | last 24h (every 3h): 1g 0s 0c, 2g 33s 99c, 2g 30s 0c, 2g 30s 0c, 2g 30s 0c, 2g 30s 0c, 1g 0s 0c, 1g 0s 0c · bounced back 7/7 dips · ~12 sold/day · normal · 48% relisted · yours sell in ~10h
 4. Copper Shortsword
    1. Buy: up to 11 at 3s 1c or less (cheapest now 2s 75c)
    2. Sell at: 3s 50c
    3. Profit: ~4s 81c
-   - History: 72h low 2s 0c | median 3s 50c | high 4s 0c | last 24h (every 3h): 3s 50c, 3s 0c, 3s 50c, 3s 50c, 3s 50c, 3s 50c, 3s 50c, 2s 75c · bounced back 9/9 dips · ~47 sold/day · fast · 24% relisted · yours sell in ~10h
+   - History: 72h low 2s 0c | median 3s 50c | high 4s 0c | last 24h (every 3h): 3s 50c, 3s 0c, 3s 50c, 3s 50c, 3s 50c, 3s 50c, 3s 50c, 2s 75c · bounced back 9/9 dips · ~47 sold/day · fast · 23% relisted · yours sell in ~10h
 5. Mystery Meat
    1. Buy: up to 3 at 2s 37c or less (cheapest now 2s 0c)
    2. Sell at: 2s 76c
    3. Profit: ~1s 85c
-   - History: 72h low 1s 61c | median 2s 76c | high 5s 99c | last 24h (every 3h): 2s 20c, 2s 87c, 2s 89c, 3s 8c, 2s 99c, 1s 75c, 2s 90c, 2s 0c · bounced back 25/25 dips · ~9788 sold/day · fast · 25% relisted · yours sell in ~0h
+   - History: 72h low 1s 61c | median 2s 76c | high 5s 99c | last 24h (every 3h): 2s 20c, 2s 87c, 2s 89c, 3s 8c, 2s 99c, 1s 75c, 2s 90c, 2s 0c · bounced back 25/25 dips · ~8496 sold/day · fast · 26% relisted · yours sell in ~0h
 6. Scroll: CHAP BALK WELLES
    1. Buy: up to 6 at 23c or less (cheapest now 22c)
    2. Sell at: 27c
    3. Profit: ~22c
-   - History: 72h low 15c | median 28c | high 45c | last 24h (every 3h): 31c, 35c, 22c, 24c, 27c, 31c, 25c, 22c · bounced back 15/15 dips · ~305 sold/day · fast · 36% relisted · yours sell in ~2h
+   - History: 72h low 15c | median 28c | high 45c | last 24h (every 3h): 31c, 35c, 22c, 24c, 27c, 31c, 25c, 22c · bounced back 15/15 dips · ~305 sold/day · fast · 35% relisted · yours sell in ~2h
 7. Strider Meat
    1. Buy: up to 4 at 20c or less (cheapest now 20c)
    2. Sell at: 24c
    3. Profit: ~9c
-   - History: 72h low 11c | median 25c | high 3s 44c | last 24h (every 3h): 15c, 22c, 22c, 15c, 25c, 28c, 25c, 20c · bounced back 36/36 dips · ~4620 sold/day · fast · 25% relisted · yours sell in ~0h
+   - History: 72h low 11c | median 25c | high 3s 44c | last 24h (every 3h): 15c, 22c, 22c, 15c, 25c, 28c, 25c, 20c · bounced back 36/36 dips · ~4256 sold/day · fast · 25% relisted · yours sell in ~0h
 
 Total: 11g 99s 74c spent, ~4g 93s 6c profit.
 
@@ -87,6 +87,6 @@ Total: 11g 99s 74c spent, ~4g 93s 6c profit.
 - Goblin Mortar: now 1g 74s 97c · flags no-recovery, sticky
 - Schematic: Thorium Shells: now 1g 20s 99c · flags falling-24h, no-recovery, sticky
 - Schematic: Hyper-Radiant Flame Reflector: now 2g 30s 97c · flags no-recovery, sticky
-- Flagon of Dwarven Honeymead: now 6s 0c · flags no-recovery
+- Junglevine Wine: now 8s 0c · flags falling-24h, no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
