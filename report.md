@@ -14,22 +14,22 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 2695 at 20c or less (cheapest now 17c)
    2. Sell at: 24c
    3. Profit: ~1g 34s 63c
-   - History: 72h low 13c | median 24c | high 98c | last 24h (every 3h): 36c, 34c, 32c, 24c, 19c, 20c, 18c, 17c · bounced back 18/18 dips · ~40402 sold/day · fast · 9% relisted · yours sell in ~2h
+   - History: 72h low 13c | median 24c | high 98c | last 24h (every 3h): 36c, 34c, 32c, 24c, 19c, 20c, 18c, 17c · bounced back 18/18 dips · ~39440 sold/day · fast · 9% relisted · yours sell in ~2h
 3. Sentry's Headdress
    1. Buy: up to 2 at 82s 4c or less (cheapest now 30s 0c)
    2. Sell at: 95s 0c
    3. Profit: ~1g 20s 50c
-   - History: 72h low 30s 0c | median 95s 0c | high 2g 0s 0c | last 24h (every 3h): 99s 0c, 95s 0c, 90s 0c, 90s 0c, 1g 70s 0c, 1g 50s 0c, 66s 66c, 30s 0c · bounced back 13/14 dips · ~26 sold/day · fast · 44% relisted · yours sell in ~5h
+   - History: 72h low 30s 0c | median 95s 0c | high 2g 0s 0c | last 24h (every 3h): 99s 0c, 95s 0c, 90s 0c, 90s 0c, 1g 70s 0c, 1g 50s 0c, 66s 66c, 30s 0c · bounced back 13/14 dips · ~26 sold/day · fast · 43% relisted · yours sell in ~5h
 4. Peacebloom
    1. Buy: up to 586 at 60c or less (cheapest now 45c)
    2. Sell at: 70c
    3. Profit: ~1g 19s 31c
-   - History: 72h low 45c | median 70c | high 1s 39c | last 24h (every 3h): 70c, 50c, 74c, 80c, 74c, 74c, 70c, 45c · bounced back 22/23 dips · ~12732 sold/day · fast · 17% relisted · yours sell in ~1h
+   - History: 72h low 45c | median 70c | high 1s 39c | last 24h (every 3h): 70c, 50c, 74c, 80c, 74c, 74c, 70c, 45c · bounced back 22/23 dips · ~12284 sold/day · fast · 17% relisted · yours sell in ~1h
 5. Rune of Portals
    1. Buy: up to 1 at 15s 54c or less (cheapest now 10s 0c)
    2. Sell at: 18s 0c
    3. Profit: ~7s 10c
-   - History: 72h low 10s 0c | median 18s 0c | high 30s 0c | last 24h (every 3h): 24s 99c, 20s 0c, 22s 90c, 22s 44c, 20s 0c, 20s 0c, 19s 95c, 10s 0c · bounced back 3/3 dips · ~131 sold/day · normal · 19% relisted · yours sell in ~0h
+   - History: 72h low 10s 0c | median 18s 0c | high 30s 0c | last 24h (every 3h): 24s 99c, 20s 0c, 22s 90c, 22s 44c, 20s 0c, 20s 0c, 19s 95c, 10s 0c · bounced back 3/3 dips · ~116 sold/day · normal · 20% relisted · yours sell in ~0h
 6. Melon Juice
    1. Buy: up to 3 at 67c or less (cheapest now 60c)
    2. Sell at: 78c
@@ -82,6 +82,6 @@ Total: 11g 99s 21c spent, ~5g 43s 48c profit.
 - Craftsman's Writ: Inlaid Mithril Cylinder: now 9s 99c · flags falling-24h, no-recovery, sticky
 - Pattern: Brightcloth Cloak: now 99s 99c · flags sticky
 - Band of the Hierophant: now 3g 0s 0c · flags falling-24h, no-recovery
-- Blush Ember Ring: now 1g 30s 99c · flags no-recovery
+- item 287012: now 3g 25s 0c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
