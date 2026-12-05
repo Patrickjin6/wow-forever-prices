@@ -9,7 +9,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 99 at 7s 77c or less (cheapest now 4s 44c)
    2. Sell at: 9s 0c
    3. Profit: ~3g 95s 51c
-   - History: 72h low 1s 56c | median 9s 0c | high 28s 90c | last 24h (every 3h): 24s 0c, 16s 53c, 5s 41c, 14s 50c, 15s 99c, 12s 9c, 7s 75c, 4s 44c · bounced back 15/16 dips · ~910 sold/day · normal · 31% relisted · yours sell in ~6h
+   - History: 72h low 1s 56c | median 9s 0c | high 28s 90c | last 24h (every 3h): 24s 0c, 16s 53c, 5s 41c, 14s 50c, 15s 99c, 12s 9c, 7s 75c, 4s 44c · bounced back 15/16 dips · ~910 sold/day · normal · 28% relisted · yours sell in ~6h
 2. Lower Map Fragment
    1. Buy: up to 13 at 29s 36c or less (cheapest now 19s 60c)
    2. Sell at: 34s 0c
@@ -19,7 +19,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 4 at 1g 29s 54c or less (cheapest now 1g 11s 85c)
    2. Sell at: 1g 50s 0c
    3. Profit: ~1g 22s 60c
-   - History: 72h low 90s 0c | median 1g 50s 0c | high 2g 0s 0c | last 24h (every 3h): 90s 0c, 1g 95s 0c, 2g 0s 0c, 1g 90s 0c, 1g 70s 90c, 1g 88s 90c, 1g 88s 90c, 1g 11s 85c · bounced back 3/3 dips · ~18 sold/day · normal · 40% relisted · yours sell in ~5h
+   - History: 72h low 90s 0c | median 1g 50s 0c | high 2g 0s 0c | last 24h (every 3h): 90s 0c, 1g 95s 0c, 2g 0s 0c, 1g 90s 0c, 1g 70s 90c, 1g 88s 90c, 1g 88s 90c, 1g 11s 85c · bounced back 3/3 dips · ~18 sold/day · normal · 39% relisted · yours sell in ~5h
 4. Recipe: Minor Spellblasting Potion
    1. Buy: up to 1 at 60s 45c or less (cheapest now 20s 0c)
    2. Sell at: 70s 0c
@@ -39,7 +39,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 10 at 1s 71c or less (cheapest now 1s 48c)
    2. Sell at: 1s 98c
    3. Profit: ~4s 2c
-   - History: 72h low 1s 48c | median 2s 0c | high 2s 14c | last 24h (every 3h): 2s 8c, 2s 3c, 1s 90c, 1s 99c, 1s 98c, 1s 98c, 1s 90c, 1s 48c · bounced back 3/4 dips · ~59 sold/day · normal · 39% relisted · yours sell in ~5h
+   - History: 72h low 1s 48c | median 2s 0c | high 2s 14c | last 24h (every 3h): 2s 8c, 2s 3c, 1s 90c, 1s 99c, 1s 98c, 1s 98c, 1s 90c, 1s 48c · bounced back 3/4 dips · ~59 sold/day · normal · 38% relisted · yours sell in ~5h
 8. Tough Jerky
    1. Buy: up to 27 at 1c or less (cheapest now 1c)
    2. Sell at: 2c
@@ -90,7 +90,7 @@ Total: 11g 99s 75c spent, ~7g 51s 89c profit.
 - Libram of Constitution: now 1g 0s 0c · flags falling-24h, no-recovery, sticky
 - Pattern: Brightcloth Cloak: now 1g 0s 0c · flags falling-24h, no-recovery, sticky
 - Magefist Gloves: now 80s 98c · flags sticky
-- Craftsman's Writ: Herbalist's Gloves: now 30s 65c · flags falling-24h, no-recovery, sticky
+- Craftsman's Writ: Herbalist's Gloves: now 30s 65c · flags falling-24h, glut, no-recovery, sticky
 - Umbral Crystal: now 1g 49s 0c · flags falling-24h, no-recovery, sticky
 - Pitchblende: now 7s 99c · flags no-recovery
 
