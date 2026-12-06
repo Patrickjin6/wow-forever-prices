@@ -9,7 +9,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 423 at 1s 48c or less (cheapest now 1s 11c)
    2. Sell at: 1s 72c
    3. Profit: ~2g 10s 25c
-   - History: 72h low 1s 11c | median 1s 74c | high 2s 0c | last 24h (every 3h): 1s 98c, 1s 90c, 1s 92c, 1s 70c, 1s 70c, 1s 91c, 1s 60c, 1s 11c · bounced back 12/12 dips · ~25831 sold/day · fast · 21% relisted · yours sell in ~5h
+   - History: 72h low 1s 11c | median 1s 74c | high 2s 0c | last 24h (every 3h): 1s 98c, 1s 90c, 1s 92c, 1s 70c, 1s 70c, 1s 91c, 1s 60c, 1s 11c · bounced back 12/12 dips · ~25104 sold/day · fast · 20% relisted · yours sell in ~5h
 2. Recipe: Minor Mageblood Elixir
    1. Buy: up to 1 at 4g 23s 18c or less (cheapest now 2g 89s 99c)
    2. Sell at: 4g 90s 0c
@@ -19,27 +19,27 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 4 at 1g 26s 7c or less (cheapest now 1g 0s 0c)
    2. Sell at: 1g 45s 98c
    3. Profit: ~1g 39s 72c
-   - History: 72h low 1g 0s 0c | median 1g 48s 0c | high 2g 60s 0c | last 24h (every 3h): 1g 99s 0c, 1g 50s 0c, 1g 85s 0c, 1g 84s 49c, 1g 80s 50c, 1g 33s 1c, 1g 0s 0c, 1g 0s 0c · bounced back 11/11 dips · ~38 sold/day · normal · 43% relisted · yours sell in ~9h
+   - History: 72h low 1g 0s 0c | median 1g 48s 0c | high 2g 60s 0c | last 24h (every 3h): 1g 99s 0c, 1g 50s 0c, 1g 85s 0c, 1g 84s 49c, 1g 80s 50c, 1g 33s 1c, 1g 0s 0c, 1g 0s 0c · bounced back 11/11 dips · ~38 sold/day · normal · 42% relisted · yours sell in ~9h
 4. Runecloth
    1. Buy: up to 1 at 4s 23c or less (cheapest now 1s 35c)
    2. Sell at: 4s 90c
    3. Profit: ~3s 30c
-   - History: 72h low 23c | median 4s 94c | high 5s 67c | last 24h (every 3h): 4s 95c, 5s 4c, 5s 0c, 1s 35c, 4s 80c, 4s 35c, 4s 85c, 1s 35c · bounced back 17/17 dips · ~70058 sold/day · fast · 19% relisted · yours sell in ~0h
+   - History: 72h low 23c | median 4s 94c | high 5s 67c | last 24h (every 3h): 4s 95c, 5s 4c, 5s 0c, 1s 35c, 4s 80c, 4s 35c, 4s 85c, 1s 35c · bounced back 17/17 dips · ~66832 sold/day · fast · 20% relisted · yours sell in ~0h
 5. Waylaid Crate: Journeyman Ore
    1. Buy: up to 8 at 41c or less (cheapest now 22c)
    2. Sell at: 48c
    3. Profit: ~1s 85c
-   - History: 72h low 11c | median 53c | high 4s 50c | last 24h (every 3h): 30c, 50c, 1s 75c, 50c, 39c, 72c, 37c, 22c · bounced back 18/18 dips · ~1985 sold/day · normal · 29% relisted · yours sell in ~0h
+   - History: 72h low 11c | median 53c | high 4s 50c | last 24h (every 3h): 30c, 50c, 1s 75c, 50c, 39c, 72c, 37c, 22c · bounced back 18/18 dips · ~1862 sold/day · normal · 29% relisted · yours sell in ~0h
 6. Elixir of Minor Force
    1. Buy: up to 47 at 25c or less (cheapest now 25c)
    2. Sell at: 30c
    3. Profit: ~1s 64c
-   - History: 72h low 25c | median 30c | high 4s 0c | last 24h (every 3h): 1s 95c, 77c, 48c, 40c, 34c, 29c, 27c, 25c · bounced back 12/12 dips · ~870 sold/day · normal · 20% relisted · yours sell in ~7h
+   - History: 72h low 25c | median 30c | high 4s 0c | last 24h (every 3h): 1s 95c, 77c, 48c, 40c, 34c, 29c, 27c, 25c · bounced back 12/12 dips · ~802 sold/day · normal · 20% relisted · yours sell in ~8h
 7. Raw Longjaw Mud Snapper
    1. Buy: up to 39 at 3c or less (cheapest now 3c)
    2. Sell at: 4c
    3. Profit: ~31c
-   - History: 72h low 2c | median 4c | high 80c | last 24h (every 3h): 4c, 3c, 2c, 2c, 3c, 80c, 5c, 3c · bounced back 32/32 dips · ~20497 sold/day · normal · 6% relisted · yours sell in ~0h
+   - History: 72h low 2c | median 4c | high 80c | last 24h (every 3h): 4c, 3c, 2c, 2c, 3c, 80c, 5c, 3c · bounced back 32/32 dips · ~20464 sold/day · normal · 6% relisted · yours sell in ~0h
 
 Total: 11g 99s 94c spent, ~5g 32s 60c profit.
 
