@@ -29,7 +29,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 7 at 14s 85c or less (cheapest now 13s 0c)
    2. Sell at: 17s 20c
    3. Profit: ~23s 38c
-   - History: 72h low 5s 0c | median 17s 99c | high 28s 95c | last 24h (every 3h): 18s 0c, 11s 27c, 17s 20c, 14s 98c, 18s 0c, 18s 0c, 17s 79c, 13s 0c · bounced back 6/8 dips · ~219 sold/day · fast · 34% relisted · yours sell in ~1h
+   - History: 72h low 5s 0c | median 17s 99c | high 28s 95c | last 24h (every 3h): 18s 0c, 11s 27c, 17s 20c, 14s 98c, 18s 0c, 18s 0c, 17s 79c, 13s 0c · bounced back 6/8 dips · ~198 sold/day · fast · 35% relisted · yours sell in ~1h
 6. Patchwork Shoes
    1. Buy: up to 7 at 64c or less (cheapest now 50c)
    2. Sell at: 75c
@@ -87,6 +87,6 @@ Total: 11g 99s 54c spent, ~4g 61s 1c profit.
 - Craftsman's Writ: Mithril Frag Bomb: now 49s 44c · flags sticky
 - Twilight Lexicon - Chapter 2: now 45s 0c · flags falling-24h, no-recovery, sticky
 - Craftsman's Writ: Swift Boots: now 15s 0c · flags falling-24h, no-recovery, sticky
-- Cindercloth Boots: now 1g 15s 0c · flags falling-24h, no-recovery, sticky
+- Major Mender's Potion: now 1g 33s 96c · flags no-recovery, sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
