@@ -14,22 +14,22 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 25 at 21s 50c or less (cheapest now 19s 0c)
    2. Sell at: 24s 90c
    3. Profit: ~1g 16s 38c
-   - History: 72h low 18s 89c | median 25s 47c | high 52s 99c | last 24h (every 3h): 22s 43c, 24s 80c, 28s 0c, 25s 89c, 25s 16c, 27s 0c, 23s 0c, 19s 0c · bounced back 11/14 dips · ~9310 sold/day · fast · 26% relisted · yours sell in ~4h
+   - History: 72h low 18s 89c | median 25s 47c | high 52s 99c | last 24h (every 3h): 22s 43c, 24s 80c, 28s 0c, 25s 89c, 25s 16c, 27s 0c, 23s 0c, 19s 0c · bounced back 11/14 dips · ~8960 sold/day · fast · 26% relisted · yours sell in ~4h
 3. item 283361
    1. Buy: up to 5 at 31s 28c or less (cheapest now 25s 46c)
    2. Sell at: 36s 23c
    3. Profit: ~42s 70c
    - History: 72h low 12s 0c | median 36s 23c | high 10g 0s 0c | last 24h (every 3h): 24s 0c, 45s 0c, 45s 0c, 45s 0c, 33s 23c, 20s 0c, 15s 50c, 25s 46c · bounced back 8/9 dips · ~20 sold/day · normal · 37% relisted · yours sell in ~12h
-4. Copper Claymore
-   1. Buy: up to 4 at 13s 6c or less (cheapest now 4s 0c)
-   2. Sell at: 15s 13c
-   3. Profit: ~41s 49c
-   - History: 72h low 4s 0c | median 15s 13c | high 20s 0c | last 24h (every 3h): 19s 0c, 17s 99c, 19s 0c, 17s 99c, 18s 0c, 4s 0c · bounced back 6/6 dips · ~17 sold/day · fast · 28% relisted · yours sell in ~6h
-5. Guardsman Belt
+4. Guardsman Belt
    1. Buy: up to 3 at 30s 21c or less (cheapest now 20s 99c)
    2. Sell at: 34s 99c
    3. Profit: ~36s 75c
    - History: 72h low 9s 0c | median 35s 0c | high 37s 50c | last 24h (every 3h): 34s 0c, 30s 0c, 35s 0c, 35s 0c, 30s 0c, 35s 0c, 20s 99c, 20s 99c · bounced back 9/10 dips · ~14 sold/day · normal · 31% relisted · yours sell in ~10h
+5. Copper Claymore
+   1. Buy: up to 3 at 13s 6c or less (cheapest now 4s 0c)
+   2. Sell at: 15s 13c
+   3. Profit: ~31s 12c
+   - History: 72h low 4s 0c | median 15s 13c | high 20s 0c | last 24h (every 3h): 19s 0c, 17s 99c, 19s 0c, 17s 99c, 18s 0c, 4s 0c · bounced back 6/6 dips · ~15 sold/day · fast · 29% relisted · yours sell in ~6h
 6. item 263016
    1. Buy: up to 3 at 18s 56c or less (cheapest now 10s 50c)
    2. Sell at: 21s 50c
@@ -39,14 +39,19 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 4 at 1s 49c or less (cheapest now 1s 10c)
    2. Sell at: 1s 73c
    3. Profit: ~2s 7c
-   - History: 72h low 1s 0c | median 1s 80c | high 2s 90c | last 24h (every 3h): 2s 80c, 2s 80c, 1s 99c, 1s 99c, 1s 80c, 1s 19c, 1s 20c, 1s 10c · bounced back 7/8 dips · ~40 sold/day · normal · 44% relisted · yours sell in ~3h
-8. First Aid Kit
-   1. Buy: up to 1 at 46c or less (cheapest now 45c)
-   2. Sell at: 54c
-   3. Profit: ~6c
-   - History: 72h low 24c | median 54c | high 1s 42c | last 24h (every 3h): 1s 15c, 99c, 1s 4c, 1s 0c, 1s 0c, 88c, 59c, 45c · bounced back 5/6 dips · ~1112 sold/day · normal · 10% relisted · yours sell in ~0h
+   - History: 72h low 1s 0c | median 1s 80c | high 2s 90c | last 24h (every 3h): 2s 80c, 2s 80c, 1s 99c, 1s 99c, 1s 80c, 1s 19c, 1s 20c, 1s 10c · bounced back 7/8 dips · ~34 sold/day · normal · 44% relisted · yours sell in ~3h
+8. Bristle Whisker Catfish
+   1. Buy: up to 91 at 4c or less (cheapest now 4c)
+   2. Sell at: 5c
+   3. Profit: ~68c
+   - History: 72h low 4c | median 5c | high 10c | last 24h (every 3h): 6c, 5c, 5c, 10c, 4c, 4c, 5c, 4c · bounced back 14/14 dips · ~5301 sold/day · fast · 8% relisted · yours sell in ~0h
+9. Warped Leather Vest
+   1. Buy: up to 1 at 74c or less (cheapest now 74c)
+   2. Sell at: 85c
+   3. Profit: ~7c
+   - History: 72h low 70c | median 87c | high 1s 0c | last 24h (every 3h): 79c, 90c, 89c, 89c, 87c, 87c, 77c, 74c · bounced back 6/6 dips · ~12 sold/day · normal · 40% relisted · yours sell in ~8h
 
-Total: 11g 99s 81c spent, ~4g 22s 15c profit.
+Total: 11g 99s 74c spent, ~4g 12s 46c profit.
 
 ## Your holdings
 
