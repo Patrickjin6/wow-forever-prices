@@ -1,90 +1,75 @@
 # WoW Forever flip report (US Horde)
 
-Snapshot: **Tue 08 Dec 09:04 UK** · history: 166 hourly snapshots · budget 12g 0s 0c
+Snapshot: **Tue 08 Dec 10:04 UK** · history: 166 hourly snapshots · budget 12g 0s 0c
 Houses: Horde 114, Blackwater 117
 
 ## Buy now
 
-1. Bruiseweed
-   1. Buy: up to 797 at 64c or less (cheapest now 46c)
-   2. Sell at: 75c
-   3. Profit: ~1g 59s 49c
-   - History: 72h low 45c | median 75c | high 4s 83c | last 24h (every 3h): 85c, 97c, 80c, 1s 0c, 87c, 90c, 65c, 46c · bounced back 18/18 dips · ~7190 sold/day · fast · 19% relisted · yours sell in ~3h
-2. Heavy Kodo Meat
-   1. Buy: up to 20 at 28s 49c or less (cheapest now 21s 99c)
-   2. Sell at: 32s 99c
-   3. Profit: ~1g 50s 99c
-   - History: 72h low 14s 98c | median 32s 99c | high 1g 0s 24c | last 24h (every 3h): 38s 49c, 38s 48c, 38s 48c, 38s 25c, 32s 99c, 24s 85c, 22s 99c, 21s 99c · bounced back 3/4 dips · ~314 sold/day · normal · 33% relisted · yours sell in ~8h
-3. Pattern: Heavy Scorpid Vest
-   1. Buy: up to 1 at 3g 44s 59c or less (cheapest now 2g 99s 0c)
-   2. Sell at: 3g 99s 0c
-   3. Profit: ~80s 5c
-   - History: 72h low 1g 50s 0c | median 3g 99s 0c | high 24g 99s 99c | last 24h (every 3h): 4g 0s 0c, 3g 99s 0c, 3g 99s 0c, 3g 98s 98c, 3g 0s 0c, 3g 99s 0c, 3g 99s 0c, 2g 99s 0c · bounced back 6/8 dips · ~36 sold/day · fast · 48% relisted · yours sell in ~1h
-4. Pattern: Filigreed Pearly Leggings
-   1. Buy: up to 2 at 4s 88c or less (cheapest now 4s 0c)
-   2. Sell at: 5s 66c
-   3. Profit: ~2s 75c
-   - History: 72h low 3s 75c | median 5s 66c | high 10s 0c | last 24h (every 3h): 8s 88c, 8s 87c, 8s 87c, 8s 0c, 7s 90c, 4s 0c, 5s 0c, 4s 0c · bounced back 5/6 dips · ~34 sold/day · normal · 43% relisted · yours sell in ~4h
-5. Rainbow Fin Albacore
-   1. Buy: up to 26 at 16c or less (cheapest now 10c)
-   2. Sell at: 19c
-   3. Profit: ~2s 9c
-   - History: 72h low 10c | median 19c | high 28c | last 24h (every 3h): 19c, 20c, 18c, 28c, 25c, 16c, 18c, 10c · bounced back 15/19 dips · ~2704 sold/day · fast · 5% relisted · yours sell in ~1h
-6. Worn Large Shield
-   1. Buy: up to 1 at 2s 22c or less (cheapest now 1s 0c)
-   2. Sell at: 2s 58c
-   3. Profit: ~1s 45c
-   - History: 72h low 43c | median 2s 95c | high 3s 47c | last 24h (every 3h): 2s 59c, 2s 58c, 2s 59c, 2s 50c, 2s 50c, 2s 97c, 1s 0c · bounced back 4/5 dips · ~28 sold/day · fast · 42% relisted · yours sell in ~1h
-7. Worn Leather Bracers
-   1. Buy: up to 5 at 67c or less (cheapest now 50c)
+1. Steel Breastplate
+   1. Buy: up to 4 at 1g 29s 32c or less (cheapest now 1g 0s 99c)
+   2. Sell at: 1g 49s 74c
+   3. Profit: ~1g 65s 5c
+   - History: 72h low 1g 0s 99c | median 1g 73s 0c | high 2g 9s 0c | last 24h (every 3h): 1g 30s 96c, 1g 30s 97c, 1g 48s 0c, 2g 9s 0c, 1g 50s 50c, 1g 25s 98c, 1g 90s 99c, 1g 0s 99c · bounced back 13/13 dips · ~98 sold/day · fast · 37% relisted · yours sell in ~4h
+2. Yorgen Bracers
+   1. Buy: up to 2 at 2g 54s 77c or less (cheapest now 2g 0s 0c)
+   2. Sell at: 2g 95s 0c
+   3. Profit: ~1g 60s 50c
+   - History: 72h low 1g 0s 0c | median 2g 95s 0c | high 50g 0s 0c | last 24h (every 3h): 6g 20s 0c, 4g 95s 0c, 4g 0s 0c, 4g 0s 0c, 2g 0s 0c, 2g 0s 0c, 2g 0s 0c, 2g 0s 0c · bounced back 6/8 dips · ~12 sold/day · normal · 43% relisted · yours sell in ~15h
+3. SAF-T Bomb
+   1. Buy: up to 5 at 86s 23c or less (cheapest now 75s 0c)
+   2. Sell at: 99s 85c
+   3. Profit: ~99s 29c
+   - History: 72h low 60s 0c | median 99s 85c | high 99s 95c | last 24h (every 3h): 99s 88c, 99s 88c, 99s 88c, 99s 85c, 99s 85c, 99s 85c, 75s 0c, 75s 0c · bounced back 5/6 dips · ~39 sold/day · normal · 22% relisted · yours sell in ~3h
+4. Novice's Practice Wand
+   1. Buy: up to 29 at 62c or less (cheapest now 44c)
+   2. Sell at: 72c
+   3. Profit: ~6s 24c
+   - History: 72h low 30c | median 72c | high 1s 34c | last 24h (every 3h): 1s 34c, 99c, 89c, 89c, 89c, 49c, 47c, 44c · bounced back 7/10 dips · ~116 sold/day · normal · 28% relisted · yours sell in ~12h
+5. Twice-Spiced Raptor Slice
+   1. Buy: up to 5 at 67c or less (cheapest now 40c)
    2. Sell at: 78c
-   3. Profit: ~80c
-   - History: 72h low 40c | median 78c | high 98c | last 24h (every 3h): 78c, 78c, 78c, 70c, 80c, 80c, 60c, 50c · bounced back 4/5 dips · ~23 sold/day · normal · 34% relisted · yours sell in ~7h
-8. Kodo Meat
-   1. Buy: up to 9 at 17c or less (cheapest now 16c)
-   2. Sell at: 20c
-   3. Profit: ~27c
-   - History: 72h low 10c | median 20c | high 1s 29c | last 24h (every 3h): 81c, 56c, 24c, 34c, 30c, 20c, 22c, 16c · bounced back 21/21 dips · ~424 sold/day · normal · 32% relisted · yours sell in ~4h
-9. Empty Vial
-   1. Buy: up to 12 at 7c or less (cheapest now 7c)
-   2. Sell at: 9c
-   3. Profit: ~19c
-   - History: 72h low 4c | median 9c | high 1s 0c | last 24h (every 3h): 9c, 12c, 25c, 10c, 11c, 6c, 7c, 7c · bounced back 13/13 dips · ~12996 sold/day · fast · 3% relisted · yours sell in ~2h
+   3. Profit: ~1s 70c
+   - History: 72h low 40c | median 78c | high 20s 0c | last 24h (every 3h): 65c, 20s 0c, 1s 46c, 99c, 89c, 97c, 79c, 40c · bounced back 8/8 dips · ~608 sold/day · normal · 35% relisted · yours sell in ~0h
+6. Pattern: Filigreed Silky Gown
+   1. Buy: up to 1 at 5s 51c or less (cheapest now 5s 0c)
+   2. Sell at: 6s 39c
+   3. Profit: ~1s 7c
+   - History: 72h low 4s 40c | median 7s 49c | high 10s 0c | last 24h (every 3h): 9s 0c, 9s 0c, 8s 99c, 8s 0c, 8s 0c, 6s 40c, 5s 99c, 5s 0c · bounced back 7/8 dips · ~26 sold/day · normal · 46% relisted · yours sell in ~10h
 
-Total: 11g 99s 97c spent, ~3g 98s 9c profit.
+Total: 11g 99s 69c spent, ~4g 33s 86c profit.
 
 ## Your holdings
 
-- **Devilsaur Leather** x8 · paid 65s 0c · break-even 68s 42c · now 61s 40c
+- **Devilsaur Leather** x8 · paid 65s 0c · break-even 68s 42c · now 58s 90c
   - Hold: under break-even for most of the last 72h (high 98s 80c)
-  - History: 72h low 55s 0c | median 63s 85c | high 98s 80c | last 24h (every 3h): 55s 0c, 62s 86c, 55s 53c, 58s 98c, 59s 44c, 60s 0c, 61s 40c, 61s 40c
-- **Mountain Silversage** x20 · paid 12s 0c · break-even 12s 63c · now 17s 0c
-  - Above break-even now: undercut at 16s 99c for ~82s 81c profit
-  - History: 72h low 14s 0c | median 15s 96c | high 39s 80c | last 24h (every 3h): 15s 57c, 15s 98c, 15s 49c, 16s 83c, 17s 99c, 18s 88c, 16s 49c, 17s 0c
+  - History: 72h low 55s 0c | median 63s 85c | high 98s 80c | last 24h (every 3h): 59s 98c, 62s 86c, 62s 52c, 61s 79c, 61s 78c, 55s 99c, 60s 0c, 58s 90c
+- **Mountain Silversage** x20 · paid 12s 0c · break-even 12s 63c · now 16s 98c
+  - Above break-even now: undercut at 16s 97c for ~82s 43c profit
+  - History: 72h low 14s 0c | median 15s 96c | high 39s 80c | last 24h (every 3h): 15s 40c, 15s 60c, 17s 6c, 23s 0c, 19s 98c, 17s 70c, 17s 0c, 16s 98c
 
 ## Watch (close to buy price)
 
-- Staff of the Blessed Seer: now 6g 0s 0c, buy at 6g 39s 8c or less · 72h low 4g 0s 0c | median 7g 39s 99c | high 18g 99s 98c | last 24h (every 3h): 7g 44s 0c, 7g 75s 0c, 7g 75s 0c, 7g 39s 99c, 7g 38s 0c, 7g 9s 99c, 4g 50s 0c, 6g 0s 0c
-- Wall of the Dead: now 40g 0s 0c, buy at 41g 45s 45c or less · 72h low 39g 0s 0c | median 48g 0s 0c | high 74g 50s 0c | last 24h (every 3h): 48g 0s 0c, 48g 0s 0c, 74g 50s 0c, 45g 0s 0c, 55g 0s 0c, 55g 0s 0c, 55g 0s 0c, 40g 0s 0c
-- Sandworm Meat: now 11s 66c, buy at 11s 65c or less · 72h low 8s 95c | median 13s 49c | high 39s 50c | last 24h (every 3h): 14s 34c, 17s 23c, 13s 90c, 13s 0c, 17s 98c, 12s 0c, 13s 23c, 11s 66c
-- Spider Silk Slippers: now 38s 75c, buy at 38s 67c or less · 72h low 28s 99c | median 44s 79c | high 70s 0c | last 24h (every 3h): 50s 0c, 54s 49c, 54s 49c, 54s 0c, 44s 79c, 40s 79c, 42s 75c, 38s 75c
-- Elixir of Greater Defense: now 10s 40c, buy at 10s 36c or less · 72h low 6s 50c | median 12s 9c | high 60s 0c | last 24h (every 3h): 12s 97c, 12s 77c, 12s 70c, 10s 23c, 12s 9c, 12s 0c, 10s 50c, 10s 40c
-- Red Power Crystal: now 9s 99c, buy at 9s 93c or less · 72h low 5s 50c | median 11s 50c | high 49s 99c | last 24h (every 3h): 8s 99c, 7s 34c, 30s 0c, 15s 65c, 15s 0c, 13s 69c, 11s 54c, 9s 99c
-- Recipe: Minor Mender's Potion: now 1g 0s 0c, buy at 99s 30c or less · 72h low 95s 0c | median 1g 18s 0c | high 2g 0s 0c | last 24h (every 3h): 1g 18s 0c, 1g 18s 0c, 1g 18s 0c, 1g 18s 0c, 1g 15s 0c, 1g 0s 0c, 1g 0s 0c, 1g 0s 0c
-- The Silencer: now 3g 70s 0c, buy at 3g 67s 4c or less · 72h low 3g 0s 0c | median 4g 25s 0c | high 6g 73s 0c | last 24h (every 3h): 5g 99s 98c, 3g 0s 0c, 6g 73s 0c, 5g 99s 98c, 5g 0s 0c, 5g 0s 0c, 3g 98s 0c, 3g 70s 0c
+- Axe of the Deep Woods: now 50g 0s 0c, buy at 54g 40s 4c or less · 72h low 50g 0s 0c | median 64g 0s 0c | high 70g 0s 0c | last 24h (every 3h): 62g 98s 99c, 62g 99s 0c, 69g 0s 0c, 63g 99s 98c, 66g 99s 98c, 63g 48s 99c, 62g 0s 0c, 50g 0s 0c
+- Wall of the Dead: now 40g 0s 0c, buy at 41g 45s 45c or less · 72h low 39g 0s 0c | median 48g 0s 0c | high 74g 50s 0c | last 24h (every 3h): 48g 0s 0c, 48g 0s 0c, 70g 0s 0c, 55g 0s 0c, 49g 99s 0c, 55g 0s 0c, 45g 99s 99c, 40g 0s 0c
+- Ring of Saviors: now 14g 50s 0c, buy at 14g 68s 17c or less · 72h low 14g 50s 0c | median 17g 98s 0c | high 26g 98s 0c | last 24h (every 3h): 19g 0s 0c, 17g 0s 0c, 19g 0s 0c, 18g 50s 0c, 17g 0s 0c, 15g 0s 0c, 15g 0s 0c, 14g 50s 0c
+- Elixir of Lesser Defense: now 3s 35c, buy at 3s 34c or less · 72h low 2s 99c | median 3s 87c | high 6s 20c | last 24h (every 3h): 4s 42c, 4s 38c, 4s 0c, 3s 49c, 3s 92c, 3s 39c, 3s 29c, 3s 35c
+- Red Power Crystal: now 9s 98c, buy at 9s 93c or less · 72h low 5s 50c | median 11s 50c | high 49s 99c | last 24h (every 3h): 5s 50c, 10s 0c, 28s 95c, 10s 85c, 16s 59c, 12s 95c, 11s 40c, 9s 98c
+- Sandworm Meat: now 11s 66c, buy at 11s 56c or less · 72h low 8s 95c | median 13s 39c | high 39s 50c | last 24h (every 3h): 14s 34c, 13s 85c, 13s 75c, 39s 50c, 14s 66c, 12s 0c, 12s 60c, 11s 66c
+- item 282721: now 36s 0c, buy at 35s 40c or less · 72h low 25s 0c | median 42s 0c | high 60s 0c | last 24h (every 3h): 42s 0c, 42s 0c, 42s 0c, 33s 0c, 41s 0c, 38s 0c, 38s 0c, 36s 0c
+- Basilisk Brain: now 99s 0c, buy at 97s 24c or less · 72h low 85s 0c | median 1g 12s 60c | high 2g 5s 99c | last 24h (every 3h): 1g 12s 77c, 1g 0s 50c, 1g 12s 68c, 1g 0s 0c, 1g 23s 78c, 1g 16s 77c, 99s 99c, 99s 0c
 
 ## High now (sell if you hold)
 
 - Moist Cornbread: 99s 0c vs usual ~25c
-- Craftsman's Writ: Blue Glittering Axe: 27s 0c vs usual ~18c
+- Formula: Enchant Weapon - Lesser Beastslayer: 22g 50s 0c vs usual ~10s 0c
 - Fresh Gustberry Bread: 1s 49c vs usual ~1c
-- Lightning Eel: 15s 98c vs usual ~14c
-- Libram of Rumination: 8s 90c vs usual ~9c
+- Craftsman's Writ: Blue Glittering Axe: 27s 0c vs usual ~21c
+- Lightning Eel: 15s 98c vs usual ~15c
+- Shredder Operating Manual - Page 9: 1g 0s 0c vs usual ~1s 38c
 - Craftsman's Writ: Golden Scale Gauntlets: 1s 44c vs usual ~2c
 - Light Quiver: 2s 3c vs usual ~3c
 - Frayed Robe: 50s 0c vs usual ~80c
-- Unadorned Seal of Ascension: 49c vs usual ~1c
-- Large Wooden Shield: 5g 9s 98c vs usual ~12s 0c
+- Unadorned Seal of Ascension: 44c vs usual ~1c
 
 ## Blackwater (buy on Horde, sell at a neutral AH, 15% cut)
 
@@ -92,11 +77,11 @@ Total: 11g 99s 97c spent, ~3g 98s 9c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Raging Raptor Ribs: now 4s 29c · flags falling-24h, glut
-- Deadman Dagger: now 2g 0s 0c · flags no-recovery
+- Raging Raptor Ribs: now 4s 29c · flags falling-24h, glut, no-recovery
 - Pattern: Brightcloth Cloak: now 1g 10s 0c · flags falling-24h, sticky
 - Craftsman's Writ: Limited Invulnerability Potion: now 45s 0c · flags no-recovery, sticky
+- Heavy Leather Ball: now 4s 10c · flags no-recovery
 - Two of Beasts: now 2g 34s 99c · flags sticky
-- Heavy Leather Ball: now 4s 9c · flags no-recovery
+- Alterac Swiss: now 2s 10c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
