@@ -14,17 +14,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1102 at 49c or less (cheapest now 42c)
    2. Sell at: 57c
    3. Profit: ~1g 16s 78c
-   - History: 72h low 30c | median 57c | high 12s 99c | last 24h (every 3h): 46c, 2s 20c, 1s 0c, 2s 70c, 80c, 65c, 44c, 42c · bounced back 10/11 dips · ~9000 sold/day · normal · 19% relisted · yours sell in ~9h
+   - History: 72h low 30c | median 57c | high 12s 99c | last 24h (every 3h): 46c, 2s 20c, 1s 0c, 2s 70c, 80c, 65c, 44c, 42c · bounced back 10/11 dips · ~8586 sold/day · normal · 19% relisted · yours sell in ~10h
 3. Pattern: Heavy Scorpid Vest
    1. Buy: up to 1 at 3g 44s 58c or less (cheapest now 2g 99s 0c)
    2. Sell at: 3g 98s 99c
    3. Profit: ~80s 4c
-   - History: 72h low 1g 50s 0c | median 3g 99s 0c | high 24g 99s 99c | last 24h (every 3h): 3g 99s 0c, 3g 98s 99c, 3g 98s 98c, 3g 99s 0c, 3g 99s 0c, 3g 99s 0c, 2g 99s 0c, 2g 99s 0c · bounced back 6/8 dips · ~38 sold/day · fast · 47% relisted · yours sell in ~1h
+   - History: 72h low 1g 50s 0c | median 3g 99s 0c | high 24g 99s 99c | last 24h (every 3h): 3g 99s 0c, 3g 98s 99c, 3g 98s 98c, 3g 99s 0c, 3g 99s 0c, 3g 99s 0c, 2g 99s 0c, 2g 99s 0c · bounced back 6/8 dips · ~36 sold/day · fast · 47% relisted · yours sell in ~1h
 4. Patchwork Gloves
    1. Buy: up to 2 at 49c or less (cheapest now 49c)
    2. Sell at: 57c
    3. Profit: ~10c
-   - History: 72h low 22c | median 57c | high 64c | last 24h (every 3h): 60c, 59c, 59c, 58c, 55c, 50c, 49c, 49c · bounced back 4/5 dips · ~11 sold/day · normal · 36% relisted · yours sell in ~15h
+   - History: 72h low 22c | median 57c | high 64c | last 24h (every 3h): 60c, 59c, 59c, 58c, 55c, 50c, 49c, 49c · bounced back 4/5 dips · ~10 sold/day · normal · 36% relisted · yours sell in ~16h
 
 Total: 11g 99s 93c spent, ~3g 32s 53c profit.
 
@@ -67,11 +67,11 @@ Total: 11g 99s 93c spent, ~3g 32s 53c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Raging Raptor Ribs: now 3s 99c · flags falling-24h, no-recovery
+- Raging Raptor Ribs: now 3s 99c · flags falling-24h, glut, no-recovery
 - Cindercloth Boots: now 99s 0c · flags no-recovery, sticky
-- Darkmoon Dog: now 2s 0c · flags no-recovery
 - Pattern: Brightcloth Cloak: now 1g 10s 0c · flags sticky
 - Craftsman's Writ: Limited Invulnerability Potion: now 45s 0c · flags no-recovery, sticky
 - Cassandra's Grace: now 4g 0s 0c · flags sticky
+- Formula: Enchant Chest - Lesser Intellect: now 1g 0s 0c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
