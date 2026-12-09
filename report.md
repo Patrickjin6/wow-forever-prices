@@ -9,39 +9,44 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1164 at 51c or less (cheapest now 40c)
    2. Sell at: 60c
    3. Profit: ~1g 83s 60c
-   - History: 72h low 20c | median 60c | high 1s 89c | last 24h (every 3h): 63c, 58c, 1s 78c, 90c, 70c, 45c, 43c, 40c · bounced back 9/10 dips · ~8401 sold/day · normal · 13% relisted · yours sell in ~6h
+   - History: 72h low 20c | median 60c | high 1s 89c | last 24h (every 3h): 63c, 58c, 1s 78c, 90c, 70c, 45c, 43c, 40c · bounced back 9/10 dips · ~8226 sold/day · normal · 13% relisted · yours sell in ~6h
 2. Scroll: DOST OREM
    1. Buy: up to 76 at 6s 90c or less (cheapest now 6s 26c)
    2. Sell at: 8s 0c
    3. Profit: ~1g 0s 85c
-   - History: 72h low 5s 30c | median 8s 98c | high 24s 98c | last 24h (every 3h): 5s 98c, 8s 99c, 9s 70c, 8s 85c, 8s 15c, 7s 99c, 6s 29c, 6s 26c · bounced back 7/8 dips · ~442 sold/day · normal · 44% relisted · yours sell in ~8h
+   - History: 72h low 5s 30c | median 8s 98c | high 24s 98c | last 24h (every 3h): 5s 98c, 8s 99c, 9s 70c, 8s 85c, 8s 15c, 7s 99c, 6s 29c, 6s 26c · bounced back 7/8 dips · ~421 sold/day · normal · 44% relisted · yours sell in ~9h
 3. Ring of the Moon
    1. Buy: up to 3 at 62s 18c or less (cheapest now 50s 50c)
    2. Sell at: 72s 0c
    3. Profit: ~53s 21c
-   - History: 72h low 50s 0c | median 75s 0c | high 1g 13s 0c | last 24h (every 3h): 73s 0c, 75s 0c, 65s 50c, 75s 0c, 70s 50c, 74s 0c, 59s 0c, 50s 50c · bounced back 16/17 dips · ~46 sold/day · fast · 39% relisted · yours sell in ~2h
-4. item 286536
-   1. Buy: up to 2 at 23s 31c or less (cheapest now 17s 0c)
-   2. Sell at: 27s 0c
-   3. Profit: ~16s 75c
-   - History: 72h low 13s 25c | median 29s 98c | high 32s 0c | last 24h (every 3h): 29s 99c, 29s 98c, 29s 99c, 27s 99c, 17s 55c, 13s 25c, 17s 0c, 17s 0c · bounced back 8/8 dips · ~10 sold/day · fast · 33% relisted · yours sell in ~5h
-5. Scroll: STHENIC LUNATE
+   - History: 72h low 50s 0c | median 75s 0c | high 1g 13s 0c | last 24h (every 3h): 73s 0c, 75s 0c, 65s 50c, 75s 0c, 70s 50c, 74s 0c, 59s 0c, 50s 50c · bounced back 16/17 dips · ~44 sold/day · fast · 38% relisted · yours sell in ~2h
+4. Scroll: STHENIC LUNATE
    1. Buy: up to 8 at 3s 88c or less (cheapest now 2s 85c)
    2. Sell at: 4s 50c
    3. Profit: ~11s 40c
-   - History: 72h low 2s 0c | median 4s 50c | high 18s 0c | last 24h (every 3h): 6s 25c, 7s 78c, 5s 0c, 4s 70c, 3s 0c, 4s 0c, 4s 90c, 2s 85c · bounced back 19/19 dips · ~382 sold/day · fast · 46% relisted · yours sell in ~1h
-6. item 283460
-   1. Buy: up to 2 at 16s 60c or less (cheapest now 15s 0c)
-   2. Sell at: 19s 23c
-   3. Profit: ~6s 54c
-   - History: 72h low 10s 0c | median 19s 23c | high 45s 0c | last 24h (every 3h): 25s 0c, 18s 0c, 45s 0c, 44s 0c, 30s 0c, 44s 0c, 15s 0c · bounced back 14/14 dips · ~12 sold/day · normal · 26% relisted · yours sell in ~4h
-7. Scroll: VOCE WELL
-   1. Buy: up to 1 at 3s 69c or less (cheapest now 3s 50c)
-   2. Sell at: 4s 28c
-   3. Profit: ~56c
-   - History: 72h low 2s 50c | median 4s 28c | high 22s 89c | last 24h (every 3h): 5s 50c, 7s 50c, 3s 54c, 4s 50c, 2s 50c, 5s 1c, 4s 0c, 3s 50c · bounced back 20/20 dips · ~396 sold/day · fast · 43% relisted · yours sell in ~0h
+   - History: 72h low 2s 0c | median 4s 50c | high 18s 0c | last 24h (every 3h): 6s 25c, 7s 78c, 5s 0c, 4s 70c, 3s 0c, 4s 0c, 4s 90c, 2s 85c · bounced back 19/19 dips · ~382 sold/day · fast · 45% relisted · yours sell in ~1h
+5. Royal Tea
+   1. Buy: up to 15 at 3s 58c or less (cheapest now 3s 20c)
+   2. Sell at: 4s 15c
+   3. Profit: ~11s 14c
+   - History: 72h low 3s 5c | median 4s 30c | high 18s 5c | last 24h (every 3h): 4s 29c, 4s 20c, 4s 22c, 4s 15c, 3s 20c, 3s 19c, 3s 20c, 3s 20c · bounced back 4/5 dips · ~538 sold/day · fast · 16% relisted · yours sell in ~2h
+6. Minor Troll's Blood Elixir
+   1. Buy: up to 16 at 83c or less (cheapest now 50c)
+   2. Sell at: 97c
+   3. Profit: ~5s 84c
+   - History: 72h low 40c | median 97c | high 3s 80c | last 24h (every 3h): 96c, 2s 89c, 1s 4c, 1s 19c, 99c, 60c, 78c, 50c · bounced back 6/7 dips · ~694 sold/day · fast · 34% relisted · yours sell in ~3h
+7. Scroll of Strength
+   1. Buy: up to 8 at 94c or less (cheapest now 85c)
+   2. Sell at: 1s 10c
+   3. Profit: ~1s 42c
+   - History: 72h low 70c | median 1s 10c | high 7s 0c | last 24h (every 3h): 1s 42c, 1s 11c, 4s 18c, 3s 48c, 1s 84c, 1s 10c, 1s 0c, 85c · bounced back 6/6 dips · ~237 sold/day · fast · 40% relisted · yours sell in ~2h
+8. Clam Meat
+   1. Buy: up to 6 at 77c or less (cheapest now 75c)
+   2. Sell at: 90c
+   3. Profit: ~63c
+   - History: 72h low 35c | median 1s 0c | high 1s 44c | last 24h (every 3h): 94c, 1s 3c, 86c, 98c, 96c, 90c, 79c, 75c · bounced back 10/10 dips · ~4019 sold/day · normal · 20% relisted · yours sell in ~3h
 
-Total: 11g 99s 47c spent, ~3g 72s 91c profit.
+Total: 11g 99s 76c spent, ~3g 68s 9c profit.
 
 ## Your holdings
 
