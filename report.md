@@ -14,44 +14,34 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 62 at 10s 35c or less (cheapest now 7s 63c)
    2. Sell at: 11s 99c
    3. Profit: ~2g 32s 99c
-   - History: 72h low 7s 63c | median 13s 99c | high 69s 99c | last 24h (every 3h): 17s 67c, 15s 99c, 13s 99c, 10s 96c, 10s 0c, 25s 90c, 12s 0c, 7s 63c · bounced back 9/10 dips · ~540 sold/day · normal · 42% relisted · yours sell in ~8h
+   - History: 72h low 7s 63c | median 13s 99c | high 69s 99c | last 24h (every 3h): 17s 67c, 15s 99c, 13s 99c, 10s 96c, 10s 0c, 25s 90c, 12s 0c, 7s 63c · bounced back 9/10 dips · ~540 sold/day · normal · 41% relisted · yours sell in ~8h
 3. Pattern: Heavy Scorpid Boots
    1. Buy: up to 2 at 1g 20s 90c or less (cheapest now 76s 0c)
    2. Sell at: 1g 39s 99c
    3. Profit: ~1g 13s 98c
-   - History: 72h low 70s 0c | median 1g 39s 99c | high 2g 49s 0c | last 24h (every 3h): 1g 49s 99c, 1g 49s 99c, 1g 49s 99c, 2g 49s 0c, 76s 0c, 70s 0c, 76s 0c · bounced back 9/11 dips · ~17 sold/day · fast · 23% relisted · yours sell in ~3h
+   - History: 72h low 70s 0c | median 1g 39s 99c | high 2g 49s 0c | last 24h (every 3h): 1g 49s 99c, 1g 49s 99c, 1g 49s 99c, 2g 49s 0c, 76s 0c, 70s 0c, 76s 0c · bounced back 9/11 dips · ~17 sold/day · fast · 21% relisted · yours sell in ~3h
 4. Blood Ring
    1. Buy: up to 2 at 44s 82c or less (cheapest now 30s 0c)
    2. Sell at: 51s 90c
    3. Profit: ~38s 61c
-   - History: 72h low 30s 0c | median 51s 90c | high 70s 0c | last 24h (every 3h): 70s 0c, 65s 0c, 67s 0c, 60s 95c, 45s 0c, 40s 65c, 50s 75c, 30s 0c · bounced back 12/13 dips · ~44 sold/day · fast · 47% relisted · yours sell in ~1h
+   - History: 72h low 30s 0c | median 51s 90c | high 70s 0c | last 24h (every 3h): 70s 0c, 65s 0c, 67s 0c, 60s 95c, 45s 0c, 40s 65c, 50s 75c, 30s 0c · bounced back 12/13 dips · ~44 sold/day · fast · 46% relisted · yours sell in ~1h
 5. Hawkeye's Bracers
    1. Buy: up to 1 at 60s 2c or less (cheapest now 28s 0c)
    2. Sell at: 69s 50c
    3. Profit: ~38s 2c
    - History: 72h low 28s 0c | median 69s 50c | high 90s 28c | last 24h (every 3h): 90s 27c, 74s 88c, 90s 28c, 45s 0c, 75s 0c, 28s 0c · bounced back 11/11 dips · ~14 sold/day · fast · 19% relisted · yours sell in ~2h
-6. Ragged Leather Vest
-   1. Buy: up to 3 at 1s 72c or less (cheapest now 1s 0c)
-   2. Sell at: 2s 0c
-   3. Profit: ~2s 70c
-   - History: 72h low 1s 0c | median 2s 0c | high 3s 75c | last 24h (every 3h): 2s 25c, 2s 0c, 2s 0c, 2s 0c, 2s 0c, 2s 0c, 2s 0c, 1s 0c · bounced back 7/7 dips · ~12 sold/day · normal · 34% relisted · yours sell in ~12h
-7. Scroll: CWAL
+6. Scroll: CWAL
    1. Buy: up to 31 at 25c or less (cheapest now 18c)
    2. Sell at: 30c
    3. Profit: ~2s 24c
-   - History: 72h low 15c | median 30c | high 2s 23c | last 24h (every 3h): 30c, 27c, 28c, 1s 0c, 1s 0c, 68c, 44c, 18c · bounced back 15/16 dips · ~270 sold/day · normal · 46% relisted · yours sell in ~4h
-8. Big Bear Meat
-   1. Buy: up to 2 at 1s 72c or less (cheapest now 1s 51c)
-   2. Sell at: 2s 0c
-   3. Profit: ~78c
-   - History: 72h low 1s 22c | median 2s 0c | high 5s 20c | last 24h (every 3h): 2s 22c, 2s 0c, 3s 38c, 3s 45c, 3s 11c, 2s 65c, 1s 99c, 1s 51c · bounced back 25/25 dips · ~12566 sold/day · normal · 24% relisted · yours sell in ~0h
-9. First Aid Kit
-   1. Buy: up to 1 at 56c or less (cheapest now 55c)
-   2. Sell at: 66c
-   3. Profit: ~8c
-   - History: 72h low 25c | median 66c | high 88c | last 24h (every 3h): 65c, 60c, 60c, 68c, 68c, 68c, 64c, 55c · bounced back 11/12 dips · ~4764 sold/day · fast · 13% relisted · yours sell in ~0h
+   - History: 72h low 15c | median 30c | high 2s 23c | last 24h (every 3h): 30c, 27c, 28c, 1s 0c, 1s 0c, 68c, 44c, 18c · bounced back 15/16 dips · ~267 sold/day · normal · 45% relisted · yours sell in ~4h
+7. Scroll: LOWER PING WHOMEVER
+   1. Buy: up to 35 at 23c or less (cheapest now 15c)
+   2. Sell at: 28c
+   3. Profit: ~1s 81c
+   - History: 72h low 15c | median 28c | high 1s 50c | last 24h (every 3h): 26c, 23c, 29c, 1s 24c, 1s 14c, 25c, 25c, 15c · bounced back 8/8 dips · ~293 sold/day · normal · 49% relisted · yours sell in ~5h
 
-Total: 11g 98s 86c spent, ~8g 93s 42c profit.
+Total: 11g 99s 62c spent, ~8g 91s 68c profit.
 
 ## Your holdings
 
