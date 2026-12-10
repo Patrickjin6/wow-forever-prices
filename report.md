@@ -9,29 +9,29 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 22 at 37s 1c or less (cheapest now 20s 0c)
    2. Sell at: 42s 86c
    3. Profit: ~4g 22s 17c
-   - History: 72h low 1s 0c | median 42s 86c | high 88s 99c | last 24h (every 3h): 59s 99c, 59s 99c, 69s 69c, 78s 74c, 79s 99c, 1s 0c, 19s 69c, 20s 0c · bounced back 23/24 dips · ~2908 sold/day · fast · 11% relisted · yours sell in ~2h
+   - History: 72h low 1s 0c | median 42s 86c | high 88s 99c | last 24h (every 3h): 59s 99c, 59s 99c, 69s 69c, 78s 74c, 79s 99c, 1s 0c, 19s 69c, 20s 0c · bounced back 23/24 dips · ~2908 sold/day · fast · 10% relisted · yours sell in ~2h
 2. Carved Centaur Totem
    1. Buy: up to 161 at 4s 31c or less (cheapest now 2s 48c)
    2. Sell at: 5s 0c
    3. Profit: ~2g 87s 36c
-   - History: 72h low 2s 48c | median 5s 0c | high 23s 33c | last 24h (every 3h): 4s 98c, 5s 85c, 5s 49c, 5s 85c, 5s 0c, 5s 25c, 3s 66c, 2s 48c · bounced back 17/20 dips · ~3895 sold/day · normal · 22% relisted · yours sell in ~7h
+   - History: 72h low 2s 48c | median 5s 0c | high 23s 33c | last 24h (every 3h): 4s 98c, 5s 85c, 5s 49c, 5s 85c, 5s 0c, 5s 25c, 3s 66c, 2s 48c · bounced back 17/20 dips · ~3784 sold/day · normal · 22% relisted · yours sell in ~7h
 3. Black Swashbuckler's Shirt
    1. Buy: up to 6 at 54s 18c or less (cheapest now 30s 0c)
    2. Sell at: 62s 74c
    3. Profit: ~1g 62s 62c
-   - History: 72h low 23s 0c | median 64s 87c | high 90s 0c | last 24h (every 3h): 64s 87c, 64s 87c, 63s 0c, 62s 74c, 50s 74c, 62s 74c, 62s 74c, 30s 0c · bounced back 5/5 dips · ~35 sold/day · fast · 48% relisted · yours sell in ~4h
-4. Fish Oil
-   1. Buy: up to 267 at 20c or less (cheapest now 17c)
-   2. Sell at: 24c
-   3. Profit: ~11s 89c
-   - History: 72h low 10c | median 25c | high 6s 88c | last 24h (every 3h): 10c, 23c, 24c, 20c, 4s 50c, 1s 45c, 44c, 17c · bounced back 20/21 dips · ~3435 sold/day · normal · 37% relisted · yours sell in ~2h
-5. Copper Chain Belt
-   1. Buy: up to 4 at 1s 39c or less (cheapest now 1s 20c)
-   2. Sell at: 1s 61c
-   3. Profit: ~1s 32c
-   - History: 72h low 1s 0c | median 1s 61c | high 3s 75c | last 24h (every 3h): 1s 57c, 1s 74c, 1s 81c, 1s 89c, 2s 0c, 1s 77c, 1s 40c, 1s 20c · bounced back 12/14 dips · ~620 sold/day · fast · 28% relisted · yours sell in ~0h
+   - History: 72h low 23s 0c | median 64s 87c | high 90s 0c | last 24h (every 3h): 64s 87c, 64s 87c, 63s 0c, 62s 74c, 50s 74c, 62s 74c, 62s 74c, 30s 0c · bounced back 5/5 dips · ~30 sold/day · fast · 50% relisted · yours sell in ~5h
+4. Veteran Shield
+   1. Buy: up to 6 at 13s 59c or less (cheapest now 8s 75c)
+   2. Sell at: 15s 74c
+   3. Profit: ~37s 25c
+   - History: 72h low 6s 98c | median 15s 74c | high 45s 0c | last 24h (every 3h): 16s 0c, 16s 0c, 19s 99c, 18s 99c, 19s 54c, 17s 5c, 8s 75c, 8s 75c · bounced back 6/8 dips · ~26 sold/day · normal · 31% relisted · yours sell in ~9h
+5. Cooked Crab Claw
+   1. Buy: up to 1 at 1s 7c or less (cheapest now 1s 0c)
+   2. Sell at: 1s 25c
+   3. Profit: ~19c
+   - History: 72h low 33c | median 1s 72c | high 2s 2c | last 24h (every 3h): 1s 25c, 33c, 1s 72c, 1s 72c, 1s 0c · bounced back 5/5 dips · ~233 sold/day · normal · 11% relisted · yours sell in ~0h
 
-Total: 11g 99s 78c spent, ~8g 85s 36c profit.
+Total: 11g 99s 49c spent, ~9g 9s 59c profit.
 
 ## Your holdings
 
@@ -49,9 +49,9 @@ Total: 11g 99s 78c spent, ~8g 85s 36c profit.
 - item 287011: now 9g 10s 0c, buy at 10g 14s 77c or less · 72h low 8g 50s 0c | median 12g 12s 50c | high 13g 0s 0c | last 24h (every 3h): 12g 94s 98c, 12g 80s 0c, 12g 0s 0c, 11g 75s 0c, 11g 75s 0c, 10g 10s 0c, 9g 10s 0c, 9g 10s 0c
 - Plans: Mithril Shield Spike: now 5g 15s 0c, buy at 5g 62s 21c or less · 72h low 5g 0s 0c | median 6g 50s 99c | high 8g 50s 80c | last 24h (every 3h): 6g 0s 0c, 6g 0s 0c, 7g 30s 0c, 7g 30s 0c, 7g 9s 99c, 6g 70s 0c, 6g 95s 0c, 5g 15s 0c
 - Waylaid Crate: Apprentice Herbs: now 20s 66c, buy at 20s 52c or less · 72h low 14s 99c | median 23s 77c | high 90s 0c | last 24h (every 3h): 25s 0c, 30s 0c, 42s 0c, 29s 99c, 67s 99c, 59s 31c, 25s 0c, 20s 66c
+- Craftsman's Writ: Dreamless Sleep Potion: now 1g 98s 0c, buy at 1g 94s 31c or less · 72h low 1g 75s 0c | median 2g 25s 0c | high 5g 1s 0c | last 24h (every 3h): 2g 36s 7c, 2g 36s 0c, 2g 69s 94c, 2g 69s 89c, 2g 0s 97c, 3g 49s 98c, 2g 89s 3c, 1g 98s 0c
 - Dark Iron Ore: now 21s 99c, buy at 21s 56c or less · 72h low 18s 89c | median 25s 0c | high 32s 9c | last 24h (every 3h): 24s 99c, 27s 0c, 26s 60c, 22s 73c, 25s 49c, 22s 0c, 23s 7c, 21s 99c
 - Holy Bologna: What the Light Won't Tell You: now 74g 99s 99c, buy at 73g 40s 90c or less · 72h low 70g 0s 0c | median 85g 0s 0c | high 100g 0s 0c | last 24h (every 3h): 95g 0s 0c, 94g 0s 0c, 95g 0s 0c, 90g 0s 0c, 90g 0s 0c, 85g 99s 0c, 85g 99s 0c, 74g 99s 99c
-- Sandworm Meat: now 14s 99c, buy at 14s 65c or less · 72h low 11s 66c | median 16s 96c | high 39s 50c | last 24h (every 3h): 17s 70c, 20s 12c, 20s 13c, 17s 0c, 20s 11c, 16s 90c, 16s 97c, 14s 99c
 
 ## High now (sell if you hold)
 
