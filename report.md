@@ -9,7 +9,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 5g 69s 99c or less (cheapest now 3g 99s 99c)
    2. Sell at: 6g 60s 0c
    3. Profit: ~2g 27s 1c
-   - History: 72h low 3g 99s 99c | median 6g 60s 0c | high 8g 50s 80c | last 24h (every 3h): 7g 9s 99c, 6g 70s 0c, 6g 95s 0c, 5g 15s 0c, 6g 90s 0c, 6g 90s 0c, 4g 99s 98c, 3g 99s 99c · bounced back 11/13 dips · ~29 sold/day · normal · 42% relisted · yours sell in ~9h
+   - History: 72h low 3g 99s 99c | median 6g 60s 0c | high 8g 50s 80c | last 24h (every 3h): 7g 9s 99c, 6g 70s 0c, 6g 95s 0c, 5g 15s 0c, 6g 90s 0c, 6g 90s 0c, 4g 99s 98c, 3g 99s 99c · bounced back 11/13 dips · ~26 sold/day · normal · 41% relisted · yours sell in ~10h
 2. item 287002
    1. Buy: up to 2 at 2g 78s 94c or less (cheapest now 1g 94s 0c)
    2. Sell at: 3g 22s 99c
@@ -29,12 +29,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 145 at 11c or less (cheapest now 6c)
    2. Sell at: 13c
    3. Profit: ~6s 81c
-   - History: 72h low 5c | median 13c | high 1s 49c | last 24h (every 3h): 36c, 10c, 12c, 11c, 14c, 14c, 10c, 6c · bounced back 20/20 dips · ~6721 sold/day · normal · 13% relisted · yours sell in ~1h
+   - History: 72h low 5c | median 13c | high 1s 49c | last 24h (every 3h): 36c, 10c, 12c, 11c, 14c, 14c, 10c, 6c · bounced back 20/20 dips · ~6506 sold/day · normal · 13% relisted · yours sell in ~1h
 6. Rough Stone
    1. Buy: up to 368 at 6c or less (cheapest now 6c)
    2. Sell at: 8c
    3. Profit: ~5s 89c
-   - History: 72h low 3c | median 8c | high 15c | last 24h (every 3h): 10c, 7c, 10c, 10c, 3c, 9c, 8c, 6c · bounced back 39/39 dips · ~36156 sold/day · fast · 14% relisted · yours sell in ~0h
+   - History: 72h low 3c | median 8c | high 15c | last 24h (every 3h): 10c, 7c, 10c, 10c, 3c, 9c, 8c, 6c · bounced back 39/39 dips · ~35642 sold/day · fast · 14% relisted · yours sell in ~0h
 
 Total: 11g 99s 16c spent, ~6g 91s 64c profit.
 
@@ -53,9 +53,9 @@ Total: 11g 99s 16c spent, ~6g 91s 64c profit.
 - Heavy Grinding Stone: now 8s 0c, buy at 7s 98c or less · 72h low 7s 50c | median 9s 34c | high 12s 0c | last 24h (every 3h): 9s 65c, 9s 34c, 9s 0c, 8s 49c, 9s 0c, 9s 37c, 9s 32c, 8s 0c
 - Symbolic Breastplate: now 1g 10s 58c, buy at 1g 9s 89c or less · 72h low 99s 0c | median 1g 27s 25c | high 2g 55s 99c | last 24h (every 3h): 1g 27s 25c, 2g 0s 0c, 1g 95s 0c, 1g 94s 0c, 2g 55s 99c, 1g 99s 0c, 1g 0s 99c, 1g 10s 58c
 - Scarlet Belt: now 52s 0c, buy at 51s 46c or less · 72h low 44s 0c | median 60s 30c | high 1g 29s 99c | last 24h (every 3h): 67s 0c, 59s 59c, 59s 30c, 63s 60c, 59s 99c, 48s 0c, 48s 0c, 52s 0c
-- item 286989: now 7g 0s 0c, buy at 6g 90s 96c or less · 72h low 5g 99s 98c | median 8g 29s 0c | high 10g 40s 0c | last 24h (every 3h): 8g 29s 0c, 8g 28s 99c, 8g 0s 0c, 8g 28s 98c, 8g 28s 98c, 8g 28s 98c, 7g 75s 0c, 7g 0s 0c
 - Wild Steelbloom: now 72c, buy at 71c or less · 72h low 50c | median 84c | high 3s 40c | last 24h (every 3h): 78c, 70c, 73c, 68c, 84c, 2s 19c, 83c, 72c
 - Tender Crab Meat: now 6s 10c, buy at 6s 1c or less · 72h low 5s 64c | median 8s 22c | high 13s 62c | last 24h (every 3h): 8s 76c, 7s 26c, 7s 74c, 7s 0c, 6s 78c, 6s 61c, 6s 90c, 6s 10c
+- Crescent Edge: now 2g 50s 0c, buy at 2g 46s 12c or less · 72h low 2g 24s 0c | median 2g 85s 0c | high 5g 5s 0c | last 24h (every 3h): 3g 0s 0c, 4g 69s 0c, 3g 52s 99c, 3g 49s 99c, 3g 48s 48c, 2g 85s 0c, 2g 85s 0c, 2g 50s 0c
 - Seer's Mantle: now 5s 0c, buy at 4s 92c or less · 72h low 4s 0c | median 6s 0c | high 6s 78c | last 24h (every 3h): 4s 88c, 6s 0c, 5s 70c, 5s 70c, 5s 70c, 5s 0c, 5s 0c
 
 ## High now (sell if you hold)
