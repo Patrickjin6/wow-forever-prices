@@ -9,17 +9,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 195 at 3s 26c or less (cheapest now 2s 25c)
    2. Sell at: 3s 78c
    3. Profit: ~2g 22s 34c
-   - History: 72h low 2s 25c | median 3s 78c | high 7s 0c | last 24h (every 3h): 4s 55c, 4s 25c, 4s 20c, 3s 89c, 3s 39c, 3s 70c, 3s 1c, 2s 25c · bounced back 14/15 dips · ~1567 sold/day · normal · 23% relisted · yours sell in ~9h
+   - History: 72h low 2s 25c | median 3s 78c | high 7s 0c | last 24h (every 3h): 4s 55c, 4s 25c, 4s 20c, 3s 89c, 3s 39c, 3s 70c, 3s 1c, 2s 25c · bounced back 14/15 dips · ~1534 sold/day · normal · 23% relisted · yours sell in ~10h
 2. item 286980
    1. Buy: up to 13 at 38s 86c or less (cheapest now 25s 99c)
    2. Sell at: 45s 0c
    3. Profit: ~1g 78s 80c
-   - History: 72h low 25s 99c | median 45s 0c | high 50s 99c | last 24h (every 3h): 45s 99c, 45s 0c, 30s 36c, 45s 99c, 39s 90c, 45s 90c, 39s 0c, 25s 99c · bounced back 10/10 dips · ~64 sold/day · normal · 46% relisted · yours sell in ~5h
+   - History: 72h low 25s 99c | median 45s 0c | high 50s 99c | last 24h (every 3h): 45s 99c, 45s 0c, 30s 36c, 45s 99c, 39s 90c, 45s 90c, 39s 0c, 25s 99c · bounced back 10/10 dips · ~60 sold/day · normal · 46% relisted · yours sell in ~6h
 3. Greater Mender's Potion
    1. Buy: up to 523 at 66c or less (cheapest now 38c)
    2. Sell at: 77c
    3. Profit: ~1g 73s 92c
-   - History: 72h low 38c | median 88c | high 15s 76c | last 24h (every 3h): 79c, 75c, 47c, 64c, 1s 0c, 75c, 75c, 38c · bounced back 10/12 dips · ~2093 sold/day · normal · 32% relisted · yours sell in ~14h
+   - History: 72h low 38c | median 88c | high 15s 76c | last 24h (every 3h): 79c, 75c, 47c, 64c, 1s 0c, 75c, 75c, 38c · bounced back 10/12 dips · ~2093 sold/day · normal · 31% relisted · yours sell in ~14h
 4. Commonplace Herb Seeds
    1. Buy: up to 107 at 1s 63c or less (cheapest now 74c)
    2. Sell at: 1s 90c
@@ -29,7 +29,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 49s 74c or less (cheapest now 40s 68c)
    2. Sell at: 57s 60c
    3. Profit: ~14s 4c
-   - History: 72h low 25s 0c | median 59s 54c | high 1g 20s 0c | last 24h (every 3h): 79s 0c, 60s 0c, 50s 0c, 48s 74c, 65s 0c, 50s 9c, 59s 67c, 40s 68c · bounced back 17/17 dips · ~147 sold/day · fast · 42% relisted · yours sell in ~0h
+   - History: 72h low 25s 0c | median 59s 54c | high 1g 20s 0c | last 24h (every 3h): 79s 0c, 60s 0c, 50s 0c, 48s 74c, 65s 0c, 50s 9c, 59s 67c, 40s 68c · bounced back 17/17 dips · ~128 sold/day · normal · 43% relisted · yours sell in ~0h
 
 Total: 11g 98s 48c spent, ~6g 88s 36c profit.
 
@@ -45,13 +45,13 @@ Total: 11g 98s 48c spent, ~6g 88s 36c profit.
 ## Watch (close to buy price)
 
 - Ankh of Life: now 24g 50s 50c, buy at 25g 82s 25c or less · 72h low 24g 30s 50c | median 29g 99s 0c | high 49g 0s 99c | last 24h (every 3h): 29g 98s 0c, 25g 0s 0c, 30g 0s 0c, 31g 89s 98c, 31g 89s 99c, 29g 79s 99c, 25g 50s 50c, 24g 50s 50c
-- Gracious Cape: now 8g 50s 0c, buy at 8g 63s 63c or less · 72h low 5g 45s 99c | median 10g 0s 0c | high 21g 35s 15c | last 24h (every 3h): 17g 0s 0c, 17g 0s 0c, 14g 0s 0c, 12g 0s 0c, 10g 0s 0c, 10g 0s 0c, 9g 0s 0c, 8g 50s 0c
+- Gracious Cape: now 8g 50s 0c, buy at 8g 63s 62c or less · 72h low 5g 45s 99c | median 10g 0s 0c | high 21g 35s 15c | last 24h (every 3h): 17g 0s 0c, 17g 0s 0c, 14g 0s 0c, 12g 0s 0c, 10g 0s 0c, 10g 0s 0c, 9g 0s 0c, 8g 50s 0c
+- Silver-Thread Cuffs: now 14s 88c, buy at 14s 83c or less · 72h low 12s 0c | median 17s 19c | high 25s 0c | last 24h (every 3h): 19s 49c, 19s 49c, 19s 45c, 19s 22c, 19s 19c, 17s 19c, 16s 99c, 14s 88c
 - Golden Scale Bracers: now 15s 99c, buy at 15s 93c or less · 72h low 15s 83c | median 18s 66c | high 40s 0c | last 24h (every 3h): 21s 50c, 19s 60c, 19s 75c, 18s 0c, 19s 45c, 16s 49c, 18s 0c, 15s 99c
 - Myrmidon's Greaves: now 1g 11s 11c, buy at 1g 10s 52c or less · 72h low 1g 0s 0c | median 1g 27s 99c | high 1g 41s 99c | last 24h (every 3h): 1g 35s 98c, 1g 30s 0c, 1g 30s 0c, 1g 27s 99c, 1g 27s 99c, 1g 27s 99c, 1g 27s 99c, 1g 11s 11c
 - Perfect Deviate Scale: now 8s 99c, buy at 8s 91c or less · 72h low 8s 0c | median 10s 36c | high 96s 0c | last 24h (every 3h): 10s 89c, 9s 65c, 10s 75c, 10s 0c, 10s 64c, 10s 45c, 14s 8c, 8s 99c
 - The Butcher: now 6g 50s 0c, buy at 6g 43s 40c or less · 72h low 5g 0s 0c | median 7g 80s 0c | high 15g 0s 0c | last 24h (every 3h): 7g 45s 0c, 7g 40s 0c, 7g 0s 0c, 6g 55s 0c, 6g 55s 0c, 7g 99s 0c, 8g 0s 0c, 6g 50s 0c
 - Veteran Armor: now 6s 12c, buy at 6s 4c or less · 72h low 5s 80c | median 7s 0c | high 34s 0c | last 24h (every 3h): 7s 0c, 7s 0c, 6s 85c, 26s 88c, 8s 30c, 7s 0c, 7s 0c, 6s 12c
-- Elemental Water: now 10s 45c, buy at 10s 30c or less · 72h low 6s 39c | median 11s 94c | high 72s 85c | last 24h (every 3h): 17s 35c, 17s 15c, 16s 49c, 13s 99c, 11s 99c, 9s 90c, 9s 49c, 10s 45c
 
 ## High now (sell if you hold)
 
