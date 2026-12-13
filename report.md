@@ -9,12 +9,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 2 at 3g 62s 71c or less (cheapest now 2g 0s 0c)
    2. Sell at: 4g 19s 99c
    3. Profit: ~3g 97s 98c
-   - History: 72h low 2g 0s 0c | median 4g 19s 99c | high 14g 0s 98c | last 24h (every 3h): 2g 96s 99c, 4g 20s 0c, 12g 99s 99c, 7g 0s 0c, 6g 99s 98c, 4g 95s 0c, 4g 0s 0c, 2g 0s 0c · bounced back 3/4 dips · ~54 sold/day · normal · 49% relisted · yours sell in ~8h
+   - History: 72h low 2g 0s 0c | median 4g 19s 99c | high 14g 0s 98c | last 24h (every 3h): 2g 96s 99c, 4g 20s 0c, 12g 99s 99c, 7g 0s 0c, 6g 99s 98c, 4g 95s 0c, 4g 0s 0c, 2g 0s 0c · bounced back 3/4 dips · ~54 sold/day · normal · 48% relisted · yours sell in ~8h
 2. Upper Map Fragment
    1. Buy: up to 11 at 56s 13c or less (cheapest now 30s 0c)
    2. Sell at: 65s 0c
    3. Profit: ~2g 29s 20c
-   - History: 72h low 30s 0c | median 65s 0c | high 1g 0s 99c | last 24h (every 3h): 74s 0c, 80s 8c, 80s 83c, 55s 0c, 49s 25c, 64s 99c, 70s 0c, 30s 0c · bounced back 22/22 dips · ~177 sold/day · fast · 41% relisted · yours sell in ~2h
+   - History: 72h low 30s 0c | median 65s 0c | high 1g 0s 99c | last 24h (every 3h): 74s 0c, 80s 8c, 80s 83c, 55s 0c, 49s 25c, 64s 99c, 70s 0c, 30s 0c · bounced back 22/22 dips · ~174 sold/day · fast · 41% relisted · yours sell in ~2h
 3. Explosive Rocket
    1. Buy: up to 4 at 41s 2c or less (cheapest now 20s 0c)
    2. Sell at: 47s 50c
@@ -24,12 +24,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 464 at 55c or less (cheapest now 45c)
    2. Sell at: 64c
    3. Profit: ~59s 11c
-   - History: 72h low 34c | median 64c | high 1s 20c | last 24h (every 3h): 64c, 75c, 74c, 85c, 70c, 69c, 70c, 45c · bounced back 8/11 dips · ~3458 sold/day · fast · 20% relisted · yours sell in ~3h
+   - History: 72h low 34c | median 64c | high 1s 20c | last 24h (every 3h): 64c, 75c, 74c, 85c, 70c, 69c, 70c, 45c · bounced back 8/11 dips · ~3458 sold/day · fast · 19% relisted · yours sell in ~3h
 5. Scroll of Intellect II
    1. Buy: up to 32 at 1s 48c or less (cheapest now 1s 0c)
    2. Sell at: 1s 72c
    3. Profit: ~18s 78c
-   - History: 72h low 96c | median 1s 72c | high 11s 0c | last 24h (every 3h): 3s 0c, 2s 46c, 1s 15c, 2s 15c, 1s 93c, 1s 48c, 1s 79c, 1s 0c · bounced back 10/11 dips · ~299 sold/day · fast · 43% relisted · yours sell in ~3h
+   - History: 72h low 96c | median 1s 72c | high 11s 0c | last 24h (every 3h): 3s 0c, 2s 46c, 1s 15c, 2s 15c, 1s 93c, 1s 48c, 1s 79c, 1s 0c · bounced back 10/11 dips · ~272 sold/day · fast · 43% relisted · yours sell in ~3h
 6. Feral Shoulder Pads
    1. Buy: up to 1 at 15s 21c or less (cheapest now 8s 0c)
    2. Sell at: 17s 62c
@@ -39,12 +39,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 4s 99c or less (cheapest now 4s 70c)
    2. Sell at: 5s 78c
    3. Profit: ~80c
-   - History: 72h low 4s 40c | median 5s 78c | high 8s 14c | last 24h (every 3h): 6s 49c, 6s 0c, 5s 87c, 4s 80c, 6s 80c, 5s 98c, 5s 95c, 4s 70c · bounced back 12/12 dips · ~8282 sold/day · fast · 20% relisted · yours sell in ~0h
+   - History: 72h low 4s 40c | median 5s 78c | high 8s 14c | last 24h (every 3h): 6s 49c, 6s 0c, 5s 87c, 4s 80c, 6s 80c, 5s 98c, 5s 95c, 4s 70c · bounced back 12/12 dips · ~7883 sold/day · fast · 20% relisted · yours sell in ~0h
 8. Raw Rainbow Fin Albacore
    1. Buy: up to 2 at 12c or less (cheapest now 12c)
    2. Sell at: 14c
    3. Profit: ~4c
-   - History: 72h low 5c | median 14c | high 58c | last 24h (every 3h): 15c, 25c, 50c, 22c, 45c, 21c, 29c, 12c · bounced back 23/23 dips · ~3609 sold/day · normal · 16% relisted · yours sell in ~1h
+   - History: 72h low 5c | median 14c | high 58c | last 24h (every 3h): 15c, 25c, 50c, 22c, 45c, 21c, 29c, 12c · bounced back 23/23 dips · ~3556 sold/day · normal · 16% relisted · yours sell in ~1h
 
 Total: 11g 99s 60c spent, ~8g 15s 14c profit.
 
@@ -87,11 +87,11 @@ Total: 11g 99s 60c spent, ~8g 15s 14c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Tattered Cloth Boots: now 5s 0c · flags no-recovery
 - Hard Gold Leggings: now 1g 90s 0c · flags falling-24h
+- Tattered Cloth Boots: now 5s 0c · flags no-recovery
 - Scroll of Intellect IV: now 4s 42c · flags falling-24h
 - Manual: Leather Tourniquet: now 1g 47s 0c · flags falling-24h, sticky
-- Pattern: Mooncloth Robe: now 4g 0s 0c · flags falling-24h, no-recovery, sticky
+- Pattern: Mooncloth Robe: now 4g 0s 0c · flags falling-24h, glut, no-recovery, sticky
 - Scarlet Wristguards: now 49s 0c · flags sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
