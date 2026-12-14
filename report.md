@@ -9,12 +9,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 27 at 28s 71c or less (cheapest now 17s 44c)
    2. Sell at: 33s 24c
    3. Profit: ~3g 80s 54c
-   - History: 72h low 17s 44c | median 33s 24c | high 60s 95c | last 24h (every 3h): 50s 0c, 29s 0c, 34s 45c, 36s 0c, 30s 87c, 60s 95c, 29s 98c, 17s 44c · bounced back 14/14 dips · ~6676 sold/day · fast · 21% relisted · yours sell in ~5h
+   - History: 72h low 17s 44c | median 33s 24c | high 60s 95c | last 24h (every 3h): 50s 0c, 29s 0c, 34s 45c, 36s 0c, 30s 87c, 60s 95c, 29s 98c, 17s 44c · bounced back 14/14 dips · ~6448 sold/day · fast · 21% relisted · yours sell in ~5h
 2. Mithril Warhammer
    1. Buy: up to 4 at 1g 20s 90c or less (cheapest now 1g 10s 0c)
    2. Sell at: 1g 40s 0c
    3. Profit: ~92s 0c
-   - History: 72h low 66s 0c | median 1g 40s 0c | high 2g 50s 0c | last 24h (every 3h): 1g 40s 0c, 1g 30s 0c, 1g 30s 0c, 1g 40s 0c, 1g 40s 0c, 66s 0c, 1g 10s 0c · bounced back 3/3 dips · ~30 sold/day · fast · 35% relisted · yours sell in ~6h
+   - History: 72h low 66s 0c | median 1g 40s 0c | high 2g 50s 0c | last 24h (every 3h): 1g 40s 0c, 1g 30s 0c, 1g 30s 0c, 1g 40s 0c, 1g 40s 0c, 66s 0c, 1g 10s 0c · bounced back 3/3 dips · ~30 sold/day · fast · 35% relisted · yours sell in ~7h
 3. Raw Glossy Mightfish
    1. Buy: up to 631 at 33c or less (cheapest now 23c)
    2. Sell at: 39c
@@ -44,17 +44,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 4s 23c or less (cheapest now 1s 0c)
    2. Sell at: 4s 90c
    3. Profit: ~3s 66c
-   - History: 72h low 97c | median 4s 90c | high 5s 79c | last 24h (every 3h): 5s 0c, 4s 99c, 4s 75c, 4s 45c, 4s 87c, 4s 50c, 4s 22c, 1s 0c · bounced back 15/15 dips · ~65788 sold/day · fast · 22% relisted · yours sell in ~0h
+   - History: 72h low 97c | median 4s 90c | high 5s 79c | last 24h (every 3h): 5s 0c, 4s 99c, 4s 75c, 4s 45c, 4s 87c, 4s 50c, 4s 22c, 1s 0c · bounced back 15/15 dips · ~63570 sold/day · fast · 22% relisted · yours sell in ~0h
 9. Elixir of Minor Force
    1. Buy: up to 45 at 34c or less (cheapest now 29c)
    2. Sell at: 40c
    3. Profit: ~3s 0c
-   - History: 72h low 25c | median 40c | high 3s 60c | last 24h (every 3h): 36c, 39c, 1s 25c, 50c, 55c, 48c, 58c, 29c · bounced back 6/6 dips · ~1920 sold/day · normal · 15% relisted · yours sell in ~1h
+   - History: 72h low 25c | median 40c | high 3s 60c | last 24h (every 3h): 36c, 39c, 1s 25c, 50c, 55c, 48c, 58c, 29c · bounced back 6/6 dips · ~1830 sold/day · normal · 15% relisted · yours sell in ~1h
 10. Scroll: OMIT KESA
    1. Buy: up to 1 at 4s 31c or less (cheapest now 2s 40c)
    2. Sell at: 5s 0c
    3. Profit: ~2s 35c
-   - History: 72h low 2s 40c | median 5s 0c | high 19s 78c | last 24h (every 3h): 10s 0c, 5s 0c, 7s 99c, 3s 90c, 3s 85c, 4s 48c, 6s 46c, 2s 40c · bounced back 20/20 dips · ~784 sold/day · fast · 37% relisted · yours sell in ~0h
+   - History: 72h low 2s 40c | median 5s 0c | high 19s 78c | last 24h (every 3h): 10s 0c, 5s 0c, 7s 99c, 3s 90c, 3s 85c, 4s 48c, 6s 46c, 2s 40c · bounced back 20/20 dips · ~660 sold/day · fast · 39% relisted · yours sell in ~0h
 
 Total: 11g 99s 51c spent, ~6g 60s 12c profit.
 
@@ -100,8 +100,8 @@ Total: 11g 99s 51c spent, ~6g 60s 12c profit.
 - Craftsman's Writ: Rough Bronze Leggings: now 29s 99c · flags falling-24h, no-recovery, sticky
 - Five of Warlords: now 3g 88s 87c · flags no-recovery, sticky
 - Torn Bear Pelt: now 2s 13c · flags no-recovery
-- Green Tea Leaf: now 30s 99c · flags no-recovery
 - Venomspew Gloves: now 2g 36s 0c · flags falling-24h, no-recovery
 - Elemental Sharpening Stone: now 2g 25s 98c · flags no-recovery
+- Two of Portals: now 2g 45s 0c · flags falling-24h, no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
