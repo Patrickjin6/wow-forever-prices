@@ -14,7 +14,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 2 at 1g 46s 81c or less (cheapest now 1g 0s 0c)
    2. Sell at: 1g 70s 0c
    3. Profit: ~1g 23s 0c
-   - History: 72h low 1g 0s 0c | median 1g 70s 0c | high 2g 0s 0c | last 24h (every 3h): 1g 77s 99c, 1g 40s 0c, 1g 40s 0c, 1g 40s 0c, 1g 99s 0c, 1g 99s 0c, 1g 99s 0c, 1g 0s 0c · bounced back 7/7 dips · ~16 sold/day · fast · 38% relisted · yours sell in ~3h
+   - History: 72h low 1g 0s 0c | median 1g 70s 0c | high 2g 0s 0c | last 24h (every 3h): 1g 77s 99c, 1g 40s 0c, 1g 40s 0c, 1g 40s 0c, 1g 99s 0c, 1g 99s 0c, 1g 99s 0c, 1g 0s 0c · bounced back 7/7 dips · ~16 sold/day · fast · 36% relisted · yours sell in ~3h
 3. Ring of the Moon
    1. Buy: up to 7 at 75s 8c or less (cheapest now 66s 0c)
    2. Sell at: 86s 94c
@@ -29,7 +29,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 44 at 17c or less (cheapest now 14c)
    2. Sell at: 20c
    3. Profit: ~1s 98c
-   - History: 72h low 14c | median 20c | high 2s 9c | last 24h (every 3h): 23c, 95c, 33c, 23c, 23c, 20c, 21c, 14c · bounced back 20/20 dips · ~2173 sold/day · normal · 41% relisted · yours sell in ~2h
+   - History: 72h low 14c | median 20c | high 2s 9c | last 24h (every 3h): 23c, 95c, 33c, 23c, 23c, 20c, 21c, 14c · bounced back 20/20 dips · ~2116 sold/day · normal · 41% relisted · yours sell in ~2h
 6. Worn Leather Vest
    1. Buy: up to 4 at 80c or less (cheapest now 50c)
    2. Sell at: 93c
@@ -78,10 +78,10 @@ Total: 11g 93s 93c spent, ~4g 5s 94c profit.
 ## Risky (profitable on paper, don't buy)
 
 - Redridge Goulash: now 8s 99c · flags no-recovery
-- Craftsman's Writ: Silver Skeleton Key: now 9s 99c · flags no-recovery
 - Craftsman's Writ: Elixir of Wisdom: now 22s 99c · flags falling-24h, no-recovery, sticky
+- Craftsman's Writ: Silver Skeleton Key: now 9s 99c · flags no-recovery
 - The Greatest Race of Hunters: now 99s 0c · flags no-recovery, sticky
-- Cloudy Gustwoven Trousers: now 9s 98c · flags no-recovery
 - Four of Portals: now 2g 11s 0c · flags falling-24h, no-recovery, sticky
+- Mageroyal: now 38c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
