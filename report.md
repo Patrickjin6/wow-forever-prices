@@ -9,44 +9,39 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 54 at 10s 35c or less (cheapest now 8s 39c)
    2. Sell at: 11s 99c
    3. Profit: ~1g 43s 81c
-   - History: 72h low 8s 35c | median 11s 99c | high 66s 0c | last 24h (every 3h): 13s 90c, 14s 89c, 12s 55c, 10s 70c, 11s 40c, 12s 0c, 8s 82c, 8s 39c · bounced back 14/15 dips · ~1902 sold/day · fast · 38% relisted · yours sell in ~5h
+   - History: 72h low 8s 35c | median 11s 99c | high 66s 0c | last 24h (every 3h): 13s 90c, 14s 89c, 12s 55c, 10s 70c, 11s 40c, 12s 0c, 8s 82c, 8s 39c · bounced back 14/15 dips · ~1902 sold/day · fast · 37% relisted · yours sell in ~5h
 2. Toughened Leather Gloves
-   1. Buy: up to 11 at 50s 85c or less (cheapest now 43s 50c)
-   2. Sell at: 58s 89c
-   3. Profit: ~1g 35s 41c
-   - History: 72h low 43s 0c | median 59s 59c | high 70s 0c | last 24h (every 3h): 63s 0c, 60s 0c, 62s 0c, 58s 99c, 50s 50c, 45s 0c, 43s 50c, 43s 50c · bounced back 5/6 dips · ~150 sold/day · normal · 42% relisted · yours sell in ~14h
-3. Raw Sagefish
-   1. Buy: up to 392 at 59c or less (cheapest now 50c)
-   2. Sell at: 69c
-   3. Profit: ~51s 96c
-   - History: 72h low 33c | median 69c | high 3s 98c | last 24h (every 3h): 3s 98c, 2s 35c, 1s 40c, 1s 13c, 76c, 80c, 50c, 50c · bounced back 8/11 dips · ~1568 sold/day · normal · 27% relisted · yours sell in ~9h
-4. Truefaith Gloves
-   1. Buy: up to 1 at 16s 79c or less (cheapest now 14s 0c)
-   2. Sell at: 19s 45c
-   3. Profit: ~4s 48c
-   - History: 72h low 14s 0c | median 19s 99c | high 25s 0c | last 24h (every 3h): 19s 50c, 19s 45c, 14s 0c, 15s 0c, 19s 50c, 19s 50c, 14s 0c · bounced back 4/4 dips · ~38 sold/day · fast · 35% relisted · yours sell in ~1h
+   1. Buy: up to 11 at 50s 8c or less (cheapest now 43s 50c)
+   2. Sell at: 57s 99c
+   3. Profit: ~1g 26s 1c
+   - History: 72h low 43s 0c | median 59s 59c | high 70s 0c | last 24h (every 3h): 63s 0c, 60s 0c, 62s 0c, 58s 99c, 50s 50c, 45s 0c, 43s 50c, 43s 50c · bounced back 4/5 dips · ~146 sold/day · normal · 42% relisted · yours sell in ~12h
+3. Ring of the Moon
+   1. Buy: up to 3 at 76s 63c or less (cheapest now 67s 0c)
+   2. Sell at: 88s 74c
+   3. Profit: ~51s 91c
+   - History: 72h low 50s 94c | median 88s 74c | high 1g 51s 5c | last 24h (every 3h): 98s 0c, 97s 0c, 98s 0c, 70s 88c, 95s 0c, 79s 99c, 90s 0c, 67s 0c · bounced back 15/18 dips · ~35 sold/day · fast · 43% relisted · yours sell in ~3h
+4. Scroll of Strength II
+   1. Buy: up to 12 at 3s 83c or less (cheapest now 2s 99c)
+   2. Sell at: 4s 37c
+   3. Profit: ~13s 91c
+   - History: 72h low 2s 0c | median 4s 52c | high 10s 90c | last 24h (every 3h): 8s 49c, 5s 0c, 4s 93c, 4s 88c, 4s 74c, 3s 99c, 3s 90c, 2s 99c · bounced back 19/19 dips · ~132 sold/day · normal · 45% relisted · yours sell in ~12h
 5. Lambent Scale Bracers
    1. Buy: up to 1 at 11s 87c or less (cheapest now 10s 0c)
    2. Sell at: 13s 76c
    3. Profit: ~3s 7c
    - History: 72h low 10s 0c | median 13s 76c | high 14s 0c | last 24h (every 3h): 13s 91c, 13s 50c, 13s 90c, 13s 90c, 12s 64c, 13s 76c, 12s 44c, 10s 0c · bounced back 2/2 dips · ~24 sold/day · fast · 44% relisted · yours sell in ~5h
-6. Runed Copper Breastplate
-   1. Buy: up to 1 at 11s 23c or less (cheapest now 10s 0c)
-   2. Sell at: 13s 1c
-   3. Profit: ~2s 36c
-   - History: 72h low 10s 0c | median 13s 1c | high 20s 0c | last 24h (every 3h): 13s 0c, 15s 0c, 20s 0c, 10s 0c · bounced back 3/3 dips · ~25 sold/day · fast · 18% relisted · yours sell in ~1h
-7. Worn Leather Vest
+6. Worn Leather Vest
    1. Buy: up to 2 at 81c or less (cheapest now 50c)
    2. Sell at: 94c
    3. Profit: ~79c
    - History: 72h low 44c | median 95c | high 1s 0c | last 24h (every 3h): 99c, 99c, 94c, 93c, 44c, 77c, 1s 0c, 50c · bounced back 5/6 dips · ~20 sold/day · fast · 25% relisted · yours sell in ~2h
-8. Coarse Thread
+7. Coarse Thread
    1. Buy: up to 1 at 11c or less (cheapest now 11c)
    2. Sell at: 13c
    3. Profit: ~1c
-   - History: 72h low 9c | median 14c | high 60c | last 24h (every 3h): 15c, 13c, 29c, 13c, 13c, 13c, 11c, 11c · bounced back 7/8 dips · ~9398 sold/day · fast · 2% relisted · yours sell in ~6h
+   - History: 72h low 9c | median 14c | high 60c | last 24h (every 3h): 15c, 13c, 29c, 13c, 13c, 13c, 11c, 11c · bounced back 7/8 dips · ~9254 sold/day · fast · 2% relisted · yours sell in ~6h
 
-Total: 11g 91s 38c spent, ~3g 41s 88c profit.
+Total: 11g 99s 29c spent, ~3g 39s 50c profit.
 
 ## Your holdings
 
@@ -91,7 +86,7 @@ Total: 11g 91s 38c spent, ~3g 41s 88c profit.
 - Libram of Constitution: now 35s 0c · flags falling-24h, no-recovery, sticky
 - Recipe: Mighty Rage Potion: now 1g 40s 69c · flags falling-24h, no-recovery, sticky
 - Redridge Goulash: now 8s 99c · flags no-recovery
-- Schematic: Craftsman's Monocle: now 2g 5s 0c · flags falling-24h, no-recovery, sticky
-- Thundering Charm: now 2s 90c · flags falling-24h, no-recovery
+- Craftsman's Writ: Silver Skeleton Key: now 9s 99c · flags no-recovery
+- Ring of the Underwood: now 4g 0s 0c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
