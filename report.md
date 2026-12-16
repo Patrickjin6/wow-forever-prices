@@ -14,17 +14,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 24 at 24s 54c or less (cheapest now 19s 70c)
    2. Sell at: 28s 42c
    3. Profit: ~1g 75s 18c
-   - History: 72h low 15s 0c | median 28s 42c | high 74s 0c | last 24h (every 3h): 30s 0c, 29s 0c, 32s 21c, 31s 46c, 28s 50c, 59s 99c, 31s 98c, 19s 70c · bounced back 7/7 dips · ~860 sold/day · normal · 35% relisted · yours sell in ~3h
+   - History: 72h low 15s 0c | median 28s 42c | high 74s 0c | last 24h (every 3h): 30s 0c, 29s 0c, 32s 21c, 31s 46c, 28s 50c, 59s 99c, 31s 98c, 19s 70c · bounced back 7/7 dips · ~858 sold/day · normal · 35% relisted · yours sell in ~3h
 3. Upper Map Fragment
    1. Buy: up to 7 at 43s 18c or less (cheapest now 30s 99c)
    2. Sell at: 50s 0c
    3. Profit: ~1g 4s 24c
-   - History: 72h low 19s 75c | median 50s 0c | high 80s 85c | last 24h (every 3h): 68s 99c, 60s 0c, 50s 99c, 35s 99c, 20s 0c, 45s 99c, 70s 0c, 30s 99c · bounced back 13/13 dips · ~142 sold/day · fast · 32% relisted · yours sell in ~1h
+   - History: 72h low 19s 75c | median 50s 0c | high 80s 85c | last 24h (every 3h): 68s 99c, 60s 0c, 50s 99c, 35s 99c, 20s 0c, 45s 99c, 70s 0c, 30s 99c · bounced back 13/13 dips · ~142 sold/day · fast · 31% relisted · yours sell in ~1h
 4. Elixir of Minor Strength
    1. Buy: up to 72 at 1s 20c or less (cheapest now 99c)
    2. Sell at: 1s 39c
    3. Profit: ~23s 54c
-   - History: 72h low 99c | median 1s 39c | high 3s 66c | last 24h (every 3h): 1s 49c, 1s 50c, 1s 20c, 1s 37c, 1s 36c, 1s 19c, 1s 60c, 99c · bounced back 13/14 dips · ~1368 sold/day · normal · 15% relisted · yours sell in ~1h
+   - History: 72h low 99c | median 1s 39c | high 3s 66c | last 24h (every 3h): 1s 49c, 1s 50c, 1s 20c, 1s 37c, 1s 36c, 1s 19c, 1s 60c, 99c · bounced back 13/14 dips · ~1368 sold/day · normal · 14% relisted · yours sell in ~1h
 
 Total: 11g 98s 58c spent, ~7g 83s 27c profit.
 
@@ -54,12 +54,12 @@ Total: 11g 98s 58c spent, ~7g 83s 27c profit.
 - Craftsman's Writ: Radiant Belt: 14s 99c vs usual ~5c
 - Goretusk Liver Pie: 13g 1s 0c vs usual ~5s 0c
 - item 279537: 2g 35s 0c vs usual ~1s 50c
-- Brawler's Pants: 1g 1s 1c vs usual ~65c
 - Triage Tea: 14g 14s 0c vs usual ~10s 0c
 - Brawler Gloves: 100g 0s 0c vs usual ~1g 0s 0c
 - Crimson Lotus: 48s 0c vs usual ~50c
 - Craftsman's Writ: Major Rejuvenation Potion: 50s 0c vs usual ~55c
 - The Shaft of Tsol: 30s 0c vs usual ~46c
+- Craftsman's Writ: Soul Pouch: 9s 97c vs usual ~16c
 
 ## Blackwater (buy on Horde, sell at a neutral AH, 15% cut)
 
