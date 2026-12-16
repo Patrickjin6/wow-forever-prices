@@ -14,17 +14,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 120 at 4s 22c or less (cheapest now 4s 0c)
    2. Sell at: 4s 89c
    3. Profit: ~77s 46c
-   - History: 72h low 3s 12c | median 4s 89c | high 15s 0c | last 24h (every 3h): 14s 68c, 13s 15c, 7s 29c, 3s 50c, 5s 10c, 5s 20c, 3s 96c, 4s 0c · bounced back 15/15 dips · ~21855 sold/day · fast · 15% relisted · yours sell in ~2h
+   - History: 72h low 3s 12c | median 4s 89c | high 15s 0c | last 24h (every 3h): 14s 68c, 13s 15c, 7s 29c, 3s 50c, 5s 10c, 5s 20c, 3s 96c, 4s 0c · bounced back 15/15 dips · ~21544 sold/day · fast · 15% relisted · yours sell in ~2h
 3. Razor Arrow
    1. Buy: up to 3964 at 2c or less (cheapest now 2c)
    2. Sell at: 3c
    3. Profit: ~33s 69c
-   - History: 72h low 2c | median 3c | high 4c | last 24h (every 3h): 3c, 2c, 3c, 3c, 3c, 2c, 2c, 2c · bounced back 11/12 dips · ~234946 sold/day · fast · 3% relisted · yours sell in ~0h
+   - History: 72h low 2c | median 3c | high 4c | last 24h (every 3h): 3c, 2c, 3c, 3c, 3c, 2c, 2c, 2c · bounced back 11/12 dips · ~231740 sold/day · fast · 3% relisted · yours sell in ~0h
 4. Mageweave Cloth
    1. Buy: up to 20 at 4s 30c or less (cheapest now 3s 11c)
    2. Sell at: 4s 99c
    3. Profit: ~32s 61c
-   - History: 72h low 3s 9c | median 5s 4c | high 6s 0c | last 24h (every 3h): 5s 8c, 5s 17c, 4s 95c, 5s 0c, 4s 88c, 5s 0c, 5s 4c, 3s 11c · bounced back 15/15 dips · ~38249 sold/day · fast · 20% relisted · yours sell in ~0h
+   - History: 72h low 3s 9c | median 5s 4c | high 6s 0c | last 24h (every 3h): 5s 8c, 5s 17c, 4s 95c, 5s 0c, 4s 88c, 5s 0c, 5s 4c, 3s 11c · bounced back 15/15 dips · ~37922 sold/day · fast · 20% relisted · yours sell in ~0h
 5. Enduring Cape
    1. Buy: up to 2 at 35s 40c or less (cheapest now 26s 0c)
    2. Sell at: 41s 0c
@@ -39,12 +39,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 28s 2c or less (cheapest now 25s 0c)
    2. Sell at: 32s 45c
    3. Profit: ~5s 83c
-   - History: 72h low 10s 0c | median 32s 45c | high 1g 0s 0c | last 24h (every 3h): 55s 0c, 1g 0s 0c, 75s 94c, 69s 69c, 69s 0c, 55s 0c, 25s 0c · bounced back 12/13 dips · ~14 sold/day · normal · 33% relisted · yours sell in ~5h
+   - History: 72h low 10s 0c | median 32s 45c | high 1g 0s 0c | last 24h (every 3h): 55s 0c, 1g 0s 0c, 75s 94c, 69s 69c, 69s 0c, 55s 0c, 25s 0c · bounced back 12/13 dips · ~12 sold/day · normal · 33% relisted · yours sell in ~6h
 8. Slimy Murloc Scale
    1. Buy: up to 3 at 1s 25c or less (cheapest now 1s 0c)
    2. Sell at: 1s 45c
    3. Profit: ~1s 13c
-   - History: 72h low 85c | median 1s 45c | high 14s 94c | last 24h (every 3h): 14s 94c, 4s 0c, 2s 25c, 1s 79c, 1s 76c, 1s 30c, 1s 63c, 1s 0c · bounced back 14/14 dips · ~549 sold/day · normal · 28% relisted · yours sell in ~2h
+   - History: 72h low 85c | median 1s 45c | high 14s 94c | last 24h (every 3h): 14s 94c, 4s 0c, 2s 25c, 1s 79c, 1s 76c, 1s 30c, 1s 63c, 1s 0c · bounced back 14/14 dips · ~520 sold/day · normal · 27% relisted · yours sell in ~2h
 9. Battered Buckler
    1. Buy: up to 1 at 3s 43c or less (cheapest now 2s 75c)
    2. Sell at: 3s 98c
@@ -54,12 +54,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 15 at 4c or less (cheapest now 2c)
    2. Sell at: 5c
    3. Profit: ~41c
-   - History: 72h low 1c | median 5c | high 49s 98c | last 24h (every 3h): 36c, 14c, 32c, 1c, 18c, 38c, 77c, 2c · bounced back 26/26 dips · ~1788 sold/day · normal · 20% relisted · yours sell in ~0h
+   - History: 72h low 1c | median 5c | high 49s 98c | last 24h (every 3h): 36c, 14c, 32c, 1c, 18c, 38c, 77c, 2c · bounced back 26/26 dips · ~1788 sold/day · normal · 19% relisted · yours sell in ~0h
 11. Lesser Healing Potion
    1. Buy: up to 5 at 20c or less (cheapest now 20c)
    2. Sell at: 24c
    3. Profit: ~14c
-   - History: 72h low 20c | median 25c | high 25c | last 24h (every 3h): 25c, 25c, 25c, 25c, 25c, 25c, 25c, 20c · bounced back 2/2 dips · ~1612 sold/day · normal · 9% relisted · yours sell in ~0h
+   - History: 72h low 20c | median 25c | high 25c | last 24h (every 3h): 25c, 25c, 25c, 25c, 25c, 25c, 25c, 20c · bounced back 2/2 dips · ~1564 sold/day · normal · 9% relisted · yours sell in ~0h
 
 Total: 11g 99s 3c spent, ~3g 23s 26c profit.
 
@@ -106,7 +106,7 @@ Total: 11g 99s 3c spent, ~3g 23s 26c profit.
 - Icy Cloak: now 1g 0s 0c · flags no-recovery
 - Three of Warlords: now 4g 0s 0c · flags falling-24h, sticky
 - Pattern: Heavy Scorpid Leggings: now 98s 69c · flags falling-24h, no-recovery, sticky
-- Pattern: Heavy Scorpid Vest: now 2g 29s 99c · flags falling-24h, no-recovery
 - Pattern: Green Holiday Shirt: now 48s 97c · flags falling-24h, thin-history, no-recovery, sticky
+- Devout Gloves: now 4g 40s 0c · flags falling-24h, no-recovery, sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
