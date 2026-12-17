@@ -14,17 +14,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 6g 5s 40c or less (cheapest now 4g 50s 0c)
    2. Sell at: 7g 0s 99c
    3. Profit: ~2g 15s 94c
-   - History: 72h low 4g 50s 0c | median 7g 0s 99c | high 15g 50s 44c | last 24h (every 3h): 7g 88s 12c, 7g 99s 12c, 9g 50s 0c, 9g 50s 0c, 9g 50s 0c, 9g 50s 0c, 9g 50s 0c, 4g 50s 0c · bounced back 3/3 dips · ~10 sold/day · normal · 47% relisted · yours sell in ~2h
+   - History: 72h low 4g 50s 0c | median 7g 0s 99c | high 15g 50s 44c | last 24h (every 3h): 7g 88s 12c, 7g 99s 12c, 9g 50s 0c, 9g 50s 0c, 9g 50s 0c, 9g 50s 0c, 9g 50s 0c, 4g 50s 0c · bounced back 3/3 dips · ~10 sold/day · normal · 46% relisted · yours sell in ~2h
 3. Pattern: Tooled Leather Pants
    1. Buy: up to 1 at 3g 27s 41c or less (cheapest now 2g 10s 0c)
    2. Sell at: 3g 79s 11c
    3. Profit: ~1g 50s 15c
    - History: 72h low 2g 10s 0c | median 3g 80s 0c | high 3g 80s 98c | last 24h (every 3h): 3g 79s 11c, 3g 79s 11c, 3g 79s 11c, 3g 79s 11c, 2g 10s 0c · bounced back 3/4 dips · ~10 sold/day · fast · 14% relisted · yours sell in ~7h
 4. Fish Oil
-   1. Buy: up to 1164 at 14c or less (cheapest now 8c)
+   1. Buy: up to 1104 at 14c or less (cheapest now 8c)
    2. Sell at: 17c
-   3. Profit: ~94s 30c
-   - History: 72h low 8c | median 17c | high 97c | last 24h (every 3h): 16c, 19c, 28c, 26c, 22c, 23c, 40c, 8c · bounced back 17/17 dips · ~5004 sold/day · fast · 18% relisted · yours sell in ~6h
+   3. Profit: ~89s 98c
+   - History: 72h low 8c | median 17c | high 97c | last 24h (every 3h): 16c, 19c, 28c, 26c, 22c, 23c, 40c, 8c · bounced back 17/17 dips · ~4418 sold/day · fast · 19% relisted · yours sell in ~6h
 5. Scorpid Stinger
    1. Buy: up to 19 at 18c or less (cheapest now 15c)
    2. Sell at: 21c
@@ -34,9 +34,9 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 1s 18c or less (cheapest now 1s 5c)
    2. Sell at: 1s 37c
    3. Profit: ~25c
-   - History: 72h low 99c | median 1s 37c | high 3s 66c | last 24h (every 3h): 2s 5c, 1s 92c, 1s 28c, 1s 91c, 1s 88c, 1s 42c, 1s 0c, 1s 5c · bounced back 10/12 dips · ~1306 sold/day · normal · 18% relisted · yours sell in ~8h
+   - History: 72h low 99c | median 1s 37c | high 3s 66c | last 24h (every 3h): 2s 5c, 1s 92c, 1s 28c, 1s 91c, 1s 88c, 1s 42c, 1s 0c, 1s 5c · bounced back 10/12 dips · ~1302 sold/day · normal · 18% relisted · yours sell in ~8h
 
-Total: 11g 97s 59c spent, ~6g 81s 83c profit.
+Total: 11g 92s 22c spent, ~6g 77s 51c profit.
 
 ## Your holdings
 
@@ -82,6 +82,6 @@ Total: 11g 97s 59c spent, ~6g 81s 83c profit.
 - Giant Scrambled Eggs: now 16s 71c · flags falling-24h, thin-history, no-recovery
 - Ironforge Breastplate: now 50s 0c · flags no-recovery
 - Pattern: Truefaith Vestments: now 2g 0s 0c · flags falling-24h, no-recovery, sticky
-- Prospector Axe: now 2g 0s 0c · flags falling-24h, no-recovery
+- Prospector Axe: now 2g 0s 0c · flags falling-24h, no-recovery, sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
