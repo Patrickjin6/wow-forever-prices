@@ -9,12 +9,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 13 at 43s 40c or less (cheapest now 30s 26c)
    2. Sell at: 50s 26c
    3. Profit: ~2g 27s 33c
-   - History: 72h low 30s 26c | median 50s 48c | high 50s 98c | last 24h (every 3h): 50s 29c, 50s 28c, 50s 28c, 50s 28c, 50s 27c, 30s 26c, 30s 26c, 30s 26c · bounced back 2/2 dips · ~52 sold/day · normal · 25% relisted · yours sell in ~12h
+   - History: 72h low 30s 26c | median 50s 48c | high 50s 98c | last 24h (every 3h): 50s 29c, 50s 28c, 50s 28c, 50s 28c, 50s 27c, 30s 26c, 30s 26c, 30s 26c · bounced back 2/2 dips · ~52 sold/day · normal · 26% relisted · yours sell in ~12h
 2. Razor Arrow
    1. Buy: up to 22283 at 2c or less (cheapest now 2c)
    2. Sell at: 3c
    3. Profit: ~1g 89s 41c
-   - History: 72h low 1c | median 3c | high 4c | last 24h (every 3h): 2c, 1c, 3c, 3c, 3c, 3c, 3c, 2c · bounced back 11/12 dips · ~181785 sold/day · fast · 2% relisted · yours sell in ~3h
+   - History: 72h low 1c | median 3c | high 4c | last 24h (every 3h): 2c, 1c, 3c, 3c, 3c, 3c, 3c, 2c · bounced back 11/12 dips · ~179839 sold/day · fast · 2% relisted · yours sell in ~3h
 3. Pattern: Wicked Leather Belt
    1. Buy: up to 1 at 3g 85s 16c or less (cheapest now 3g 34s 15c)
    2. Sell at: 4g 45s 98c
@@ -24,17 +24,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 13 at 1s 64c or less (cheapest now 1s 30c)
    2. Sell at: 1s 90c
    3. Profit: ~6s 56c
-   - History: 72h low 1s 30c | median 1s 90c | high 2s 0c | last 24h (every 3h): 1s 89c, 1s 89c, 1s 89c, 1s 95c, 1s 90c, 1s 75c, 1s 50c, 1s 30c · bounced back 12/12 dips · ~108 sold/day · normal · 41% relisted · yours sell in ~3h
+   - History: 72h low 1s 30c | median 1s 90c | high 2s 0c | last 24h (every 3h): 1s 89c, 1s 89c, 1s 89c, 1s 95c, 1s 90c, 1s 75c, 1s 50c, 1s 30c · bounced back 12/12 dips · ~108 sold/day · normal · 40% relisted · yours sell in ~3h
 5. Stranglekelp
    1. Buy: up to 4 at 1s 83c or less (cheapest now 1s 50c)
    2. Sell at: 2s 13c
    3. Profit: ~2s 9c
-   - History: 72h low 1s 45c | median 2s 13c | high 11s 89c | last 24h (every 3h): 2s 98c, 2s 67c, 2s 0c, 2s 19c, 2s 10c, 2s 12c, 2s 28c, 1s 50c · bounced back 11/11 dips · ~5628 sold/day · normal · 27% relisted · yours sell in ~2h
+   - History: 72h low 1s 45c | median 2s 13c | high 11s 89c | last 24h (every 3h): 2s 98c, 2s 67c, 2s 0c, 2s 19c, 2s 10c, 2s 12c, 2s 28c, 1s 50c · bounced back 11/11 dips · ~5070 sold/day · normal · 28% relisted · yours sell in ~2h
 6. Worn Leather Vest
    1. Buy: up to 2 at 79c or less (cheapest now 77c)
    2. Sell at: 92c
    3. Profit: ~20c
-   - History: 72h low 44c | median 92c | high 2s 49c | last 24h (every 3h): 1s 0c, 1s 0c, 1s 0c, 1s 0c, 99c, 1s 0c, 1s 0c, 77c · bounced back 6/6 dips · ~16 sold/day · normal · 21% relisted · yours sell in ~3h
+   - History: 72h low 44c | median 92c | high 2s 49c | last 24h (every 3h): 1s 0c, 1s 0c, 1s 0c, 1s 0c, 99c, 1s 0c, 1s 0c, 77c · bounced back 6/6 dips · ~16 sold/day · normal · 20% relisted · yours sell in ~3h
 
 Total: 11g 97s 63c spent, ~5g 15s 12c profit.
 
@@ -78,10 +78,10 @@ Total: 11g 97s 63c spent, ~5g 15s 12c profit.
 ## Risky (profitable on paper, don't buy)
 
 - Gustberry Juice: now 80c · flags falling-24h, glut
-- Heavy Scorpid Gauntlet: now 1g 13s 29c · flags falling-24h, no-recovery
-- Gnoll Punisher: now 1g 10s 0c · flags no-recovery
+- Heavy Scorpid Gauntlet: now 1g 13s 29c · flags falling-24h, glut, no-recovery, sticky
 - Raw Winter Squid: now 76c · flags no-recovery
 - Earthenweave Leggings: now 2g 0s 0c · flags no-recovery
 - Skull Splitting Crossbow: now 4g 0s 0c · flags falling-24h, no-recovery
+- Bloodspiller: now 2g 0s 98c · flags falling-24h, no-recovery, sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
