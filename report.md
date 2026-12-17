@@ -9,7 +9,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 7 at 79s 45c or less (cheapest now 66s 50c)
    2. Sell at: 92s 0c
    3. Profit: ~1g 45s 30c
-   - History: 72h low 60s 0c | median 92s 0c | high 1g 30s 0c | last 24h (every 3h): 90s 0c, 99s 0c, 1g 29s 99c, 1g 0s 0c, 99s 99c, 60s 0c, 65s 0c, 66s 50c · bounced back 6/6 dips · ~38 sold/day · fast · 33% relisted · yours sell in ~6h
+   - History: 72h low 60s 0c | median 92s 0c | high 1g 30s 0c | last 24h (every 3h): 90s 0c, 99s 0c, 1g 29s 99c, 1g 0s 0c, 99s 99c, 60s 0c, 65s 0c, 66s 50c · bounced back 6/6 dips · ~38 sold/day · fast · 31% relisted · yours sell in ~6h
 2. Raw Mithril Head Trout
    1. Buy: up to 927 at 58c or less (cheapest now 51c)
    2. Sell at: 68c
@@ -19,7 +19,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 45 at 5s 18c or less (cheapest now 2s 98c)
    2. Sell at: 6s 0c
    3. Profit: ~71s 57c
-   - History: 72h low 1s 99c | median 6s 0c | high 19s 0c | last 24h (every 3h): 4s 0c, 9s 0c, 14s 67c, 9s 94c, 5s 49c, 7s 0c, 5s 0c, 2s 98c · bounced back 14/14 dips · ~565 sold/day · fast · 33% relisted · yours sell in ~2h
+   - History: 72h low 1s 99c | median 6s 0c | high 19s 0c | last 24h (every 3h): 4s 0c, 9s 0c, 14s 67c, 9s 94c, 5s 49c, 7s 0c, 5s 0c, 2s 98c · bounced back 14/14 dips · ~520 sold/day · fast · 33% relisted · yours sell in ~2h
 4. Strong Fishing Pole
    1. Buy: up to 2 at 31s 28c or less (cheapest now 24s 99c)
    2. Sell at: 36s 23c
@@ -39,12 +39,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 3 at 13c or less (cheapest now 12c)
    2. Sell at: 16c
    3. Profit: ~10c
-   - History: 72h low 6c | median 19c | high 10s 48c | last 24h (every 3h): 17c, 22c, 22c, 15c, 13c, 14c, 15c, 12c · bounced back 14/15 dips · ~6732 sold/day · fast · 14% relisted · yours sell in ~3h
+   - History: 72h low 6c | median 19c | high 10s 48c | last 24h (every 3h): 17c, 22c, 22c, 15c, 13c, 14c, 15c, 12c · bounced back 14/15 dips · ~6698 sold/day · fast · 14% relisted · yours sell in ~3h
 8. Scroll: LOWER PING WHOMEVER
    1. Buy: up to 2 at 21c or less (cheapest now 21c)
    2. Sell at: 25c
    3. Profit: ~6c
-   - History: 72h low 11c | median 25c | high 95c | last 24h (every 3h): 38c, 35c, 32c, 28c, 22c, 25c, 18c, 21c · bounced back 11/11 dips · ~362 sold/day · fast · 38% relisted · yours sell in ~1h
+   - History: 72h low 11c | median 25c | high 95c | last 24h (every 3h): 38c, 35c, 32c, 28c, 22c, 25c, 18c, 21c · bounced back 11/11 dips · ~358 sold/day · fast · 38% relisted · yours sell in ~1h
 
 Total: 11g 99s 17c spent, ~3g 60s 16c profit.
 
@@ -90,8 +90,8 @@ Total: 11g 99s 17c spent, ~3g 60s 16c profit.
 - Pattern: Green Holiday Shirt: now 25s 0c · flags falling-24h, thin-history, no-recovery, sticky
 - Barbecued Buzzard Wing: now 3s 34c · flags falling-24h, no-recovery
 - Draught of Detect Demon: now 9s 0c · flags falling-24h, no-recovery
-- Wicked Leather Shoulders: now 3g 99s 99c · flags falling-24h, no-recovery, sticky
 - Ice Thistle E'ko: now 8s 0c · flags no-recovery, sticky
 - Schematic: Major Recombobulator: now 80s 98c · flags no-recovery, sticky
+- Pattern: Tooled Leather Belt: now 1g 39s 0c · flags falling-24h, no-recovery, sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
