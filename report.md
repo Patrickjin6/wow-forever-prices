@@ -9,34 +9,24 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 2 at 2g 60s 79c or less (cheapest now 2g 1s 96c)
    2. Sell at: 3g 1s 97c
    3. Profit: ~1g 69s 82c
-   - History: 72h low 2g 0s 0c | median 3g 1s 97c | high 3g 46s 99c | last 24h (every 3h): 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 96c, 3g 1s 96c, 2g 1s 90c, 2g 1s 96c · bounced back 3/4 dips · ~16 sold/day · fast · 39% relisted · yours sell in ~9h
+   - History: 72h low 2g 0s 0c | median 3g 1s 97c | high 3g 46s 99c | last 24h (every 3h): 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 96c, 3g 1s 96c, 2g 1s 90c, 2g 1s 96c · bounced back 3/4 dips · ~12 sold/day · normal · 39% relisted · yours sell in ~12h
 2. Elixir of Fire Power
    1. Buy: up to 446 at 1s 24c or less (cheapest now 1s 0c)
    2. Sell at: 1s 44c
    3. Profit: ~1g 30s 98c
-   - History: 72h low 89c | median 1s 44c | high 7s 75c | last 24h (every 3h): 5s 85c, 4s 95c, 1s 19c, 1s 60c, 1s 50c, 1s 40c, 1s 30c, 1s 0c · bounced back 7/8 dips · ~2690 sold/day · normal · 29% relisted · yours sell in ~10h
-3. Pattern: Charged Scorpid Belt
-   1. Buy: up to 4 at 59s 59c or less (cheapest now 50s 0c)
-   2. Sell at: 69s 0c
-   3. Profit: ~62s 20c
-   - History: 72h low 50s 0c | median 69s 98c | high 87s 56c | last 24h (every 3h): 69s 97c, 69s 98c, 69s 0c, 69s 0c, 69s 98c, 65s 98c, 50s 0c, 50s 0c · bounced back 3/4 dips · ~17 sold/day · normal · 36% relisted · yours sell in ~17h
-4. Waylaid Crate: Apprentice Curiosities
-   1. Buy: up to 43 at 2s 44c or less (cheapest now 1s 42c)
-   2. Sell at: 2s 84c
-   3. Profit: ~46s 78c
-   - History: 72h low 40c | median 2s 84c | high 18s 35c | last 24h (every 3h): 4s 70c, 2s 77c, 2s 16c, 3s 82c, 3s 90c, 3s 98c, 3s 0c, 1s 42c · bounced back 24/24 dips · ~1007 sold/day · normal · 21% relisted · yours sell in ~1h
-5. Thick Leather
-   1. Buy: up to 12 at 4s 30c or less (cheapest now 2s 0c)
-   2. Sell at: 4s 98c
-   3. Profit: ~32s 77c
-   - History: 72h low 2s 0c | median 4s 98c | high 5s 50c | last 24h (every 3h): 4s 29c, 4s 80c, 5s 6c, 4s 94c, 5s 0c, 4s 94c, 5s 46c, 2s 0c · bounced back 15/15 dips · ~38276 sold/day · fast · 16% relisted · yours sell in ~1h
-6. Shredder Operating Manual - Page 11
-   1. Buy: up to 7 at 3s 96c or less (cheapest now 3s 12c)
-   2. Sell at: 4s 59c
-   3. Profit: ~8s 68c
-   - History: 72h low 1s 0c | median 4s 59c | high 1g 50s 94c | last 24h (every 3h): 2s 20c, 1s 93c, 1g 50s 94c, 38s 0c, 25s 99c, 10s 96c, 12s 97c, 3s 12c · bounced back 9/10 dips · ~244 sold/day · normal · 50% relisted · yours sell in ~1h
+   - History: 72h low 89c | median 1s 44c | high 7s 75c | last 24h (every 3h): 5s 85c, 4s 95c, 1s 19c, 1s 60c, 1s 50c, 1s 40c, 1s 30c, 1s 0c · bounced back 7/8 dips · ~2690 sold/day · normal · 28% relisted · yours sell in ~10h
+3. Humbert's Helm
+   1. Buy: up to 1 at 3g 24s 70c or less (cheapest now 3g 0s 0c)
+   2. Sell at: 3g 75s 97c
+   3. Profit: ~57s 17c
+   - History: 72h low 1g 49s 0c | median 3g 90s 0c | high 5g 27s 0c | last 24h (every 3h): 3g 40s 0c, 2g 99s 99c, 4g 25s 0c, 4g 37s 99c, 3g 75s 99c, 4g 0s 0c, 3g 50s 0c, 3g 0s 0c · bounced back 25/26 dips · ~31 sold/day · fast · 29% relisted · yours sell in ~5h
+4. Feral Shoulder Pads
+   1. Buy: up to 1 at 17s 78c or less (cheapest now 15s 59c)
+   2. Sell at: 20s 59c
+   3. Profit: ~3s 97c
+   - History: 72h low 7s 69c | median 20s 59c | high 23s 99c | last 24h (every 3h): 22s 0c, 22s 0c, 20s 0c, 7s 69c, 20s 59c, 20s 59c, 20s 59c, 15s 59c · bounced back 12/12 dips · ~28 sold/day · fast · 32% relisted · yours sell in ~1h
 
-Total: 11g 97s 94c spent, ~4g 51s 24c profit.
+Total: 11g 98s 66c spent, ~3g 61s 94c profit.
 
 ## Your holdings
 
