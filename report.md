@@ -14,27 +14,27 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 16 at 36s 22c or less (cheapest now 30s 0c)
    2. Sell at: 41s 95c
    3. Profit: ~1g 57s 64c
-   - History: 72h low 30s 0c | median 48s 0c | high 67s 87c | last 24h (every 3h): 48s 0c, 44s 90c, 52s 95c, 45s 95c, 42s 41c, 42s 3c, 41s 98c, 30s 0c · bounced back 2/2 dips · ~1886 sold/day · normal · 44% relisted · yours sell in ~11h
+   - History: 72h low 30s 0c | median 48s 0c | high 67s 87c | last 24h (every 3h): 48s 0c, 44s 90c, 52s 95c, 45s 95c, 42s 41c, 42s 3c, 41s 98c, 30s 0c · bounced back 2/2 dips · ~1862 sold/day · normal · 43% relisted · yours sell in ~12h
 3. Evoroot
    1. Buy: up to 1 at 2g 60s 79c or less (cheapest now 2g 1s 96c)
    2. Sell at: 3g 1s 97c
    3. Profit: ~84s 91c
-   - History: 72h low 2g 0s 0c | median 3g 1s 98c | high 3g 47s 99c | last 24h (every 3h): 3g 1s 98c, 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 96c, 2g 1s 96c · bounced back 3/4 dips · ~13 sold/day · fast · 38% relisted · yours sell in ~6h
+   - History: 72h low 2g 0s 0c | median 3g 1s 98c | high 3g 47s 99c | last 24h (every 3h): 3g 1s 98c, 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 97c, 3g 1s 96c, 2g 1s 96c · bounced back 3/4 dips · ~13 sold/day · fast · 37% relisted · yours sell in ~6h
 4. Laced Mail Shoulderpads
    1. Buy: up to 5 at 8s 63c or less (cheapest now 4s 0c)
    2. Sell at: 10s 0c
    3. Profit: ~27s 50c
-   - History: 72h low 4s 0c | median 10s 80c | high 27s 0c | last 24h (every 3h): 10s 0c, 10s 0c, 10s 80c, 9s 80c, 5s 0c, 9s 99c, 25s 0c, 4s 0c · bounced back 12/12 dips · ~41 sold/day · fast · 31% relisted · yours sell in ~3h
+   - History: 72h low 4s 0c | median 10s 80c | high 27s 0c | last 24h (every 3h): 10s 0c, 10s 0c, 10s 80c, 9s 80c, 5s 0c, 9s 99c, 25s 0c, 4s 0c · bounced back 12/12 dips · ~40 sold/day · fast · 31% relisted · yours sell in ~3h
 5. Handful of Copper Bolts
    1. Buy: up to 10 at 1s 97c or less (cheapest now 1s 25c)
    2. Sell at: 2s 29c
    3. Profit: ~9s 26c
-   - History: 72h low 1s 25c | median 2s 29c | high 4s 0c | last 24h (every 3h): 2s 29c, 2s 26c, 2s 25c, 2s 80c, 2s 44c, 2s 75c, 2s 15c, 1s 25c · bounced back 2/2 dips · ~3744 sold/day · fast · 5% relisted · yours sell in ~4h
+   - History: 72h low 1s 25c | median 2s 29c | high 4s 0c | last 24h (every 3h): 2s 29c, 2s 26c, 2s 25c, 2s 80c, 2s 44c, 2s 75c, 2s 15c, 1s 25c · bounced back 2/2 dips · ~3736 sold/day · fast · 5% relisted · yours sell in ~4h
 6. Crawler Claw
    1. Buy: up to 6 at 86c or less (cheapest now 11c)
    2. Sell at: 1s 0c
    3. Profit: ~5s 4c
-   - History: 72h low 11c | median 1s 0c | high 5s 0c | last 24h (every 3h): 1s 7c, 1s 10c, 1s 0c, 1s 18c, 1s 28c, 87c, 1s 25c, 11c · bounced back 19/19 dips · ~1952 sold/day · fast · 19% relisted · yours sell in ~1h
+   - History: 72h low 11c | median 1s 0c | high 5s 0c | last 24h (every 3h): 1s 7c, 1s 10c, 1s 0c, 1s 18c, 1s 28c, 87c, 1s 25c, 11c · bounced back 19/19 dips · ~1948 sold/day · fast · 18% relisted · yours sell in ~1h
 7. Ragged Leather Vest
    1. Buy: up to 1 at 2s 15c or less (cheapest now 93c)
    2. Sell at: 2s 50c
@@ -44,7 +44,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 3s 66c or less (cheapest now 3s 0c)
    2. Sell at: 4s 24c
    3. Profit: ~1s 3c
-   - History: 72h low 2s 0c | median 4s 24c | high 93s 25c | last 24h (every 3h): 7s 11c, 6s 49c, 6s 21c, 4s 0c, 3s 80c, 4s 22c, 4s 24c, 3s 0c · bounced back 13/13 dips · ~330 sold/day · fast · 42% relisted · yours sell in ~5h
+   - History: 72h low 2s 0c | median 4s 24c | high 93s 25c | last 24h (every 3h): 7s 11c, 6s 49c, 6s 21c, 4s 0c, 3s 80c, 4s 22c, 4s 24c, 3s 0c · bounced back 13/13 dips · ~328 sold/day · fast · 42% relisted · yours sell in ~5h
 
 Total: 11g 98s 57c spent, ~4g 77s 16c profit.
 
