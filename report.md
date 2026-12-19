@@ -6,32 +6,32 @@ Houses: Horde 114, Blackwater 117
 ## Buy now
 
 1. Oil of Immolation
-   1. Buy: up to 24 at 25s 87c or less (cheapest now 19s 30c)
-   2. Sell at: 29s 96c
-   3. Profit: ~2g 16s 28c
-   - History: 72h low 10s 10c | median 31s 79c | high 37s 0c | last 24h (every 3h): 20s 0c, 33s 9c, 32s 99c, 32s 97c, 31s 57c, 26s 0c, 19s 0c, 19s 30c · bounced back 10/10 dips · ~716 sold/day · normal · 33% relisted · yours sell in ~11h
+   1. Buy: up to 24 at 23s 28c or less (cheapest now 19s 30c)
+   2. Sell at: 26s 96c
+   3. Profit: ~1g 47s 88c
+   - History: 72h low 10s 10c | median 31s 79c | high 37s 0c | last 24h (every 3h): 20s 0c, 33s 9c, 32s 99c, 32s 97c, 31s 57c, 26s 0c, 19s 0c, 19s 30c · bounced back 5/5 dips · ~490 sold/day · normal · 37% relisted · yours sell in ~13h
 2. Bloodspiller
    1. Buy: up to 2 at 2g 59s 9c or less (cheapest now 2g 30s 0c)
    2. Sell at: 3g 0s 0c
    3. Profit: ~1g 10s 0c
-   - History: 72h low 2g 0s 0c | median 3g 0s 0c | high 15g 0s 0c | last 24h (every 3h): 4g 0s 0c, 3g 75s 0c, 3g 14s 0c, 3g 14s 0c, 3g 14s 0c, 2g 87s 0c, 3g 99s 0c, 2g 30s 0c · bounced back 7/7 dips · ~12 sold/day · normal · 44% relisted · yours sell in ~4h
+   - History: 72h low 2g 0s 0c | median 3g 0s 0c | high 15g 0s 0c | last 24h (every 3h): 4g 0s 0c, 3g 75s 0c, 3g 14s 0c, 3g 14s 0c, 3g 14s 0c, 2g 87s 0c, 3g 99s 0c, 2g 30s 0c · bounced back 7/7 dips · ~12 sold/day · normal · 41% relisted · yours sell in ~4h
 3. Cloudy Gustwoven Gloves
    1. Buy: up to 24 at 12s 95c or less (cheapest now 11s 0c)
    2. Sell at: 15s 0c
    3. Profit: ~78s 0c
-   - History: 72h low 9s 98c | median 15s 0c | high 45s 0c | last 24h (every 3h): 15s 0c, 15s 0c, 15s 0c, 15s 0c, 15s 0c, 15s 0c, 17s 0c, 11s 0c · bounced back 5/5 dips · ~96 sold/day · normal · 30% relisted · yours sell in ~7h
+   - History: 72h low 9s 98c | median 15s 0c | high 45s 0c | last 24h (every 3h): 15s 0c, 15s 0c, 15s 0c, 15s 0c, 15s 0c, 15s 0c, 17s 0c, 11s 0c · bounced back 5/5 dips · ~96 sold/day · normal · 26% relisted · yours sell in ~7h
 4. Mystery Meat
    1. Buy: up to 3 at 2s 78c or less (cheapest now 99c)
    2. Sell at: 3s 23c
    3. Profit: ~6s 24c
-   - History: 72h low 99c | median 3s 23c | high 7s 99c | last 24h (every 3h): 2s 86c, 3s 70c, 2s 98c, 3s 50c, 3s 67c, 3s 44c, 3s 29c, 99c · bounced back 27/27 dips · ~8798 sold/day · normal · 25% relisted · yours sell in ~0h
+   - History: 72h low 99c | median 3s 23c | high 7s 99c | last 24h (every 3h): 2s 86c, 3s 70c, 2s 98c, 3s 50c, 3s 67c, 3s 44c, 3s 29c, 99c · bounced back 27/27 dips · ~8506 sold/day · normal · 25% relisted · yours sell in ~0h
 5. Boar Ribs
    1. Buy: up to 2 at 2s 8c or less (cheapest now 1s 39c)
    2. Sell at: 2s 42c
    3. Profit: ~1s 82c
-   - History: 72h low 1s 0c | median 2s 42c | high 3s 89c | last 24h (every 3h): 2s 98c, 2s 0c, 2s 42c, 2s 45c, 2s 41c, 2s 57c, 2s 30c, 1s 39c · bounced back 12/13 dips · ~3111 sold/day · fast · 11% relisted · yours sell in ~0h
+   - History: 72h low 1s 0c | median 2s 42c | high 3s 89c | last 24h (every 3h): 2s 98c, 2s 0c, 2s 42c, 2s 45c, 2s 41c, 2s 57c, 2s 30c, 1s 39c · bounced back 12/13 dips · ~2938 sold/day · fast · 11% relisted · yours sell in ~0h
 
-Total: 11g 96s 56c spent, ~4g 12s 33c profit.
+Total: 11g 96s 56c spent, ~3g 43s 93c profit.
 
 ## Your holdings
 
@@ -47,11 +47,11 @@ Total: 11g 96s 56c spent, ~4g 12s 33c profit.
 - Assault Band: now 5g 0s 0c, buy at 5g 86s 40c or less · 72h low 4g 40s 94c | median 6g 79s 0c | high 12g 0s 0c | last 24h (every 3h): 5g 0s 0c, 6g 79s 0c, 6g 79s 0c, 6g 79s 0c, 6g 75s 0c, 6g 79s 0c, 6g 79s 0c, 5g 0s 0c
 - Felcloth Boots: now 5g 0s 0c, buy at 5g 35s 45c or less · 72h low 5g 0s 0c | median 6g 20s 0c | high 13g 33s 44c | last 24h (every 3h): 6g 0s 0c, 6g 29s 99c, 6g 29s 98c, 6g 29s 98c, 8g 25s 0c, 6g 48s 99c, 5g 0s 0c
 - Big Iron Fishing Pole: now 7g 99s 0c, buy at 8g 46s 78c or less · 72h low 6g 99s 99c | median 10g 0s 0c | high 14g 74s 0c | last 24h (every 3h): 9g 50s 98c, 10g 30s 0c, 9g 80s 99c, 9g 77s 0c, 9g 79s 99c, 10g 29s 0c, 10g 0s 0c, 7g 99s 0c
-- Living Shoulders: now 39g 0s 0c, buy at 38g 86s 36c or less · 72h low 35g 0s 0c | median 45g 0s 0c | high 55g 0s 0c | last 24h (every 3h): 48g 0s 0c, 48g 0s 0c, 48g 0s 0c, 50g 8s 0c, 48g 0s 0c, 48g 0s 0c, 47g 77s 77c, 39g 0s 0c
 - Dark Leather Cloak: now 5s 0c, buy at 4s 96c or less · 72h low 4s 30c | median 5s 79c | high 10s 0c | last 24h (every 3h): 5s 50c, 5s 87c, 5s 49c, 4s 99c, 5s 86c, 5s 86c, 5s 40c, 5s 0c
 - Moonberry Juice: now 2s 25c, buy at 2s 22c or less · 72h low 1s 87c | median 2s 58c | high 13s 85c | last 24h (every 3h): 3s 48c, 3s 0c, 2s 99c, 2s 74c, 2s 58c, 2s 79c, 2s 63c, 2s 25c
 - Copper Chain Pants: now 1s 40c, buy at 1s 38c or less · 72h low 1s 13c | median 1s 60c | high 12s 0c | last 24h (every 3h): 1s 57c, 1s 38c, 1s 65c, 1s 60c, 1s 65c, 1s 63c, 1s 60c, 1s 40c
 - Bright Baubles: now 2s 0c, buy at 1s 96c or less · 72h low 1s 93c | median 2s 28c | high 7s 97c | last 24h (every 3h): 2s 80c, 2s 75c, 2s 75c, 2s 50c, 2s 50c, 2s 75c, 2s 68c, 2s 0c
+- Handful of Copper Bolts: now 2s 0c, buy at 1s 95c or less · 72h low 1s 25c | median 2s 28c | high 4s 0c | last 24h (every 3h): 2s 80c, 2s 44c, 2s 75c, 2s 15c, 1s 25c, 2s 25c, 2s 19c, 2s 0c
 
 ## High now (sell if you hold)
 
@@ -73,10 +73,10 @@ Total: 11g 96s 56c spent, ~4g 12s 33c profit.
 ## Risky (profitable on paper, don't buy)
 
 - Craftsman's Writ: Mithril Spurs: now 20s 0c · flags falling-24h, no-recovery, sticky
-- Plans: Barbaric Iron Breastplate: now 1g 23s 45c · flags falling-24h
 - Potion of Predatory Senses: now 19s 97c · flags no-recovery, sticky
-- Distilled Firewater: now 99s 99c · flags no-recovery, sticky
 - Mithril Frag Bomb: now 9s 98c · flags no-recovery
 - Craftsman's Monocle: now 45s 50c · flags no-recovery
+- Liferoot: now 1s 68c · flags falling-24h, no-recovery
+- Kingsblood: now 2s 4c · flags falling-24h, no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
