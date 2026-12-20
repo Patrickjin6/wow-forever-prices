@@ -14,39 +14,29 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 13 at 40s 32c or less (cheapest now 32s 0c)
    2. Sell at: 46s 70c
    3. Profit: ~1g 24s 76c
-   - History: 72h low 20s 99c | median 46s 70c | high 1g 0s 0c | last 24h (every 3h): 56s 0c, 47s 0c, 38s 98c, 47s 0c, 43s 99c, 47s 98c, 20s 99c, 32s 0c · bounced back 20/20 dips · ~380 sold/day · normal · 32% relisted · yours sell in ~2h
+   - History: 72h low 20s 99c | median 46s 70c | high 1g 0s 0c | last 24h (every 3h): 56s 0c, 47s 0c, 38s 98c, 47s 0c, 43s 99c, 47s 98c, 20s 99c, 32s 0c · bounced back 20/20 dips · ~325 sold/day · normal · 32% relisted · yours sell in ~3h
 3. Scroll: DOST OREM
    1. Buy: up to 76 at 5s 14c or less (cheapest now 4s 0c)
    2. Sell at: 5s 96c
    3. Profit: ~1g 21s 38c
-   - History: 72h low 2s 97c | median 5s 96c | high 13s 21c | last 24h (every 3h): 10s 69c, 8s 66c, 3s 51c, 6s 99c, 7s 45c, 3s 69c, 4s 74c, 4s 0c · bounced back 21/21 dips · ~352 sold/day · fast · 48% relisted · yours sell in ~5h
-4. Elixir of Fire Power
-   1. Buy: up to 219 at 1s 1c or less (cheapest now 79c)
-   2. Sell at: 1s 18c
-   3. Profit: ~42s 70c
-   - History: 72h low 50c | median 1s 18c | high 8s 99c | last 24h (every 3h): 74c, 7s 40c, 3s 50c, 1s 79c, 1s 78c, 1s 7c, 1s 2c, 79c · bounced back 10/10 dips · ~3010 sold/day · normal · 31% relisted · yours sell in ~13h
-5. Prospector's Cuffs
-   1. Buy: up to 3 at 11s 14c or less (cheapest now 9s 97c)
-   2. Sell at: 12s 90c
-   3. Profit: ~6s 86c
-   - History: 72h low 5s 0c | median 12s 98c | high 20s 0c | last 24h (every 3h): 12s 0c, 12s 90c, 12s 99c, 20s 0c, 19s 60c, 10s 99c, 11s 88c, 9s 97c · bounced back 13/13 dips · ~39 sold/day · normal · 41% relisted · yours sell in ~2h
+   - History: 72h low 2s 97c | median 5s 96c | high 13s 21c | last 24h (every 3h): 10s 69c, 8s 66c, 3s 51c, 6s 99c, 7s 45c, 3s 69c, 4s 74c, 4s 0c · bounced back 21/21 dips · ~318 sold/day · normal · 47% relisted · yours sell in ~6h
+4. Scroll: OMIT KESA
+   1. Buy: up to 36 at 3s 63c or less (cheapest now 2s 99c)
+   2. Sell at: 4s 21c
+   3. Profit: ~35s 62c
+   - History: 72h low 1s 48c | median 4s 21c | high 7s 98c | last 24h (every 3h): 3s 25c, 5s 5c, 5s 59c, 5s 95c, 5s 83c, 4s 62c, 4s 84c, 2s 99c · bounced back 19/19 dips · ~554 sold/day · normal · 37% relisted · yours sell in ~2h
+5. Scroll: KEEP CLEF FOCI
+   1. Buy: up to 27 at 5s 18c or less (cheapest now 2s 0c)
+   2. Sell at: 6s 0c
+   3. Profit: ~25s 58c
+   - History: 72h low 2s 0c | median 6s 0c | high 14s 97c | last 24h (every 3h): 10s 99c, 8s 0c, 9s 93c, 7s 98c, 7s 0c, 3s 90c, 7s 48c, 2s 0c · bounced back 20/20 dips · ~456 sold/day · normal · 40% relisted · yours sell in ~1h
 6. Solid Blasting Powder
    1. Buy: up to 1 at 4s 31c or less (cheapest now 2s 44c)
    2. Sell at: 5s 0c
    3. Profit: ~2s 31c
-   - History: 72h low 2s 44c | median 5s 6c | high 7s 99c | last 24h (every 3h): 5s 19c, 5s 28c, 5s 62c, 4s 43c, 5s 60c, 4s 60c, 4s 89c, 2s 44c · bounced back 9/9 dips · ~4566 sold/day · fast · 11% relisted · yours sell in ~0h
-7. Ragged Leather Gloves
-   1. Buy: up to 2 at 77c or less (cheapest now 50c)
-   2. Sell at: 90c
-   3. Profit: ~71c
-   - History: 72h low 50c | median 90c | high 8s 50c | last 24h (every 3h): 90c, 90c, 90c, 90c, 90c, 90c, 50c · bounced back 3/3 dips · ~11 sold/day · fast · 34% relisted · yours sell in ~7h
-8. Swim Speed Potion
-   1. Buy: up to 2 at 75c or less (cheapest now 69c)
-   2. Sell at: 88c
-   3. Profit: ~28c
-   - History: 72h low 47c | median 89c | high 1s 65c | last 24h (every 3h): 96c, 89c, 87c, 85c, 85c, 77c, 89c, 69c · bounced back 6/6 dips · ~1217 sold/day · normal · 19% relisted · yours sell in ~0h
+   - History: 72h low 2s 44c | median 5s 6c | high 7s 99c | last 24h (every 3h): 5s 19c, 5s 28c, 5s 62c, 4s 43c, 5s 60c, 4s 60c, 4s 89c, 2s 44c · bounced back 9/9 dips · ~4542 sold/day · fast · 11% relisted · yours sell in ~0h
 
-Total: 11g 98s 38c spent, ~5g 26s 47c profit.
+Total: 11g 99s 97c spent, ~5g 37s 13c profit.
 
 ## Your holdings
 
