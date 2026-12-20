@@ -9,17 +9,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 108 at 6s 1c or less (cheapest now 4s 10c)
    2. Sell at: 6s 96c
    3. Profit: ~2g 38s 19c
-   - History: 72h low 2s 0c | median 6s 96c | high 20s 52c | last 24h (every 3h): 18s 50c, 15s 93c, 14s 98c, 9s 69c, 5s 92c, 5s 0c, 6s 22c, 4s 10c · bounced back 11/13 dips · ~2170 sold/day · fast · 38% relisted · yours sell in ~8h
+   - History: 72h low 2s 0c | median 6s 96c | high 20s 52c | last 24h (every 3h): 18s 50c, 15s 93c, 14s 98c, 9s 69c, 5s 92c, 5s 0c, 6s 22c, 4s 10c · bounced back 11/13 dips · ~2132 sold/day · normal · 37% relisted · yours sell in ~8h
 2. Elixir of Fire Power
-   1. Buy: up to 482 at 1s 2c or less (cheapest now 73c)
+   1. Buy: up to 478 at 1s 2c or less (cheapest now 73c)
    2. Sell at: 1s 18c
-   3. Profit: ~1g 75s 60c
-   - History: 72h low 50c | median 1s 18c | high 8s 99c | last 24h (every 3h): 68c, 72c, 7s 77c, 4s 69c, 1s 88c, 1s 0c, 1s 10c, 73c · bounced back 9/10 dips · ~1930 sold/day · normal · 36% relisted · yours sell in ~17h
+   3. Profit: ~1g 75s 18c
+   - History: 72h low 50c | median 1s 18c | high 8s 99c | last 24h (every 3h): 68c, 72c, 7s 77c, 4s 69c, 1s 88c, 1s 0c, 1s 10c, 73c · bounced back 9/10 dips · ~1914 sold/day · normal · 35% relisted · yours sell in ~17h
 3. Recipe: Minor Mageblood Elixir
    1. Buy: up to 1 at 3g 88s 61c or less (cheapest now 3g 25s 0c)
    2. Sell at: 4g 49s 97c
    3. Profit: ~1g 2s 47c
-   - History: 72h low 3g 0s 97c | median 4g 50s 0c | high 4g 99s 99c | last 24h (every 3h): 3g 50s 99c, 3g 50s 99c, 3g 0s 97c, 4g 50s 96c, 4g 49s 98c, 4g 49s 97c, 4g 49s 97c, 3g 25s 0c · bounced back 8/9 dips · ~22 sold/day · fast · 31% relisted · yours sell in ~2h
+   - History: 72h low 3g 0s 97c | median 4g 50s 0c | high 4g 99s 99c | last 24h (every 3h): 3g 50s 99c, 3g 50s 99c, 3g 0s 97c, 4g 50s 96c, 4g 49s 98c, 4g 49s 97c, 4g 49s 97c, 3g 25s 0c · bounced back 8/9 dips · ~22 sold/day · fast · 30% relisted · yours sell in ~2h
 4. Buckskin Cape
    1. Buy: up to 2 at 15s 48c or less (cheapest now 12s 93c)
    2. Sell at: 17s 93c
@@ -29,9 +29,9 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 4 at 16c or less (cheapest now 15c)
    2. Sell at: 19c
    3. Profit: ~12c
-   - History: 72h low 13c | median 20c | high 44c | last 24h (every 3h): 18c, 22c, 16c, 16c, 25c, 17c, 43c, 15c · bounced back 20/20 dips · ~87512 sold/day · normal · 13% relisted · yours sell in ~0h
+   - History: 72h low 13c | median 20c | high 44c | last 24h (every 3h): 18c, 22c, 16c, 16c, 25c, 17c, 43c, 15c · bounced back 20/20 dips · ~87034 sold/day · normal · 12% relisted · yours sell in ~0h
 
-Total: 11g 94s 38c spent, ~5g 24s 59c profit.
+Total: 11g 90s 30c spent, ~5g 24s 16c profit.
 
 ## Your holdings
 
