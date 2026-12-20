@@ -1,65 +1,65 @@
 # WoW Forever flip report (US Horde)
 
-Snapshot: **Sun 20 Dec 03:32 UK** · history: 168 hourly snapshots · budget 12g 0s 0c
+Snapshot: **Sun 20 Dec 04:32 UK** · history: 168 hourly snapshots · budget 12g 0s 0c
 Houses: Horde 114, Blackwater 117
 
 ## Buy now
 
-1. Waylaid Crate: Apprentice Parts
-   1. Buy: up to 50 at 11s 6c or less (cheapest now 9s 33c)
-   2. Sell at: 12s 81c
-   3. Profit: ~1g 35s 86c
-   - History: 72h low 3s 10c | median 12s 81c | high 74s 99c | last 24h (every 3h): 7s 30c, 45s 99c, 34s 0c, 18s 84c, 14s 70c, 18s 78c, 15s 0c, 9s 33c · bounced back 20/21 dips · ~563 sold/day · normal · 28% relisted · yours sell in ~5h
+1. Feathered Arrow
+   1. Buy: up to 1411 at 43c or less (cheapest now 34c)
+   2. Sell at: 50c
+   3. Profit: ~1g 90s 48c
+   - History: 72h low 34c | median 50c | high 1s 20c | last 24h (every 3h): 50c, 50c, 49c, 46c, 1s 13c, 73c, 49c, 34c · bounced back 11/16 dips · ~40024 sold/day · normal · 40% relisted · yours sell in ~4h
 2. Waylaid Crate: Apprentice Textiles
-   1. Buy: up to 32 at 16s 80c or less (cheapest now 14s 4c)
-   2. Sell at: 19s 46c
-   3. Profit: ~1g 25s 5c
-   - History: 72h low 10s 0c | median 19s 85c | high 74s 94c | last 24h (every 3h): 19s 98c, 64s 69c, 20s 50c, 38s 44c, 20s 79c, 22s 77c, 18s 99c, 14s 4c · bounced back 19/22 dips · ~584 sold/day · normal · 38% relisted · yours sell in ~13h
-3. Waylaid Crate: Earthly Expert Herbs
-   1. Buy: up to 10 at 29s 79c or less (cheapest now 24s 89c)
-   2. Sell at: 34s 50c
-   3. Profit: ~70s 58c
-   - History: 72h low 3s 10c | median 34s 50c | high 56s 0c | last 24h (every 3h): 37s 74c, 39s 0c, 44s 19c, 43s 99c, 30s 0c, 56s 0c, 45s 0c, 24s 89c · bounced back 6/7 dips · ~580 sold/day · normal · 28% relisted · yours sell in ~5h
-4. Sweet Nectar
-   1. Buy: up to 2 at 1s 10c or less (cheapest now 1s 0c)
-   2. Sell at: 1s 28c
-   3. Profit: ~43c
-   - History: 72h low 76c | median 1s 28c | high 2s 70c | last 24h (every 3h): 1s 6c, 1s 15c, 76c, 97c, 1s 10c, 1s 47c, 98c, 1s 0c · bounced back 32/32 dips · ~1110 sold/day · normal · 24% relisted · yours sell in ~0h
+   1. Buy: up to 35 at 16s 46c or less (cheapest now 13s 33c)
+   2. Sell at: 19s 6c
+   3. Profit: ~1g 67s 8c
+   - History: 72h low 10s 0c | median 19s 85c | high 74s 94c | last 24h (every 3h): 18s 10c, 45s 45c, 20s 50c, 29s 98c, 18s 90c, 10s 0c, 14s 25c, 13s 33c · bounced back 21/25 dips · ~498 sold/day · normal · 37% relisted · yours sell in ~13h
+3. Waylaid Crate: Expert Textiles
+   1. Buy: up to 27 at 10s 33c or less (cheapest now 9s 0c)
+   2. Sell at: 11s 96c
+   3. Profit: ~61s 90c
+   - History: 72h low 5s 60c | median 12s 44c | high 22s 30c | last 24h (every 3h): 15s 68c, 13s 98c, 12s 88c, 13s 0c, 9s 99c, 8s 90c, 16s 92c, 9s 0c · bounced back 29/30 dips · ~1206 sold/day · fast · 24% relisted · yours sell in ~4h
+4. Medium Leather
+   1. Buy: up to 12 at 79c or less (cheapest now 69c)
+   2. Sell at: 92c
+   3. Profit: ~2s 15c
+   - History: 72h low 69c | median 95c | high 1s 21c | last 24h (every 3h): 81c, 1s 21c, 87c, 97c, 88c, 89c, 69c, 69c · bounced back 8/8 dips · ~34162 sold/day · fast · 11% relisted · yours sell in ~1h
 
-Total: 11g 98s 32c spent, ~3g 31s 92c profit.
+Total: 11g 99s 69c spent, ~4g 21s 61c profit.
 
 ## Your holdings
 
-- **Devilsaur Leather** x8 · paid 65s 0c · break-even 68s 42c · now 97s 82c
-  - Above break-even now: undercut at 97s 81c for ~2g 23s 36c profit
-  - History: 72h low 75s 0c | median 85s 98c | high 97s 82c | last 24h (every 3h): 75s 99c, 90s 98c, 92s 69c, 89s 72c, 79s 0c, 89s 97c, 82s 99c, 97s 82c
-- **Mountain Silversage** x20 · paid 12s 0c · break-even 12s 63c · now 4s 49c
-  - Below break-even now; list at 13s 0c (reached about 26% of the last 72h) for ~7s 0c profit
-  - History: 72h low 3s 3c | median 5s 2c | high 19s 69c | last 24h (every 3h): 3s 75c, 3s 78c, 3s 90c, 3s 97c, 4s 0c, 3s 60c, 6s 40c, 4s 49c
+- **Devilsaur Leather** x8 · paid 65s 0c · break-even 68s 42c · now 97s 11c
+  - Above break-even now: undercut at 97s 10c for ~2g 17s 96c profit
+  - History: 72h low 75s 0c | median 85s 98c | high 97s 82c | last 24h (every 3h): 89s 0c, 90s 95c, 95s 52c, 92s 73c, 82s 94c, 87s 66c, 92s 98c, 97s 11c
+- **Mountain Silversage** x20 · paid 12s 0c · break-even 12s 63c · now 4s 6c
+  - Below break-even now; list at 12s 98c (reached about 26% of the last 72h) for ~6s 62c profit
+  - History: 72h low 3s 3c | median 5s 0c | high 19s 69c | last 24h (every 3h): 3s 78c, 3s 86c, 4s 0c, 3s 39c, 3s 95c, 5s 25c, 4s 85c, 4s 6c
 
 ## Watch (close to buy price)
 
-- Legguards of the Vault: now 11g 0s 0c, buy at 12g 52s 27c or less · 72h low 8g 88s 0c | median 15g 0s 0c | high 24g 99s 99c | last 24h (every 3h): 8g 98s 99c, 8g 98s 99c, 17g 31s 9c, 17g 31s 9c, 17g 0s 0c, 15g 0s 0c, 14g 0s 0c, 11g 0s 0c
-- Ring of the Underwood: now 4g 99s 0c, buy at 5g 61s 35c or less · 72h low 4g 99s 0c | median 6g 99s 0c | high 29g 99s 0c | last 24h (every 3h): 14g 0s 0c, 13g 99s 99c, 12g 99s 99c, 11g 99s 9c, 10g 50s 0c, 6g 50s 0c, 6g 25s 0c, 4g 99s 0c
-- item 287018: now 20g 49s 99c, buy at 22g 2s 25c or less · 72h low 20g 49s 99c | median 30g 44s 10c | high 40g 0s 0c | last 24h (every 3h): 29g 0s 0c, 28g 0s 0c, 28g 0s 0c, 28g 0s 0c, 25g 50s 0c, 25g 49s 99c, 25g 49s 99c, 20g 49s 99c
-- Stoneraven: now 10g 5s 0c, buy at 10g 25s 99c or less · 72h low 10g 0s 0c | median 11g 88s 0c | high 29g 69s 69c | last 24h (every 3h): 13g 13s 0c, 12g 13s 0c, 11g 80s 0c, 11g 80s 0c, 29g 69s 69c, 15g 99s 99c, 15g 8s 0c, 10g 5s 0c
-- Sandpaper: now 22s 7c, buy at 22s 1c or less · 72h low 22s 0c | median 27s 33c | high 38s 97c | last 24h (every 3h): 25s 0c, 27s 67c, 27s 66c, 26s 0c, 24s 66c, 23s 69c, 22s 50c, 22s 7c
-- Crawler Meat: now 3s 45c, buy at 3s 44c or less · 72h low 2s 50c | median 4s 10c | high 34s 0c | last 24h (every 3h): 3s 99c, 3s 98c, 3s 94c, 4s 10c, 7s 0c, 5s 98c, 3s 49c, 3s 45c
-- Lean Wolf Flank: now 1s 21c, buy at 1s 20c or less · 72h low 90c | median 1s 44c | high 5s 87c | last 24h (every 3h): 1s 42c, 1s 35c, 1s 25c, 1s 49c, 1s 0c, 1s 75c, 1s 35c, 1s 21c
-- Embossed Leather Gloves: now 1s 16c, buy at 1s 15c or less · 72h low 80c | median 1s 36c | high 1s 80c | last 24h (every 3h): 80c, 1s 55c, 1s 47c, 1s 45c, 1s 40c, 1s 25c, 1s 29c, 1s 16c
+- Legguards of the Vault: now 10g 99s 0c, buy at 12g 9s 8c or less · 72h low 8g 88s 0c | median 15g 0s 0c | high 24g 99s 99c | last 24h (every 3h): 8g 90s 99c, 18g 31s 9c, 17g 31s 9c, 17g 31s 9c, 17g 0s 0c, 14g 0s 0c, 10g 0s 0c, 10g 99s 0c
+- Formula: Enchant Gloves - Greater Strength: now 12g 0s 0c, buy at 12g 17s 90c or less · 72h low 10g 0s 0c | median 14g 10s 21c | high 28g 0s 0c | last 24h (every 3h): 24g 75s 0c, 23g 99s 0c, 23g 98s 90c, 22g 98s 90c, 21g 10s 21c, 14g 10s 21c, 13g 10s 21c, 12g 0s 0c
+- Blanchard's Stout: now 7g 79s 99c, buy at 7g 77s 27c or less · 72h low 5g 26s 0c | median 9g 0s 0c | high 12g 49s 99c | last 24h (every 3h): 9g 0s 0c, 9g 99s 0c, 9g 99s 0c, 9g 99s 0c, 9g 50s 0c, 8g 0s 0c, 9g 9s 99c, 7g 79s 99c
+- Waylaid Crate: Earthly Expert Herbs: now 30s 0c, buy at 29s 79c or less · 72h low 6s 0c | median 34s 50c | high 56s 0c | last 24h (every 3h): 35s 0c, 48s 99c, 6s 98c, 31s 0c, 33s 32c, 45s 0c, 30s 0c, 30s 0c
+- Musical Gustjumper: now 35s 0c, buy at 34s 54c or less · 72h low 29s 99c | median 40s 0c | high 4g 10s 0c | last 24h (every 3h): 38s 0c, 4g 10s 0c, 1g 1s 0c, 50s 50c, 50s 50c, 45s 50c, 36s 50c, 35s 0c
+- Tender Crab Meat: now 8s 91c, buy at 8s 75c or less · 72h low 2s 0c | median 11s 31c | high 34s 99c | last 24h (every 3h): 10s 20c, 11s 79c, 11s 63c, 10s 13c, 11s 63c, 9s 49c, 7s 99c, 8s 91c
+- Fire Protection Potion: now 22s 0c, buy at 21s 59c or less · 72h low 14s 0c | median 25s 0c | high 30s 0c | last 24h (every 3h): 29s 99c, 29s 99c, 27s 50c, 27s 50c, 25s 49c, 25s 49c, 25s 0c, 22s 0c
+- Lesser Moonstone: now 6s 48c, buy at 6s 34c or less · 72h low 5s 75c | median 7s 54c | high 37s 5c | last 24h (every 3h): 8s 74c, 7s 88c, 8s 91c, 7s 48c, 6s 95c, 6s 14c, 7s 44c, 6s 48c
 
 ## High now (sell if you hold)
 
-- Craftsman's Writ: Iridescent Hammer: 50s 0c vs usual ~10c
+- Pattern: Comfortable Leather Hat: 5000g 14s 0c vs usual ~5g 40s 0c
 - Fel Tainted Journal: 47s 97c vs usual ~11c
-- Festival Lane Postbox Key: 1g 6s 89c vs usual ~26c
-- Oil of Olaf: 69s 99c vs usual ~21c
-- Elders' Square Postbox Key: 1g 20s 0c vs usual ~40c
-- Craftsman's Writ: Flask of Chromatic Resistance: 8s 0c vs usual ~3c
+- Craftsman's Writ: Iridescent Hammer: 38s 0c vs usual ~10c
+- Oil of Olaf: 69s 98c vs usual ~21c
+- Elders' Square Postbox Key: 1g 15s 99c vs usual ~40c
+- Craftsman's Writ: Flask of Chromatic Resistance: 7s 76c vs usual ~3c
 - Ezra Grimm's Postbox Key: 1g 20s 0c vs usual ~49c
-- King's Square Postbox Key: 1g 0s 45c vs usual ~45c
-- Craftsman's Writ: Gnomish Universal Remote: 14s 0c vs usual ~8c
-- Craftsman's Writ: Moonsight Rifle: 17s 0c vs usual ~11c
+- Craftsman's Writ: Gnomish Universal Remote: 12s 70c vs usual ~8c
+- Craftsman's Writ: Moonsight Rifle: 12s 37c vs usual ~11c
+- Craftsman's Writ: Green Iron Boots: 53s 57c vs usual ~49c
 
 ## Blackwater (buy on Horde, sell at a neutral AH, 15% cut)
 
@@ -67,11 +67,11 @@ Total: 11g 98s 32c spent, ~3g 31s 92c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- item 274048: now 1g 50s 0c · flags no-recovery
-- Pattern: Earthenweave Cuffs: now 1g 25s 65c · flags falling-24h, no-recovery
-- Cloudy Gustwoven Boots: now 11s 56c · flags no-recovery, sticky
-- Hawk Owl: now 1g 88s 99c · flags falling-24h, no-recovery, sticky
-- Formula: Enchant Shield - Stamina: now 22s 50c · flags falling-24h, no-recovery, sticky
+- Lifelike Mechanical Toad: now 1g 60s 39c · flags sticky
+- Spicy Smoothie: now 15s 0c · flags no-recovery
+- Green Tinted Goggles: now 25s 99c · flags no-recovery
+- Lesser Arcane Elixir: now 6s 78c · flags falling-24h, no-recovery
+- Cloudy Gustwoven Boots: now 11s 0c · flags no-recovery, sticky
 - Ghostweave Gloves: now 3g 0s 0c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
