@@ -9,12 +9,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 4544 at 12c or less (cheapest now 9c)
    2. Sell at: 15c
    3. Profit: ~1g 67s 62c
-   - History: 72h low 9c | median 15c | high 45c | last 24h (every 3h): 20c, 19c, 17c, 15c, 13c, 11c, 11c, 9c · bounced back 12/13 dips · ~76790 sold/day · normal · 17% relisted · yours sell in ~4h
+   - History: 72h low 9c | median 15c | high 45c | last 24h (every 3h): 20c, 19c, 17c, 15c, 13c, 11c, 11c, 9c · bounced back 12/13 dips · ~75590 sold/day · normal · 18% relisted · yours sell in ~4h
 2. Imperial Plate Boots
-   1. Buy: up to 2 at 2g 59s 4c or less (cheapest now 2g 25s 95c)
-   2. Sell at: 2g 99s 95c
-   3. Profit: ~1g 18s 0c
-   - History: 72h low 2g 0s 1c | median 3g 0s 0c | high 7g 88s 0c | last 24h (every 3h): 2g 99s 95c, 2g 99s 95c, 2g 99s 95c, 2g 99s 95c, 2g 99s 95c, 2g 50s 95c, 2g 25s 95c, 2g 25s 95c · bounced back 3/4 dips · ~44 sold/day · normal · 15% relisted · yours sell in ~10h
+   1. Buy: up to 2 at 2g 59s 3c or less (cheapest now 2g 25s 95c)
+   2. Sell at: 2g 99s 94c
+   3. Profit: ~1g 17s 99c
+   - History: 72h low 2g 0s 1c | median 3g 0s 0c | high 7g 88s 0c | last 24h (every 3h): 2g 99s 95c, 2g 99s 95c, 2g 99s 95c, 2g 99s 95c, 2g 99s 95c, 2g 50s 95c, 2g 25s 95c, 2g 25s 95c · bounced back 3/4 dips · ~33 sold/day · normal · 17% relisted · yours sell in ~13h
 3. Saltstone Shoulder Pads
    1. Buy: up to 1 at 1g 55s 44c or less (cheapest now 93s 5c)
    2. Sell at: 1g 79s 99c
@@ -24,22 +24,22 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 518 at 24c or less (cheapest now 15c)
    2. Sell at: 28c
    3. Profit: ~29s 25c
-   - History: 72h low 10c | median 28c | high 14s 90c | last 24h (every 3h): 54c, 28c, 21c, 9s 2c, 18c, 40c, 18c, 15c · bounced back 8/11 dips · ~2643 sold/day · normal · 39% relisted · yours sell in ~6h
+   - History: 72h low 10c | median 28c | high 14s 90c | last 24h (every 3h): 54c, 28c, 21c, 9s 2c, 18c, 40c, 18c, 15c · bounced back 8/11 dips · ~2642 sold/day · normal · 39% relisted · yours sell in ~6h
 5. Brilliant Smallfish
    1. Buy: up to 205 at 17c or less (cheapest now 10c)
    2. Sell at: 20c
    3. Profit: ~17s 3c
-   - History: 72h low 10c | median 20c | high 99c | last 24h (every 3h): 70c, 40c, 33c, 24c, 25c, 25c, 21c, 10c · bounced back 8/10 dips · ~1580 sold/day · normal · 24% relisted · yours sell in ~3h
+   - History: 72h low 10c | median 20c | high 99c | last 24h (every 3h): 70c, 40c, 33c, 24c, 25c, 25c, 21c, 10c · bounced back 8/10 dips · ~1544 sold/day · normal · 23% relisted · yours sell in ~3h
 6. Shellfish
    1. Buy: up to 64 at 57c or less (cheapest now 54c)
    2. Sell at: 67c
    3. Profit: ~5s 56c
-   - History: 72h low 22c | median 85c | high 2s 99c | last 24h (every 3h): 88c, 85c, 80c, 22c, 68c, 67c, 65c, 54c · bounced back 6/7 dips · ~1801 sold/day · normal · 6% relisted · yours sell in ~9h
+   - History: 72h low 22c | median 85c | high 2s 99c | last 24h (every 3h): 88c, 85c, 80c, 22c, 68c, 67c, 65c, 54c · bounced back 6/7 dips · ~1766 sold/day · normal · 6% relisted · yours sell in ~9h
 7. Commonplace Herb Seeds
    1. Buy: up to 20 at 31c or less (cheapest now 23c)
    2. Sell at: 36c
    3. Profit: ~2s 14c
-   - History: 72h low 10c | median 36c | high 19s 21c | last 24h (every 3h): 4s 64c, 90c, 29c, 2s 94c, 1s 50c, 87c, 1s 0c, 23c · bounced back 10/11 dips · ~698 sold/day · normal · 31% relisted · yours sell in ~1h
+   - History: 72h low 10c | median 36c | high 19s 21c | last 24h (every 3h): 4s 64c, 90c, 29c, 2s 94c, 1s 50c, 87c, 1s 0c, 23c · bounced back 10/11 dips · ~698 sold/day · normal · 30% relisted · yours sell in ~1h
 8. Craftsman's Writ: Soul Pouch
    1. Buy: up to 16 at 8c or less (cheapest now 1c)
    2. Sell at: 10c
@@ -49,9 +49,9 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 2s 37c or less (cheapest now 2s 0c)
    2. Sell at: 2s 75c
    3. Profit: ~61c
-   - History: 72h low 2s 0c | median 2s 98c | high 3s 49c | last 24h (every 3h): 2s 90c, 2s 95c, 2s 75c, 2s 73c, 2s 59c, 2s 50c, 2s 80c, 2s 0c · bounced back 9/9 dips · ~702 sold/day · fast · 30% relisted · yours sell in ~0h
+   - History: 72h low 2s 0c | median 2s 98c | high 3s 49c | last 24h (every 3h): 2s 90c, 2s 95c, 2s 75c, 2s 73c, 2s 59c, 2s 50c, 2s 80c, 2s 0c · bounced back 9/9 dips · ~700 sold/day · fast · 30% relisted · yours sell in ~0h
 
-Total: 11g 99s 90c spent, ~4g 19s 52c profit.
+Total: 11g 99s 90c spent, ~4g 19s 50c profit.
 
 ## Your holdings
 
