@@ -9,17 +9,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 2g 55s 62c or less (cheapest now 95s 99c)
    2. Sell at: 2g 95s 99c
    3. Profit: ~1g 85s 20c
-   - History: 72h low 95s 99c | median 2g 95s 99c | high 3g 0s 0c | last 24h (every 3h): 2g 98s 99c, 2g 98s 99c, 2g 98s 99c, 2g 95s 99c, 2g 95s 99c, 2g 95s 99c, 95s 99c, 95s 99c · bounced back 3/4 dips · ~14 sold/day · normal · 16% relisted · yours sell in ~2h
+   - History: 72h low 95s 99c | median 2g 95s 99c | high 3g 0s 0c | last 24h (every 3h): 2g 98s 99c, 2g 98s 99c, 2g 98s 99c, 2g 95s 99c, 2g 95s 99c, 2g 95s 99c, 95s 99c, 95s 99c · bounced back 3/4 dips · ~12 sold/day · normal · 17% relisted · yours sell in ~2h
 2. Holy Candle
-   1. Buy: up to 90 at 6s 30c or less (cheapest now 5s 28c)
+   1. Buy: up to 86 at 6s 30c or less (cheapest now 5s 28c)
    2. Sell at: 7s 30c
-   3. Profit: ~1g 48s 95c
-   - History: 72h low 3s 0c | median 7s 30c | high 8s 94c | last 24h (every 3h): 7s 95c, 7s 29c, 7s 30c, 7s 30c, 7s 30c, 7s 30c, 6s 28c, 5s 28c · bounced back 5/5 dips · ~654 sold/day · fast · 15% relisted · yours sell in ~4h
+   3. Profit: ~1g 42s 33c
+   - History: 72h low 3s 0c | median 7s 30c | high 8s 94c | last 24h (every 3h): 7s 95c, 7s 29c, 7s 30c, 7s 30c, 7s 30c, 7s 30c, 6s 28c, 5s 28c · bounced back 5/5 dips · ~344 sold/day · fast · 18% relisted · yours sell in ~8h
 3. Recipe: Minor Cleric's Elixir
    1. Buy: up to 4 at 68s 65c or less (cheapest now 50s 0c)
    2. Sell at: 79s 50c
    3. Profit: ~1g 1s 60c
-   - History: 72h low 50s 0c | median 79s 50c | high 1g 55s 51c | last 24h (every 3h): 80s 0c, 65s 0c, 80s 0c, 1g 55s 50c, 1g 50s 34c, 1g 50s 0c, 1g 45s 0c, 50s 0c · bounced back 8/10 dips · ~26 sold/day · normal · 42% relisted · yours sell in ~4h
+   - History: 72h low 50s 0c | median 79s 50c | high 1g 55s 51c | last 24h (every 3h): 80s 0c, 65s 0c, 80s 0c, 1g 55s 50c, 1g 50s 34c, 1g 50s 0c, 1g 45s 0c, 50s 0c · bounced back 8/10 dips · ~26 sold/day · normal · 41% relisted · yours sell in ~4h
 4. Enchanted Lute
    1. Buy: up to 94 at 2s 54c or less (cheapest now 1s 90c)
    2. Sell at: 2s 94c
@@ -34,39 +34,34 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 2 at 48s 79c or less (cheapest now 40s 4c)
    2. Sell at: 56s 50c
    3. Profit: ~20s 28c
-   - History: 72h low 30s 51c | median 56s 51c | high 64s 99c | last 24h (every 3h): 48s 0c, 56s 51c, 56s 0c, 56s 50c, 56s 51c, 56s 51c, 55s 51c, 40s 4c · bounced back 5/6 dips · ~11 sold/day · normal · 42% relisted · yours sell in ~9h
+   - History: 72h low 30s 51c | median 56s 51c | high 64s 99c | last 24h (every 3h): 48s 0c, 56s 51c, 56s 0c, 56s 50c, 56s 51c, 56s 51c, 55s 51c, 40s 4c · bounced back 5/6 dips · ~10 sold/day · normal · 41% relisted · yours sell in ~9h
 7. Waylaid Crate: Earthly Artisan Herbs
    1. Buy: up to 113 at 12c or less (cheapest now 1c)
    2. Sell at: 14c
    3. Profit: ~12s 34c
    - History: 72h low 1c | median 24c | high 9s 0c | last 24h (every 3h): 1c, 41c, 8c, 45c, 3c, 6c, 19c, 1c · bounced back 15/15 dips · ~2785 sold/day · normal · 20% relisted · yours sell in ~1h
-8. Scroll of Strength
-   1. Buy: up to 26 at 1s 20c or less (cheapest now 1s 0c)
-   2. Sell at: 1s 29c
-   3. Profit: ~5s 86c
-   - History: 72h low 70c | median 1s 50c | high 10s 79c | last 24h (every 3h): 4s 99c, 2s 98c, 1s 74c, 1s 85c, 1s 50c, 1s 75c, 1s 30c, 1s 0c · bounced back 9/9 dips · ~126 sold/day · normal · 48% relisted · yours sell in ~12h
-9. Beatstick
-   1. Buy: up to 3 at 1s 29c or less (cheapest now 1s 13c)
-   2. Sell at: 1s 50c
-   3. Profit: ~88c
-   - History: 72h low 1s 0c | median 1s 50c | high 1s 70c | last 24h (every 3h): 1s 50c, 1s 50c, 1s 20c, 1s 50c, 1s 50c, 1s 44c, 1s 43c, 1s 13c · bounced back 5/7 dips · ~28 sold/day · fast · 25% relisted · yours sell in ~5h
-10. Cactus Apple Surprise
-   1. Buy: up to 25 at 20c or less (cheapest now 20c)
-   2. Sell at: 24c
-   3. Profit: ~70c
-   - History: 72h low 15c | median 29c | high 1s 0c | last 24h (every 3h): 29c, 29c, 25c, 27c, 28c, 26c, 25c, 20c · bounced back 3/3 dips · ~101 sold/day · normal · 23% relisted · yours sell in ~11h
-11. Burnt Leather Vest
+8. Longjaw Mud Snapper
+   1. Buy: up to 459 at 9c or less (cheapest now 8c)
+   2. Sell at: 11c
+   3. Profit: ~8s 22c
+   - History: 72h low 6c | median 11c | high 39c | last 24h (every 3h): 16c, 12c, 8c, 10c, 6c, 7c, 12c, 8c · bounced back 12/12 dips · ~4864 sold/day · normal · 12% relisted · yours sell in ~3h
+9. Small Brown Pouch
+   1. Buy: up to 11 at 1s 60c or less (cheapest now 1s 50c)
+   2. Sell at: 1s 86c
+   3. Profit: ~2s 79c
+   - History: 72h low 1s 0c | median 1s 87c | high 2s 0c | last 24h (every 3h): 1s 81c, 1s 95c, 1s 95c, 1s 70c, 1s 69c, 1s 70c, 1s 92c, 1s 50c · bounced back 9/9 dips · ~120 sold/day · fast · 39% relisted · yours sell in ~2h
+10. Burnt Leather Vest
    1. Buy: up to 1 at 2s 20c or less (cheapest now 2s 0c)
    2. Sell at: 2s 55c
    3. Profit: ~42c
-   - History: 72h low 1s 85c | median 2s 55c | high 3s 0c | last 24h (every 3h): 2s 79c, 1s 99c, 2s 49c, 2s 69c, 2s 77c, 2s 78c, 2s 49c, 2s 0c · bounced back 9/11 dips · ~25 sold/day · fast · 31% relisted · yours sell in ~1h
-12. Scroll: LOWER PING WHOMEVER
+   - History: 72h low 1s 85c | median 2s 55c | high 3s 0c | last 24h (every 3h): 2s 79c, 1s 99c, 2s 49c, 2s 69c, 2s 77c, 2s 78c, 2s 49c, 2s 0c · bounced back 9/11 dips · ~25 sold/day · fast · 30% relisted · yours sell in ~1h
+11. Scroll: LOWER PING WHOMEVER
    1. Buy: up to 4 at 22c or less (cheapest now 20c)
    2. Sell at: 26c
    3. Profit: ~21c
-   - History: 72h low 15c | median 26c | high 80c | last 24h (every 3h): 45c, 27c, 23c, 22c, 25c, 25c, 28c, 20c · bounced back 20/20 dips · ~330 sold/day · fast · 40% relisted · yours sell in ~1h
+   - History: 72h low 15c | median 26c | high 80c | last 24h (every 3h): 45c, 27c, 23c, 22c, 25c, 25c, 28c, 20c · bounced back 20/20 dips · ~290 sold/day · fast · 41% relisted · yours sell in ~1h
 
-Total: 11g 98s 80c spent, ~6g 4s 9c profit.
+Total: 11g 99s 63c spent, ~6g 1s 3c profit.
 
 ## Your holdings
 
@@ -110,8 +105,8 @@ Total: 11g 98s 80c spent, ~6g 4s 9c profit.
 - Two of Beasts: now 4g 19s 99c · flags falling-24h, no-recovery, sticky
 - Superior Mana Potion: now 19s 0c · flags no-recovery
 - Lesser Eternal Wand: now 2g 0s 0c · flags falling-24h
-- Cat Carrier (Silver Tabby): now 3g 89s 99c · flags no-recovery, sticky
 - The Arcanist's Cookbook: now 40s 0c · flags falling-24h, no-recovery, sticky
 - Engineer's Ink: now 25s 0c · flags falling-24h, no-recovery
+- Goblin Land Mine: now 22s 0c · flags falling-24h, no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
