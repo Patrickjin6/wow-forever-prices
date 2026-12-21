@@ -9,34 +9,29 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 2976 at 18c or less (cheapest now 15c)
    2. Sell at: 22c
    3. Profit: ~1g 41s 98c
-   - History: 72h low 12c | median 22c | high 2s 60c | last 24h (every 3h): 20c, 18c, 2s 60c, 95c, 38c, 25c, 20c, 15c · bounced back 21/22 dips · ~35370 sold/day · normal · 41% relisted · yours sell in ~11h
-2. Blackwater Cutlass
-   1. Buy: up to 3 at 1g 73s 15c or less (cheapest now 1g 49s 0c)
-   2. Sell at: 2g 0s 49c
-   3. Profit: ~1g 24s 40c
-   - History: 72h low 1g 23s 0c | median 2g 0s 49c | high 19g 99s 99c | last 24h (every 3h): 4g 0s 0c, 3g 0s 0c, 3g 0s 0c, 2g 99s 0c, 2g 25s 0c, 2g 20s 0c, 1g 88s 0c, 1g 49s 0c · bounced back 11/12 dips · ~28 sold/day · normal · 49% relisted · yours sell in ~9h
+   - History: 72h low 12c | median 22c | high 2s 60c | last 24h (every 3h): 20c, 18c, 2s 60c, 95c, 38c, 25c, 20c, 15c · bounced back 21/22 dips · ~34920 sold/day · normal · 39% relisted · yours sell in ~11h
+2. Crystalpine Stinger
+   1. Buy: up to 2 at 2g 59s 34c or less (cheapest now 2g 25s 45c)
+   2. Sell at: 3g 0s 29c
+   3. Profit: ~1g 19s 65c
+   - History: 72h low 1g 50s 0c | median 3g 40s 30c | high 4g 99s 98c | last 24h (every 3h): 3g 80s 96c, 3g 98s 96c, 3g 98s 96c, 3g 98s 95c, 3g 98s 95c, 3g 40s 30c, 3g 10s 30c, 2g 25s 45c · bounced back 5/7 dips · ~14 sold/day · normal · 45% relisted · yours sell in ~14h
 3. Hawkeye's Cloak
    1. Buy: up to 3 at 77s 71c or less (cheapest now 60s 0c)
    2. Sell at: 89s 99c
    3. Profit: ~76s 47c
-   - History: 72h low 50s 0c | median 99s 0c | high 1g 0s 0c | last 24h (every 3h): 99s 0c, 99s 0c, 99s 0c, 90s 0c, 99s 0c, 90s 0c, 88s 99c, 60s 0c · bounced back 4/5 dips · ~14 sold/day · normal · 38% relisted · yours sell in ~15h
+   - History: 72h low 50s 0c | median 99s 0c | high 1g 0s 0c | last 24h (every 3h): 99s 0c, 99s 0c, 99s 0c, 90s 0c, 99s 0c, 90s 0c, 88s 99c, 60s 0c · bounced back 4/5 dips · ~13 sold/day · normal · 39% relisted · yours sell in ~17h
 4. Copper Battle Axe
    1. Buy: up to 4 at 25s 28c or less (cheapest now 20s 0c)
    2. Sell at: 29s 28c
    3. Profit: ~31s 24c
-   - History: 72h low 8s 0c | median 29s 28c | high 1g 8s 0c | last 24h (every 3h): 29s 0c, 8s 0c, 88s 49c, 80s 0c, 20s 0c, 20s 0c · bounced back 6/8 dips · ~31 sold/day · normal · 43% relisted · yours sell in ~4h
-5. Thick Leather
-   1. Buy: up to 4 at 4s 18c or less (cheapest now 3s 0c)
-   2. Sell at: 4s 84c
-   3. Profit: ~6s 41c
-   - History: 72h low 2s 0c | median 4s 98c | high 6s 82c | last 24h (every 3h): 4s 41c, 5s 0c, 5s 3c, 4s 68c, 5s 10c, 4s 33c, 4s 72c, 3s 0c · bounced back 10/10 dips · ~29922 sold/day · fast · 15% relisted · yours sell in ~0h
-6. Mining Pick
-   1. Buy: up to 4 at 10c or less (cheapest now 10c)
-   2. Sell at: 12c
-   3. Profit: ~6c
-   - History: 72h low 9c | median 12c | high 50c | last 24h (every 3h): 9c, 12c, 12c, 12c, 12c, 11c, 10c, 10c · bounced back 7/7 dips · ~18 sold/day · normal · 49% relisted · yours sell in ~11h
+   - History: 72h low 8s 0c | median 29s 28c | high 1g 8s 0c | last 24h (every 3h): 29s 0c, 8s 0c, 88s 49c, 80s 0c, 20s 0c, 20s 0c · bounced back 6/8 dips · ~29 sold/day · normal · 44% relisted · yours sell in ~4h
+5. Light Hide
+   1. Buy: up to 14 at 63c or less (cheapest now 63c)
+   2. Sell at: 74c
+   3. Profit: ~96c
+   - History: 72h low 50c | median 74c | high 2s 22c | last 24h (every 3h): 1s 92c, 84c, 1s 85c, 1s 55c, 83c, 79c, 84c, 63c · bounced back 12/16 dips · ~2344 sold/day · normal · 19% relisted · yours sell in ~2h
 
-Total: 11g 99s 40c spent, ~3g 80s 56c profit.
+Total: 11g 99s 72c spent, ~3g 70s 31c profit.
 
 ## Your holdings
 
@@ -64,12 +59,12 @@ Total: 11g 99s 40c spent, ~3g 80s 56c profit.
 - Libram of Protection: 6s 91c vs usual ~2c
 - Elixir of Greater Intellect: 49g 0s 0c vs usual ~22s 74c
 - Craftsman's Writ: Star Belt: 9s 10c vs usual ~7c
-- Cat Figurine: 1g 0s 0c vs usual ~1s 0c
 - Craftsman's Writ: Field Repair Bot 74A: 99c vs usual ~1c
 - Fresh Gustberry Bread: 87c vs usual ~1c
 - Craftsman's Writ: Iridescent Hammer: 14s 95c vs usual ~18c
 - Craftsman's Writ: Crafted Solid Shot: 80s 73c vs usual ~1s 0c
 - Beaded Sandals: 75s 0c vs usual ~97c
+- Shadowcat Hide: 1g 65s 0c vs usual ~2s 50c
 
 ## Blackwater (buy on Horde, sell at a neutral AH, 15% cut)
 
