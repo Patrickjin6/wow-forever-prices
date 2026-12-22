@@ -1,65 +1,70 @@
 # WoW Forever flip report (US Horde)
 
-Snapshot: **Mon 21 Dec 23:32 UK** · history: 168 hourly snapshots · budget 12g 0s 0c
+Snapshot: **Tue 22 Dec 00:32 UK** · history: 168 hourly snapshots · budget 12g 0s 0c
 Houses: Horde 114, Blackwater 117
 
 ## Buy now
 
-1. Precision Arrow
-   1. Buy: up to 2686 at 21c or less (cheapest now 16c)
+1. Sweetpaw Jam
+   1. Buy: up to 69 at 7s 58c or less (cheapest now 6s 88c)
+   2. Sell at: 8s 78c
+   3. Profit: ~1g 0s 81c
+   - History: 72h low 6s 0c | median 8s 99c | high 9s 85c | last 24h (every 3h): 9s 0c, 7s 40c, 9s 0c, 8s 99c, 8s 99c, 6s 90c, 6s 88c, 6s 88c · bounced back 5/5 dips · ~384 sold/day · normal · 36% relisted · yours sell in ~16h
+2. Precision Arrow
+   1. Buy: up to 2549 at 20c or less (cheapest now 18c)
    2. Sell at: 24c
-   3. Profit: ~1g 45s 17c
-   - History: 72h low 15c | median 26c | high 78c | last 24h (every 3h): 21c, 19c, 20c, 24c, 28c, 25c, 19c, 16c · bounced back 19/21 dips · ~39336 sold/day · fast · 6% relisted · yours sell in ~5h
-2. Holy Candle
-   1. Buy: up to 74 at 6s 29c or less (cheapest now 5s 28c)
-   2. Sell at: 7s 28c
-   3. Profit: ~1g 21s 42c
-   - History: 72h low 3s 0c | median 7s 30c | high 8s 94c | last 24h (every 3h): 7s 30c, 7s 30c, 7s 30c, 7s 30c, 6s 28c, 5s 27c, 5s 28c, 5s 28c · bounced back 5/5 dips · ~300 sold/day · normal · 19% relisted · yours sell in ~12h
-3. Cutlass
-   1. Buy: up to 3 at 74s 91c or less (cheapest now 50s 74c)
-   2. Sell at: 86s 74c
-   3. Profit: ~94s 99c
-   - History: 72h low 40s 0c | median 99s 22c | high 3g 2s 60c | last 24h (every 3h): 99s 0c, 99s 0c, 40s 0c, 99s 45c, 99s 45c, 50s 70c, 50s 75c, 50s 74c · bounced back 5/6 dips · ~12 sold/day · normal · 45% relisted · yours sell in ~16h
-4. Tyrant's Armguards
-   1. Buy: up to 4 at 46s 63c or less (cheapest now 44s 0c)
-   2. Sell at: 54s 0c
-   3. Profit: ~29s 20c
-   - History: 72h low 40s 0c | median 54s 0c | high 77s 0c | last 24h (every 3h): 72s 0c, 72s 0c, 72s 0c, 72s 0c, 72s 0c, 44s 0c, 43s 0c, 44s 0c · bounced back 3/3 dips · ~19 sold/day · fast · 26% relisted · yours sell in ~6h
+   3. Profit: ~93s 56c
+   - History: 72h low 15c | median 26c | high 78c | last 24h (every 3h): 26c, 27c, 20c, 27c, 29c, 23c, 23c, 18c · bounced back 17/18 dips · ~37712 sold/day · fast · 6% relisted · yours sell in ~3h
+3. Ring of the Moon
+   1. Buy: up to 3 at 77s 72c or less (cheapest now 60s 0c)
+   2. Sell at: 90s 0c
+   3. Profit: ~76s 50c
+   - History: 72h low 49s 40c | median 90s 0c | high 1g 0s 0c | last 24h (every 3h): 89s 99c, 99s 20c, 90s 98c, 95s 98c, 75s 99c, 79s 0c, 89s 0c, 60s 0c · bounced back 10/10 dips · ~32 sold/day · fast · 39% relisted · yours sell in ~8h
+4. Mote of Magic
+   1. Buy: up to 1401 at 7c or less (cheapest now 4c)
+   2. Sell at: 9c
+   3. Profit: ~60s 46c
+   - History: 72h low 4c | median 10c | high 2s 94c | last 24h (every 3h): 9c, 9c, 6c, 9c, 9c, 9c, 13c, 4c · bounced back 12/14 dips · ~6454 sold/day · fast · 11% relisted · yours sell in ~6h
+5. item 283361
+   1. Buy: up to 1 at 34s 54c or less (cheapest now 8s 99c)
+   2. Sell at: 40s 0c
+   3. Profit: ~29s 1c
+   - History: 72h low 8s 99c | median 40s 0c | high 95s 64c | last 24h (every 3h): 40s 0c, 40s 0c, 40s 0c, 40s 0c, 40s 0c, 35s 0c, 40s 0c, 8s 99c · bounced back 6/6 dips · ~12 sold/day · normal · 24% relisted · yours sell in ~2h
 
-Total: 11g 98s 94c spent, ~3g 90s 77c profit.
+Total: 11g 98s 54c spent, ~3g 60s 34c profit.
 
 ## Your holdings
 
-- **Devilsaur Leather** x8 · paid 65s 0c · break-even 68s 42c · now 87s 0c
-  - Above break-even now: undercut at 86s 99c for ~1g 41s 12c profit
-  - History: 72h low 75s 99c | median 92s 34c | high 2g 20s 0c | last 24h (every 3h): 97s 95c, 91s 99c, 94s 66c, 92s 0c, 95s 0c, 1g 23s 98c, 1g 1s 0c, 87s 0c
-- **Mountain Silversage** x20 · paid 12s 0c · break-even 12s 63c · now 4s 37c
+- **Devilsaur Leather** x8 · paid 65s 0c · break-even 68s 42c · now 93s 85c
+  - Above break-even now: undercut at 93s 84c for ~1g 93s 18c profit
+  - History: 72h low 75s 99c | median 92s 71c | high 2g 20s 0c | last 24h (every 3h): 96s 70c, 94s 0c, 93s 99c, 91s 97c, 2g 20s 0c, 1g 2s 98c, 1g 0s 95c, 93s 85c
+- **Mountain Silversage** x20 · paid 12s 0c · break-even 12s 63c · now 1s 41c
   - Hold: under break-even for most of the last 72h (high 6s 40c)
-  - History: 72h low 2s 95c | median 3s 98c | high 6s 40c | last 24h (every 3h): 4s 0c, 3s 90c, 3s 93c, 3s 94c, 3s 85c, 4s 0c, 4s 98c, 4s 37c
+  - History: 72h low 1s 41c | median 3s 98c | high 6s 40c | last 24h (every 3h): 3s 90c, 4s 22c, 2s 95c, 3s 84c, 3s 90c, 5s 95c, 3s 98c, 1s 41c
 
 ## Watch (close to buy price)
 
-- Ogron's Sash: now 5g 4s 0c, buy at 5g 38s 1c or less · 72h low 4g 75s 0c | median 7g 57s 48c | high 11g 95s 90c | last 24h (every 3h): 7g 54s 95c, 7g 94s 95c, 7g 94s 95c, 7g 94s 95c, 7g 44s 95c, 7g 44s 95c, 7g 0s 0c, 5g 4s 0c
-- Shining Mithril Breastplate: now 5g 0s 0c, buy at 5g 18s 17c or less · 72h low 4g 55s 0c | median 6g 49s 99c | high 6g 98s 0c | last 24h (every 3h): 6g 49s 99c, 6g 49s 98c, 6g 49s 98c, 6g 49s 98c, 6g 49s 98c, 6g 49s 98c, 6g 0s 0c, 5g 0s 0c
-- The 1 Ring: now 9g 49s 99c, buy at 9g 59s 6c or less · 72h low 8g 99s 0c | median 12g 68s 0c | high 14g 39s 0c | last 24h (every 3h): 11g 11s 11c, 11g 11s 11c, 11g 11s 11c, 11g 10s 99c, 11g 11s 0c, 9g 89s 0c, 8g 99s 0c, 9g 49s 99c
-- Harpyclaw Short Bow: now 2g 50s 0c, buy at 2g 49s 59c or less · 72h low 1g 50s 40c | median 2g 89s 0c | high 4g 19s 0c | last 24h (every 3h): 2g 90s 0c, 2g 89s 0c, 2g 75s 0c, 2g 89s 0c, 3g 0s 0c, 3g 40s 0c, 2g 50s 0c, 2g 50s 0c
-- Buzzard Wing: now 2s 85c, buy at 2s 83c or less · 72h low 2s 0c | median 3s 28c | high 44s 0c | last 24h (every 3h): 3s 14c, 3s 0c, 3s 0c, 3s 0c, 3s 30c, 3s 50c, 3s 15c, 2s 85c
-- Pattern: Red Mageweave Pants: now 16s 50c, buy at 16s 17c or less · 72h low 15s 50c | median 18s 73c | high 18s 99c | last 24h (every 3h): 18s 73c, 18s 74c, 18s 70c, 18s 73c, 18s 74c, 18s 73c, 18s 73c, 16s 50c
-- Demon Guard: now 4g 0s 0c, buy at 3g 89s 5c or less · 72h low 3g 55s 0c | median 4g 75s 99c | high 5g 0s 0c | last 24h (every 3h): 4g 50s 98c, 4g 50s 98c, 4g 50s 98c, 4g 50s 98c, 4g 50s 0c, 4g 50s 0c, 4g 50s 0c, 4g 0s 0c
-- Ring of the Moon: now 80s 0c, buy at 77s 72c or less · 72h low 49s 40c | median 90s 0c | high 1g 0s 0c | last 24h (every 3h): 99s 99c, 97s 89c, 95s 98c, 95s 98c, 95s 98c, 89s 0c, 88s 70c, 80s 0c
+- Warmonger: now 12g 0s 0c, buy at 12g 95s 44c or less · 72h low 8g 99s 98c | median 15g 1s 48c | high 40g 20s 0c | last 24h (every 3h): 15g 21s 0c, 20g 28s 50c, 19g 90s 0c, 19g 0s 0c, 18g 80s 0c, 17g 89s 0c, 14g 0s 0c, 12g 0s 0c
+- Fractured Insignia: now 13g 88s 0c, buy at 14g 68s 18c or less · 72h low 13g 88s 0c | median 17g 0s 0c | high 20g 0s 0c | last 24h (every 3h): 17g 90s 0c, 17g 0s 0c, 17g 0s 0c, 16g 50s 0c, 16g 50s 0c, 15g 50s 0c, 14g 99s 0c, 13g 88s 0c
+- Ogron's Sash: now 5g 4s 0c, buy at 5g 18s 74c or less · 72h low 4g 75s 0c | median 7g 52s 48c | high 11g 95s 90c | last 24h (every 3h): 7g 94s 95c, 7g 94s 95c, 7g 94s 95c, 7g 94s 95c, 7g 44s 95c, 7g 69s 69c, 6g 98s 0c, 5g 4s 0c
+- Recipe: Clam Linguine: now 11g 50s 94c, buy at 11g 66s 71c or less · 72h low 6g 98s 98c | median 13g 50s 94c | high 13g 98s 99c | last 24h (every 3h): 13g 50s 94c, 13g 50s 94c, 13g 50s 94c, 11g 99s 94c, 12g 50s 90c, 13g 50s 94c, 13g 0s 94c, 11g 50s 94c
+- The 1 Ring: now 9g 49s 99c, buy at 9g 58s 63c or less · 72h low 8g 99s 0c | median 12g 68s 0c | high 14g 39s 0c | last 24h (every 3h): 10g 0s 0c, 11g 11s 11c, 11g 11s 11c, 11g 10s 99c, 11g 10s 0c, 11g 9s 0c, 9g 48s 0c, 9g 49s 99c
+- Inferno Gloves: now 8g 50s 99c, buy at 8g 54s 3c or less · 72h low 5g 99s 99c | median 9g 88s 88c | high 16g 50s 0c | last 24h (every 3h): 16g 49s 99c, 10g 50s 0c, 10g 50s 0c, 10g 50s 0c, 7g 50s 0c, 10g 29s 99c, 10g 15s 99c, 8g 50s 99c
+- Emblazoned Chestpiece: now 34s 0c, buy at 33s 68c or less · 72h low 30s 0c | median 39s 0c | high 54s 15c | last 24h (every 3h): 40s 0c, 38s 75c, 39s 0c, 40s 0c, 39s 0c, 40s 0c, 40s 0c, 34s 0c
+- Large Fang: now 95c, buy at 94c or less · 72h low 75c | median 1s 9c | high 2s 15c | last 24h (every 3h): 1s 6c, 80c, 1s 35c, 1s 25c, 1s 53c, 88c, 1s 0c, 95c
 
 ## High now (sell if you hold)
 
-- Ruined Tome: 99s 0c vs usual ~1c
-- Faded Photograph: 10s 33c vs usual ~1c
-- Holiday Spices: 11s 89c vs usual ~2c
-- Unadorned Seal of Ascension: 4s 80c vs usual ~1c
+- Faded Photograph: 1g 0s 0c vs usual ~1c
+- Ruined Tome: 90s 0c vs usual ~1c
+- Unadorned Seal of Ascension: 4s 78c vs usual ~1c
 - Benedict's Key: 3s 0c vs usual ~1c
-- Strong Anti-Venom: 1g 59s 0c vs usual ~65c
-- Formula: Enchant Weapon - Minor Beastslayer: 1g 99s 97c vs usual ~1s 64c
-- Mason's Note: 1s 0c vs usual ~1c
-- Craftsman's Writ: Field Repair Bot 74A: 95c vs usual ~1c
-- Bastard Sword: 3g 3s 35c vs usual ~3s 38c
+- Skeletal Club: 90g 0s 0c vs usual ~1g 0s 5c
+- Craftsman's Writ: Field Repair Bot 74A: 87c vs usual ~1c
+- Scroll of Imbue Frost: 99s 0c vs usual ~1s 26c
+- Gooey Spider Cake: 1g 1s 99c vs usual ~1s 38c
+- Strong Anti-Venom: 43s 99c vs usual ~65c
+- Mason's Note: 67c vs usual ~1c
 
 ## Blackwater (buy on Horde, sell at a neutral AH, 15% cut)
 
@@ -68,10 +73,10 @@ Total: 11g 98s 94c spent, ~3g 90s 77c profit.
 ## Risky (profitable on paper, don't buy)
 
 - Primitive Kilt: now 70s 0c · flags no-recovery
-- Thornstone Sledgehammer: now 4g 80s 0c · flags no-recovery
+- Surgical Tourniquet: now 8s 84c · flags falling-24h
+- item 287012: now 4g 25s 50c · flags no-recovery
 - Raw Winter Squid: now 60c · flags no-recovery
+- Overlord's Chestplate: now 1g 10s 0c · flags sticky
 - Gyromatic Micro-Adjustor: now 20s 49c · flags falling-24h, no-recovery, sticky
-- Goblin Land Mine: now 20s 0c · flags falling-24h, no-recovery
-- Snickerfang Jowl: now 2s 99c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
