@@ -9,59 +9,49 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 10 at 50s 52c or less (cheapest now 39s 0c)
    2. Sell at: 58s 50c
    3. Profit: ~1g 63s 75c
-   - History: 72h low 25s 0c | median 66s 38c | high 2g 0s 0c | last 24h (every 3h): 74s 99c, 70s 85c, 74s 0c, 59s 0c, 49s 0c, 53s 88c, 68s 99c, 39s 0c · bounced back 9/13 dips · ~163 sold/day · fast · 35% relisted · yours sell in ~1h
+   - History: 72h low 25s 0c | median 66s 38c | high 2g 0s 0c | last 24h (every 3h): 74s 99c, 70s 85c, 74s 0c, 59s 0c, 49s 0c, 53s 88c, 68s 99c, 39s 0c · bounced back 9/13 dips · ~157 sold/day · fast · 35% relisted · yours sell in ~2h
 2. Alterac Swiss
    1. Buy: up to 217 at 2s 47c or less (cheapest now 2s 0c)
    2. Sell at: 2s 87c
    3. Profit: ~1g 12s 69c
-   - History: 72h low 2s 0c | median 3s 3c | high 3s 99c | last 24h (every 3h): 2s 87c, 2s 75c, 3s 90c, 3s 0c, 3s 33c, 2s 20c, 2s 15c, 2s 0c · bounced back 7/10 dips · ~2954 sold/day · normal · 19% relisted · yours sell in ~6h
+   - History: 72h low 2s 0c | median 3s 3c | high 3s 99c | last 24h (every 3h): 2s 87c, 2s 75c, 3s 90c, 3s 0c, 3s 33c, 2s 20c, 2s 15c, 2s 0c · bounced back 7/10 dips · ~2856 sold/day · normal · 19% relisted · yours sell in ~6h
 3. Double Mail Coif
-   1. Buy: up to 6 at 43s 18c or less (cheapest now 30s 0c)
+   1. Buy: up to 5 at 43s 18c or less (cheapest now 30s 0c)
    2. Sell at: 50s 0c
-   3. Profit: ~1g 5s 0c
-   - History: 72h low 20s 0c | median 50s 0c | high 1g 25s 0c | last 24h (every 3h): 64s 90c, 79s 0c, 79s 0c, 77s 1c, 70s 0c, 65s 0c, 28s 50c, 30s 0c · bounced back 3/4 dips · ~26 sold/day · normal · 33% relisted · yours sell in ~6h
+   3. Profit: ~87s 50c
+   - History: 72h low 20s 0c | median 50s 0c | high 1g 25s 0c | last 24h (every 3h): 64s 90c, 79s 0c, 79s 0c, 77s 1c, 70s 0c, 65s 0c, 28s 50c, 30s 0c · bounced back 3/4 dips · ~24 sold/day · normal · 34% relisted · yours sell in ~6h
 4. Fine Leather Gloves
-   1. Buy: up to 23 at 7s 48c or less (cheapest now 5s 0c)
+   1. Buy: up to 22 at 7s 48c or less (cheapest now 5s 0c)
    2. Sell at: 8s 67c
-   3. Profit: ~61s 44c
-   - History: 72h low 4s 50c | median 9s 38c | high 15s 0c | last 24h (every 3h): 9s 93c, 8s 89c, 8s 89c, 8s 89c, 8s 63c, 6s 30c, 6s 30c, 5s 0c · bounced back 4/5 dips · ~94 sold/day · normal · 37% relisted · yours sell in ~15h
-5. Kodo Horn Fragment
+   3. Profit: ~59s 20c
+   - History: 72h low 4s 50c | median 9s 38c | high 15s 0c | last 24h (every 3h): 9s 93c, 8s 89c, 8s 89c, 8s 89c, 8s 63c, 6s 30c, 6s 30c, 5s 0c · bounced back 4/5 dips · ~89 sold/day · normal · 38% relisted · yours sell in ~16h
+5. Raw Rainbow Fin Albacore
+   1. Buy: up to 218 at 20c or less (cheapest now 13c)
+   2. Sell at: 24c
+   3. Profit: ~19s 61c
+   - History: 72h low 7c | median 24c | high 99c | last 24h (every 3h): 22c, 34c, 30c, 28c, 32c, 25c, 15c, 13c · bounced back 11/12 dips · ~2976 sold/day · fast · 11% relisted · yours sell in ~2h
+6. Kodo Horn Fragment
    1. Buy: up to 6 at 3s 44c or less (cheapest now 99c)
    2. Sell at: 3s 98c
    3. Profit: ~16s 77c
    - History: 72h low 99c | median 4s 25c | high 8s 99c | last 24h (every 3h): 3s 90c, 3s 99c, 2s 99c, 3s 99c, 3s 99c, 3s 98c, 1s 0c, 99c · bounced back 3/3 dips · ~26 sold/day · fast · 25% relisted · yours sell in ~12h
-6. Rough Copper Vest
-   1. Buy: up to 5 at 1s 70c or less (cheapest now 1s 50c)
-   2. Sell at: 1s 97c
-   3. Profit: ~1s 86c
-   - History: 72h low 1s 47c | median 1s 97c | high 5s 99c | last 24h (every 3h): 1s 97c, 1s 97c, 1s 97c, 1s 55c, 2s 34c, 2s 16c, 2s 0c, 1s 50c · bounced back 11/12 dips · ~78 sold/day · normal · 38% relisted · yours sell in ~2h
-7. Red Wolf Meat
-   1. Buy: up to 1 at 2s 70c or less (cheapest now 2s 20c)
-   2. Sell at: 3s 13c
-   3. Profit: ~77c
-   - History: 72h low 1s 30c | median 3s 13c | high 4s 5c | last 24h (every 3h): 3s 50c, 3s 57c, 3s 40c, 2s 0c, 3s 28c, 2s 81c, 3s 49c, 2s 20c · bounced back 24/24 dips · ~10332 sold/day · fast · 27% relisted · yours sell in ~0h
-8. Crude Bastard Sword
-   1. Buy: up to 3 at 62c or less (cheapest now 55c)
-   2. Sell at: 72c
-   3. Profit: ~32c
-   - History: 72h low 55c | median 79c | high 1s 1c | last 24h (every 3h): 79c, 60c, 79c, 79c, 75c, 59c, 60c, 55c · bounced back 2/2 dips · ~13 sold/day · normal · 37% relisted · yours sell in ~15h
-9. Black Diamond
-   1. Buy: up to 5 at 25c or less (cheapest now 25c)
-   2. Sell at: 30c
-   3. Profit: ~18c
-   - History: 72h low 1c | median 30c | high 3s 99c | last 24h (every 3h): 44c, 35c, 65c, 37c, 10c, 43c, 20c, 25c · bounced back 28/28 dips · ~6106 sold/day · normal · 21% relisted · yours sell in ~0h
-10. Scroll: CWAL
+7. Scroll: SHOOBEEDOOP
+   1. Buy: up to 5 at 4s 11c or less (cheapest now 4s 0c)
+   2. Sell at: 4s 77c
+   3. Profit: ~2s 66c
+   - History: 72h low 2s 50c | median 4s 77c | high 7s 90c | last 24h (every 3h): 6s 0c, 4s 93c, 4s 90c, 5s 99c, 6s 65c, 5s 25c, 5s 81c, 4s 0c · bounced back 19/19 dips · ~422 sold/day · normal · 43% relisted · yours sell in ~0h
+8. Scroll: CWAL
    1. Buy: up to 2 at 24c or less (cheapest now 20c)
    2. Sell at: 28c
    3. Profit: ~13c
-   - History: 72h low 15c | median 28c | high 1s 0c | last 24h (every 3h): 28c, 25c, 28c, 28c, 27c, 17c, 27c, 20c · bounced back 23/23 dips · ~254 sold/day · normal · 35% relisted · yours sell in ~6h
-11. Scroll: KWYJIBO
+   - History: 72h low 15c | median 28c | high 1s 0c | last 24h (every 3h): 28c, 25c, 28c, 28c, 27c, 17c, 27c, 20c · bounced back 23/23 dips · ~252 sold/day · normal · 35% relisted · yours sell in ~6h
+9. Scroll: KWYJIBO
    1. Buy: up to 1 at 22c or less (cheapest now 22c)
    2. Sell at: 26c
    3. Profit: ~3c
    - History: 72h low 15c | median 27c | high 85c | last 24h (every 3h): 26c, 25c, 27c, 35c, 29c, 16c, 23c, 22c · bounced back 18/19 dips · ~332 sold/day · fast · 35% relisted · yours sell in ~4h
 
-Total: 11g 98s 22c spent, ~4g 62s 94c profit.
+Total: 11g 99s 61c spent, ~4g 62s 35c profit.
 
 ## Your holdings
 
