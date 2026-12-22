@@ -9,17 +9,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 24000 at 2c or less (cheapest now 2c)
    2. Sell at: 3c
    3. Profit: ~2g 4s 0c
-   - History: 72h low 1c | median 3c | high 1s 0c | last 24h (every 3h): 3c, 3c, 3c, 2c, 3c, 3c, 3c, 2c · bounced back 11/12 dips · ~199366 sold/day · fast · 0% relisted · yours sell in ~5h
+   - History: 72h low 1c | median 3c | high 1s 0c | last 24h (every 3h): 3c, 3c, 3c, 2c, 3c, 3c, 3c, 2c · bounced back 11/12 dips · ~188828 sold/day · fast · 0% relisted · yours sell in ~6h
 2. Elemental Raiment
    1. Buy: up to 2 at 1g 51s 13c or less (cheapest now 1g 0s 75c)
    2. Sell at: 1g 75s 0c
    3. Profit: ~1g 31s 0c
-   - History: 72h low 80s 0c | median 1g 75s 0c | high 15g 85s 0c | last 24h (every 3h): 1g 0s 0c, 1g 0s 0c, 15g 85s 0c, 15g 85s 0c, 8g 0s 0c, 5g 99s 0c, 4g 99s 0c, 1g 0s 75c · bounced back 6/7 dips · ~10 sold/day · normal · 44% relisted · yours sell in ~7h
+   - History: 72h low 80s 0c | median 1g 75s 0c | high 15g 85s 0c | last 24h (every 3h): 1g 0s 0c, 1g 0s 0c, 15g 85s 0c, 15g 85s 0c, 8g 0s 0c, 5g 99s 0c, 4g 99s 0c, 1g 0s 75c · bounced back 6/7 dips · ~10 sold/day · normal · 43% relisted · yours sell in ~7h
 3. Icy Cloak
    1. Buy: up to 4 at 1g 29s 54c or less (cheapest now 1g 10s 0c)
    2. Sell at: 1g 50s 0c
    3. Profit: ~1g 30s 0c
-   - History: 72h low 1g 9s 98c | median 1g 50s 0c | high 4g 54s 56c | last 24h (every 3h): 4g 52s 0c, 2g 0s 32c, 1g 64s 0c, 1g 65s 7c, 1g 65s 7c, 1g 19s 0c, 1g 50s 0c, 1g 10s 0c · bounced back 5/5 dips · ~18 sold/day · normal · 39% relisted · yours sell in ~5h
+   - History: 72h low 1g 9s 98c | median 1g 50s 0c | high 4g 54s 56c | last 24h (every 3h): 4g 52s 0c, 2g 0s 32c, 1g 64s 0c, 1g 65s 7c, 1g 65s 7c, 1g 19s 0c, 1g 50s 0c, 1g 10s 0c · bounced back 5/5 dips · ~17 sold/day · normal · 39% relisted · yours sell in ~6h
 4. Snake Burst Firework
    1. Buy: up to 10 at 17s 27c or less (cheapest now 7s 0c)
    2. Sell at: 20s 0c
@@ -29,7 +29,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 10s 66c or less (cheapest now 5s 33c)
    2. Sell at: 12s 35c
    3. Profit: ~6s 40c
-   - History: 72h low 5s 33c | median 12s 35c | high 19s 96c | last 24h (every 3h): 19s 96c, 12s 0c, 13s 97c, 12s 54c, 11s 0c, 13s 54c, 13s 25c, 5s 33c · bounced back 20/20 dips · ~25648 sold/day · fast · 17% relisted · yours sell in ~0h
+   - History: 72h low 5s 33c | median 12s 35c | high 19s 96c | last 24h (every 3h): 19s 96c, 12s 0c, 13s 97c, 12s 54c, 11s 0c, 13s 54c, 13s 25c, 5s 33c · bounced back 20/20 dips · ~23066 sold/day · fast · 17% relisted · yours sell in ~0h
 
 Total: 11g 96s 83c spent, ~5g 91s 40c profit.
 
