@@ -9,7 +9,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 22 at 25s 88c or less (cheapest now 20s 70c)
    2. Sell at: 29s 97c
    3. Profit: ~1g 57s 17c
-   - History: 72h low 20s 0c | median 29s 97c | high 48s 99c | last 24h (every 3h): 32s 0c, 31s 0c, 30s 0c, 39s 70c, 39s 64c, 39s 59c, 38s 98c, 20s 70c · bounced back 8/8 dips · ~298 sold/day · normal · 13% relisted · yours sell in ~8h
+   - History: 72h low 20s 0c | median 29s 97c | high 48s 99c | last 24h (every 3h): 32s 0c, 31s 0c, 30s 0c, 39s 70c, 39s 64c, 39s 59c, 38s 98c, 20s 70c · bounced back 8/8 dips · ~298 sold/day · normal · 12% relisted · yours sell in ~8h
 2. Sunscale Helmet
    1. Buy: up to 3 at 1g 73s 57c or less (cheapest now 1g 50s 0c)
    2. Sell at: 2g 0s 98c
@@ -19,12 +19,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 11 at 25s 90c or less (cheapest now 20s 0c)
    2. Sell at: 29s 99c
    3. Profit: ~93s 40c
-   - History: 72h low 16s 0c | median 29s 99c | high 66s 69c | last 24h (every 3h): 30s 59c, 30s 0c, 33s 93c, 32s 50c, 20s 0c, 20s 0c, 20s 0c, 20s 0c · bounced back 4/5 dips · ~48 sold/day · normal · 40% relisted · yours sell in ~12h
+   - History: 72h low 16s 0c | median 29s 99c | high 66s 69c | last 24h (every 3h): 30s 59c, 30s 0c, 33s 93c, 32s 50c, 20s 0c, 20s 0c, 20s 0c, 20s 0c · bounced back 4/5 dips · ~46 sold/day · normal · 41% relisted · yours sell in ~12h
 4. Wastewander Water Pouch
    1. Buy: up to 14 at 5s 9c or less (cheapest now 3s 88c)
    2. Sell at: 5s 90c
    3. Profit: ~24s 15c
-   - History: 72h low 3s 88c | median 5s 90c | high 39s 98c | last 24h (every 3h): 4s 97c, 4s 88c, 4s 92c, 8s 40c, 39s 98c, 25s 0c, 9s 99c, 3s 88c · bounced back 18/19 dips · ~2542 sold/day · normal · 24% relisted · yours sell in ~1h
+   - History: 72h low 3s 88c | median 5s 90c | high 39s 98c | last 24h (every 3h): 4s 97c, 4s 88c, 4s 92c, 8s 40c, 39s 98c, 25s 0c, 9s 99c, 3s 88c · bounced back 18/19 dips · ~2542 sold/day · normal · 23% relisted · yours sell in ~1h
 5. Scroll: UPDOG
    1. Buy: up to 1 at 4s 5c or less (cheapest now 2s 34c)
    2. Sell at: 4s 70c
