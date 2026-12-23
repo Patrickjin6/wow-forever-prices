@@ -9,17 +9,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 7 at 55s 26c or less (cheapest now 45s 50c)
    2. Sell at: 63s 99c
    3. Profit: ~1g 6s 1c
-   - History: 72h low 35s 30c | median 75s 0c | high 1g 84s 0c | last 24h (every 3h): 50s 55c, 97s 69c, 75s 0c, 81s 85c, 74s 99c, 63s 99c, 35s 30c, 45s 50c · bounced back 11/13 dips · ~186 sold/day · normal · 42% relisted · yours sell in ~8h
+   - History: 72h low 35s 30c | median 75s 0c | high 1g 84s 0c | last 24h (every 3h): 50s 55c, 97s 69c, 75s 0c, 81s 85c, 74s 99c, 63s 99c, 35s 30c, 45s 50c · bounced back 11/13 dips · ~181 sold/day · normal · 41% relisted · yours sell in ~8h
 2. Waylaid Crate: Artisan Fabrics
    1. Buy: up to 3 at 1g 38s 16c or less (cheapest now 1g 23s 99c)
    2. Sell at: 1g 59s 98c
    3. Profit: ~83s 97c
    - History: 72h low 1g 23s 99c | median 1g 65s 0c | high 1g 97s 61c | last 24h (every 3h): 1g 64s 35c, 1g 59s 98c, 1g 78s 39c, 1g 48s 99c, 1g 40s 0c, 1g 49s 99c, 1g 42s 97c, 1g 23s 99c · bounced back 6/6 dips · ~482 sold/day · normal · 27% relisted · yours sell in ~6h
 3. Burning War Axe
-   1. Buy: up to 1 at 4g 31s 81c or less (cheapest now 3g 99s 0c)
-   2. Sell at: 5g 0s 0c
-   3. Profit: ~76s 0c
-   - History: 72h low 3g 45s 0c | median 5g 40s 0c | high 7g 0s 0c | last 24h (every 3h): 5g 25s 40c, 5g 75s 0c, 5g 70s 0c, 5g 30s 0c, 4g 90s 0c, 4g 88s 0c, 3g 45s 0c, 3g 99s 0c · bounced back 7/10 dips · ~20 sold/day · normal · 46% relisted · yours sell in ~11h
+   1. Buy: up to 1 at 4g 23s 17c or less (cheapest now 3g 99s 0c)
+   2. Sell at: 4g 89s 99c
+   3. Profit: ~66s 49c
+   - History: 72h low 3g 45s 0c | median 5g 40s 0c | high 7g 0s 0c | last 24h (every 3h): 5g 25s 40c, 5g 75s 0c, 5g 70s 0c, 5g 30s 0c, 4g 90s 0c, 4g 88s 0c, 3g 45s 0c, 3g 99s 0c · bounced back 10/12 dips · ~16 sold/day · normal · 48% relisted · yours sell in ~12h
 4. Green Whelp Bracers
    1. Buy: up to 3 at 50s 94c or less (cheapest now 36s 0c)
    2. Sell at: 58s 99c
@@ -29,9 +29,9 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 13 at 13c or less (cheapest now 10c)
    2. Sell at: 16c
    3. Profit: ~68c
-   - History: 72h low 9c | median 16c | high 1s 96c | last 24h (every 3h): 15c, 16c, 9c, 17c, 90c, 20c, 17c, 10c · bounced back 18/18 dips · ~5775 sold/day · normal · 11% relisted · yours sell in ~0h
+   - History: 72h low 9c | median 16c | high 1s 96c | last 24h (every 3h): 15c, 16c, 9c, 17c, 90c, 20c, 17c, 10c · bounced back 18/18 dips · ~5775 sold/day · normal · 10% relisted · yours sell in ~0h
 
-Total: 11g 99s 79c spent, ~3g 26s 78c profit.
+Total: 11g 99s 79c spent, ~3g 17s 27c profit.
 
 ## Your holdings
 
@@ -51,7 +51,7 @@ Total: 11g 99s 79c spent, ~3g 26s 78c profit.
 - Azora's Will: now 52s 0c, buy at 51s 81c or less · 72h low 31s 70c | median 60s 0c | high 1g 0s 0c | last 24h (every 3h): 79s 0c, 50s 0c, 77s 0c, 75s 90c, 69s 65c, 68s 0c, 64s 99c, 52s 0c
 - Solid Stone: now 1s 60c, buy at 1s 59c or less · 72h low 50c | median 1s 85c | high 7s 88c | last 24h (every 3h): 1s 76c, 1s 90c, 3s 28c, 1s 85c, 2s 10c, 1s 89c, 2s 4c, 1s 60c
 - Scroll: VOCE WELL: now 4s 74c, buy at 4s 71c or less · 72h low 2s 0c | median 5s 46c | high 11s 0c | last 24h (every 3h): 7s 91c, 2s 0c, 6s 50c, 5s 0c, 5s 70c, 5s 1c, 5s 22c, 4s 74c
-- Blueprint: Fermenter: now 9g 13s 13c, buy at 9g 6s 38c or less · 72h low 8g 0s 0c | median 10g 49s 50c | high 14g 0s 94c | last 24h (every 3h): 10g 54s 0c, 10g 54s 0c, 10g 0s 99c, 13g 75s 0c, 12g 64s 75c, 10g 49s 0c, 10g 0s 0c, 9g 13s 13c
+- Waylaid Crate: Journeyman Fabrics: now 57s 99c, buy at 57s 56c or less · 72h low 55s 50c | median 66s 66c | high 81s 23c | last 24h (every 3h): 60s 0c, 69s 97c, 75s 9c, 75s 21c, 74s 98c, 69s 97c, 59s 25c, 57s 99c
 
 ## High now (sell if you hold)
 
@@ -72,11 +72,11 @@ Total: 11g 99s 79c spent, ~3g 26s 78c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Pattern: Earthen Leggings: now 1g 97s 0c · flags falling-24h, no-recovery
 - Tattered Cloth Pants: now 11s 0c · flags falling-24h, no-recovery
 - Cindercloth Boots: now 1g 16s 97c · flags falling-24h, no-recovery, sticky
 - Pattern: Warden's Leather Belt: now 1g 40s 0c · flags falling-24h, no-recovery, sticky
 - Runecloth Robe: now 2g 0s 0c · flags falling-24h, no-recovery, sticky
 - Tattered Cloth Bracers: now 7s 0c · flags falling-24h, no-recovery
+- Goblin Rocket Boots: now 2g 0s 99c · flags falling-24h, no-recovery, sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
