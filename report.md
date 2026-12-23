@@ -9,17 +9,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 6g 4s 52c or less (cheapest now 4g 49s 99c)
    2. Sell at: 6g 99s 98c
    3. Profit: ~2g 14s 99c
-   - History: 72h low 3g 50s 0c | median 6g 99s 98c | high 15g 61s 0c | last 24h (every 3h): 8g 0s 0c, 7g 65s 95c, 7g 65s 95c, 7g 50s 0c, 7g 65s 95c, 6g 0s 0c, 6g 0s 0c, 4g 49s 99c · bounced back 9/11 dips · ~15 sold/day · normal · 43% relisted · yours sell in ~11h
+   - History: 72h low 3g 50s 0c | median 6g 99s 98c | high 15g 61s 0c | last 24h (every 3h): 8g 0s 0c, 7g 65s 95c, 7g 65s 95c, 7g 50s 0c, 7g 65s 95c, 6g 0s 0c, 6g 0s 0c, 4g 49s 99c · bounced back 9/11 dips · ~15 sold/day · normal · 41% relisted · yours sell in ~11h
 2. Ironfeather
    1. Buy: up to 395 at 1s 44c or less (cheapest now 1s 11c)
    2. Sell at: 1s 67c
    3. Profit: ~1g 46s 78c
-   - History: 72h low 1s 11c | median 1s 67c | high 2s 40c | last 24h (every 3h): 1s 90c, 1s 85c, 2s 0c, 1s 87c, 1s 88c, 1s 75c, 1s 43c, 1s 11c · bounced back 17/17 dips · ~10528 sold/day · normal · 17% relisted · yours sell in ~9h
+   - History: 72h low 1s 11c | median 1s 67c | high 2s 40c | last 24h (every 3h): 1s 90c, 1s 85c, 2s 0c, 1s 87c, 1s 88c, 1s 75c, 1s 43c, 1s 11c · bounced back 17/17 dips · ~9564 sold/day · normal · 18% relisted · yours sell in ~10h
 3. Razor Arrow
    1. Buy: up to 6055 at 2c or less (cheapest now 2c)
    2. Sell at: 3c
    3. Profit: ~51s 47c
-   - History: 72h low 1c | median 3c | high 4c | last 24h (every 3h): 2c, 2c, 4c, 4c, 4c, 4c, 4c, 2c · bounced back 10/11 dips · ~302241 sold/day · normal · 0% relisted · yours sell in ~0h
+   - History: 72h low 1c | median 3c | high 4c | last 24h (every 3h): 2c, 2c, 4c, 4c, 4c, 4c, 4c, 2c · bounced back 10/11 dips · ~288420 sold/day · normal · 0% relisted · yours sell in ~1h
 4. Tigerseye
    1. Buy: up to 100 at 1s 59c or less (cheapest now 1s 30c)
    2. Sell at: 1s 85c
@@ -29,17 +29,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 33 at 32c or less (cheapest now 17c)
    2. Sell at: 38c
    3. Profit: ~2s 53c
-   - History: 72h low 17c | median 38c | high 3s 29c | last 24h (every 3h): 3s 29c, 1s 65c, 50c, 70c, 47c, 40c, 30c, 17c · bounced back 5/7 dips · ~154 sold/day · normal · 34% relisted · yours sell in ~6h
+   - History: 72h low 17c | median 38c | high 3s 29c | last 24h (every 3h): 3s 29c, 1s 65c, 50c, 70c, 47c, 40c, 30c, 17c · bounced back 5/7 dips · ~154 sold/day · normal · 33% relisted · yours sell in ~6h
 6. Brilliant Smallfish
    1. Buy: up to 16 at 13c or less (cheapest now 10c)
    2. Sell at: 16c
    3. Profit: ~83c
-   - History: 72h low 5c | median 16c | high 1s 0c | last 24h (every 3h): 44c, 25c, 18c, 24c, 23c, 22c, 15c, 10c · bounced back 15/16 dips · ~2604 sold/day · fast · 17% relisted · yours sell in ~0h
+   - History: 72h low 5c | median 16c | high 1s 0c | last 24h (every 3h): 44c, 25c, 18c, 24c, 23c, 22c, 15c, 10c · bounced back 15/16 dips · ~2333 sold/day · fast · 17% relisted · yours sell in ~0h
 7. Melon Juice
    1. Buy: up to 1 at 64c or less (cheapest now 55c)
    2. Sell at: 75c
    3. Profit: ~16c
-   - History: 72h low 49c | median 75c | high 1s 25c | last 24h (every 3h): 67c, 74c, 70c, 98c, 80c, 86c, 88c, 55c · bounced back 15/15 dips · ~1055 sold/day · fast · 23% relisted · yours sell in ~0h
+   - History: 72h low 49c | median 75c | high 1s 25c | last 24h (every 3h): 67c, 74c, 70c, 98c, 80c, 86c, 88c, 55c · bounced back 15/15 dips · ~1041 sold/day · fast · 23% relisted · yours sell in ~0h
 
 Total: 11g 99s 54c spent, ~4g 55s 48c profit.
 
