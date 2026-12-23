@@ -9,32 +9,32 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1374 at 43c or less (cheapest now 34c)
    2. Sell at: 50c
    3. Profit: ~1g 72s 73c
-   - History: 72h low 28c | median 50c | high 2s 36c | last 24h (every 3h): 30c, 48c, 2s 36c, 65c, 55c, 47c, 57c, 34c · bounced back 13/16 dips · ~11294 sold/day · fast · 10% relisted · yours sell in ~3h
+   - History: 72h low 28c | median 50c | high 2s 36c | last 24h (every 3h): 30c, 48c, 2s 36c, 65c, 55c, 47c, 57c, 34c · bounced back 13/16 dips · ~10736 sold/day · fast · 10% relisted · yours sell in ~3h
 2. Cuergo's Treasure Map
    1. Buy: up to 2 at 2g 57s 36c or less (cheapest now 2g 0s 0c)
    2. Sell at: 2g 98s 0c
    3. Profit: ~1g 66s 20c
-   - History: 72h low 1g 69s 68c | median 2g 98s 0c | high 4g 99s 98c | last 24h (every 3h): 4g 0s 0c, 3g 38s 0c, 3g 35s 0c, 3g 0s 0c, 3g 0s 0c, 2g 99s 99c, 2g 75s 99c, 2g 0s 0c · bounced back 7/9 dips · ~34 sold/day · normal · 39% relisted · yours sell in ~11h
+   - History: 72h low 1g 69s 68c | median 2g 98s 0c | high 4g 99s 98c | last 24h (every 3h): 4g 0s 0c, 3g 38s 0c, 3g 35s 0c, 3g 0s 0c, 3g 0s 0c, 2g 99s 99c, 2g 75s 99c, 2g 0s 0c · bounced back 7/9 dips · ~34 sold/day · normal · 38% relisted · yours sell in ~11h
 3. Schematic: SAF-T Jumbo Dynamite
    1. Buy: up to 2 at 1g 72s 70c or less (cheapest now 1g 54s 99c)
    2. Sell at: 1g 99s 98c
    3. Profit: ~69s 98c
-   - History: 72h low 98s 99c | median 1g 99s 98c | high 5g 99s 98c | last 24h (every 3h): 1g 99s 98c, 1g 99s 98c, 1g 99s 98c, 5g 99s 98c, 5g 99s 98c, 5g 99s 98c, 1g 54s 99c, 1g 54s 99c · bounced back 3/4 dips · ~11 sold/day · fast · 11% relisted · yours sell in ~4h
+   - History: 72h low 98s 99c | median 1g 99s 98c | high 5g 99s 98c | last 24h (every 3h): 1g 99s 98c, 1g 99s 98c, 1g 99s 98c, 5g 99s 98c, 5g 99s 98c, 5g 99s 98c, 1g 54s 99c, 1g 54s 99c · bounced back 3/4 dips · ~10 sold/day · fast · 11% relisted · yours sell in ~5h
 4. Copper Bracers
    1. Buy: up to 15 at 30c or less (cheapest now 17c)
    2. Sell at: 35c
    3. Profit: ~2s 18c
-   - History: 72h low 16c | median 35c | high 3s 29c | last 24h (every 3h): 50c, 49c, 47c, 45c, 37c, 30c, 16c, 17c · bounced back 6/7 dips · ~120 sold/day · fast · 36% relisted · yours sell in ~3h
+   - History: 72h low 16c | median 35c | high 3s 29c | last 24h (every 3h): 50c, 49c, 47c, 45c, 37c, 30c, 16c, 17c · bounced back 6/7 dips · ~113 sold/day · fast · 36% relisted · yours sell in ~3h
 5. Stonescale Eel
    1. Buy: up to 1 at 1s 43c or less (cheapest now 35c)
    2. Sell at: 1s 66c
    3. Profit: ~1s 23c
-   - History: 72h low 35c | median 1s 66c | high 3s 0c | last 24h (every 3h): 1s 69c, 1s 75c, 1s 65c, 3s 0c, 2s 14c, 1s 89c, 1s 49c, 35c · bounced back 17/17 dips · ~21260 sold/day · fast · 11% relisted · yours sell in ~0h
+   - History: 72h low 35c | median 1s 66c | high 3s 0c | last 24h (every 3h): 1s 69c, 1s 75c, 1s 65c, 3s 0c, 2s 14c, 1s 89c, 1s 49c, 35c · bounced back 17/17 dips · ~16870 sold/day · fast · 12% relisted · yours sell in ~0h
 6. Large Fang
    1. Buy: up to 4 at 91c or less (cheapest now 89c)
    2. Sell at: 1s 6c
    3. Profit: ~49c
-   - History: 72h low 75c | median 1s 10c | high 1s 84c | last 24h (every 3h): 1s 17c, 83c, 75c, 1s 16c, 1s 0c, 1s 5c, 1s 47c, 89c · bounced back 24/24 dips · ~1740 sold/day · fast · 34% relisted · yours sell in ~2h
+   - History: 72h low 75c | median 1s 10c | high 1s 84c | last 24h (every 3h): 1s 17c, 83c, 75c, 1s 16c, 1s 0c, 1s 5c, 1s 47c, 89c · bounced back 24/24 dips · ~1473 sold/day · fast · 34% relisted · yours sell in ~2h
 
 Total: 11g 96s 62c spent, ~4g 12s 80c profit.
 
