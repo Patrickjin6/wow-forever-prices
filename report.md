@@ -9,39 +9,54 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 106 at 4s 18c or less (cheapest now 2s 99c)
    2. Sell at: 4s 85c
    3. Profit: ~1g 43s 76c
-   - History: 72h low 2s 25c | median 5s 0c | high 7s 75c | last 24h (every 3h): 3s 50c, 4s 85c, 5s 14c, 4s 0c, 4s 15c, 5s 70c, 5s 18c, 2s 99c · bounced back 21/21 dips · ~594 sold/day · fast · 37% relisted · yours sell in ~6h
-2. Formula: Enchant Weapon - Winter's Might
+   - History: 72h low 2s 25c | median 5s 0c | high 7s 75c | last 24h (every 3h): 3s 50c, 4s 85c, 5s 14c, 4s 0c, 4s 15c, 5s 70c, 5s 18c, 2s 99c · bounced back 21/21 dips · ~594 sold/day · fast · 36% relisted · yours sell in ~6h
+2. Recipe: Elixir of the Sages
+   1. Buy: up to 1 at 5g 18s 17c or less (cheapest now 4g 32s 0c)
+   2. Sell at: 5g 99s 99c
+   3. Profit: ~1g 37s 99c
+   - History: 72h low 4g 19s 21c | median 6g 20s 0c | high 49g 21s 21c | last 24h (every 3h): 9g 99s 99c, 9g 79s 99c, 9g 50s 0c, 8g 49s 0c, 6g 35s 99c, 6g 20s 0c, 4g 75s 75c, 4g 32s 0c · bounced back 5/6 dips · ~37 sold/day · normal · 49% relisted · yours sell in ~12h
+3. Formula: Enchant Weapon - Winter's Might
    1. Buy: up to 2 at 2g 15s 62c or less (cheapest now 1g 75s 0c)
    2. Sell at: 2g 49s 67c
    3. Profit: ~1g 24s 37c
-   - History: 72h low 1g 49s 99c | median 2g 49s 67c | high 3g 68s 80c | last 24h (every 3h): 2g 15s 0c, 2g 24s 99c, 2g 83s 0c, 2g 81s 16c, 2g 25s 0c, 2g 90s 0c, 2g 85s 0c, 1g 75s 0c · bounced back 7/10 dips · ~59 sold/day · normal · 38% relisted · yours sell in ~6h
-3. Golem Shard Leggings
-   1. Buy: up to 1 at 4g 11s 8c or less (cheapest now 3g 55s 0c)
-   2. Sell at: 4g 75s 99c
-   3. Profit: ~97s 19c
-   - History: 72h low 2g 99s 0c | median 4g 75s 99c | high 7g 99s 99c | last 24h (every 3h): 4g 49s 99c, 4g 49s 98c, 4g 45s 0c, 5g 0s 0c, 4g 98s 99c, 4g 98s 99c, 3g 50s 0c, 3g 55s 0c · bounced back 8/8 dips · ~18 sold/day · normal · 38% relisted · yours sell in ~13h
-4. Gooey Spider Leg
-   1. Buy: up to 533 at 25c or less (cheapest now 14c)
-   2. Sell at: 29c
-   3. Profit: ~48s 15c
-   - History: 72h low 12c | median 29c | high 1s 69c | last 24h (every 3h): 30c, 35c, 31c, 25c, 30c, 35c, 29c, 14c · bounced back 35/35 dips · ~4630 sold/day · fast · 32% relisted · yours sell in ~3h
-5. Scroll: PEATCHY ATTAX
+   - History: 72h low 1g 49s 99c | median 2g 49s 67c | high 3g 68s 80c | last 24h (every 3h): 2g 15s 0c, 2g 24s 99c, 2g 83s 0c, 2g 81s 16c, 2g 25s 0c, 2g 90s 0c, 2g 85s 0c, 1g 75s 0c · bounced back 7/10 dips · ~59 sold/day · normal · 36% relisted · yours sell in ~6h
+4. Scroll: PEATCHY ATTAX
    1. Buy: up to 18 at 4s 30c or less (cheapest now 1s 99c)
    2. Sell at: 4s 99c
    3. Profit: ~40s 15c
-   - History: 72h low 1s 99c | median 5s 26c | high 11s 79c | last 24h (every 3h): 3s 39c, 5s 1c, 5s 0c, 3s 95c, 4s 99c, 4s 99c, 5s 44c, 1s 99c · bounced back 26/27 dips · ~522 sold/day · fast · 40% relisted · yours sell in ~1h
-6. Craftsman's Writ: Inlaid Mithril Cylinder
-   1. Buy: up to 9 at 80c or less (cheapest now 50c)
-   2. Sell at: 93c
-   3. Profit: ~3s 45c
-   - History: 72h low 1c | median 94c | high 1s 0c | last 24h (every 3h): 94c, 94c, 5c, 30c, 93c, 94c, 93c, 50c · bounced back 3/4 dips · ~38 sold/day · normal · 31% relisted · yours sell in ~12h
+   - History: 72h low 1s 99c | median 5s 26c | high 11s 79c | last 24h (every 3h): 3s 39c, 5s 1c, 5s 0c, 3s 95c, 4s 99c, 4s 99c, 5s 44c, 1s 99c · bounced back 26/27 dips · ~514 sold/day · fast · 40% relisted · yours sell in ~1h
+5. Scroll of Stamina II
+   1. Buy: up to 5 at 3s 66c or less (cheapest now 2s 99c)
+   2. Sell at: 4s 24c
+   3. Profit: ~5s 16c
+   - History: 72h low 1s 20c | median 4s 55c | high 7s 89c | last 24h (every 3h): 5s 89c, 5s 99c, 5s 35c, 4s 89c, 4s 55c, 4s 39c, 4s 24c, 2s 99c · bounced back 5/7 dips · ~152 sold/day · normal · 42% relisted · yours sell in ~9h
+6. Black Diamond
+   1. Buy: up to 33 at 37c or less (cheapest now 30c)
+   2. Sell at: 43c
+   3. Profit: ~3s 58c
+   - History: 72h low 7c | median 43c | high 10g 0s 35c | last 24h (every 3h): 1s 79c, 42c, 35c, 40c, 1s 19c, 50c, 39c, 30c · bounced back 14/19 dips · ~2226 sold/day · normal · 13% relisted · yours sell in ~2h
 7. Dense Stone
    1. Buy: up to 1 at 4s 19c or less (cheapest now 2s 0c)
    2. Sell at: 4s 86c
    3. Profit: ~2s 62c
-   - History: 72h low 2s 0c | median 4s 86c | high 8s 29c | last 24h (every 3h): 4s 47c, 5s 24c, 4s 95c, 2s 0c, 4s 95c, 4s 66c, 4s 92c, 2s 0c · bounced back 21/26 dips · ~18804 sold/day · fast · 22% relisted · yours sell in ~0h
+   - History: 72h low 2s 0c | median 4s 86c | high 8s 29c | last 24h (every 3h): 4s 47c, 5s 24c, 4s 95c, 2s 0c, 4s 95c, 4s 66c, 4s 92c, 2s 0c · bounced back 21/26 dips · ~18760 sold/day · fast · 22% relisted · yours sell in ~0h
+8. Crawler Claw
+   1. Buy: up to 1 at 85c or less (cheapest now 75c)
+   2. Sell at: 99c
+   3. Profit: ~19c
+   - History: 72h low 72c | median 1s 0c | high 2s 20c | last 24h (every 3h): 1s 0c, 80c, 99c, 1s 0c, 1s 6c, 94c, 1s 1c, 75c · bounced back 13/13 dips · ~1584 sold/day · normal · 24% relisted · yours sell in ~4h
+9. Craftsman's Writ: Felcloth Boots
+   1. Buy: up to 10 at 3c or less (cheapest now 2c)
+   2. Sell at: 4c
+   3. Profit: ~13c
+   - History: 72h low 1c | median 4c | high 19c | last 24h (every 3h): 4c, 4c, 4c, 4c, 2c, 2c, 2c, 2c · bounced back 4/4 dips · ~44 sold/day · normal · 48% relisted · yours sell in ~10h
+10. Raw Longjaw Mud Snapper
+   1. Buy: up to 7 at 4c or less (cheapest now 4c)
+   2. Sell at: 5c
+   3. Profit: ~5c
+   - History: 72h low 2c | median 5c | high 1s 29c | last 24h (every 3h): 4c, 6c, 7c, 6c, 6c, 2c, 10c, 4c · bounced back 25/25 dips · ~6518 sold/day · normal · 10% relisted · yours sell in ~0h
 
-Total: 12g 0s 0c spent, ~4g 59s 70c profit.
+Total: 11g 99s 92c spent, ~4g 58s 1c profit.
 
 ## Your holdings
 
