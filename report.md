@@ -9,7 +9,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 10 at 65s 11c or less (cheapest now 44s 40c)
    2. Sell at: 75s 40c
    3. Profit: ~2g 72s 11c
-   - History: 72h low 33s 0c | median 75s 40c | high 1g 39s 50c | last 24h (every 3h): 80s 80c, 80s 80c, 85s 0c, 75s 40c, 83s 51c, 80s 39c, 75s 0c, 44s 40c · bounced back 15/16 dips · ~202 sold/day · fast · 43% relisted · yours sell in ~4h
+   - History: 72h low 33s 0c | median 75s 40c | high 1g 39s 50c | last 24h (every 3h): 80s 80c, 80s 80c, 85s 0c, 75s 40c, 83s 51c, 80s 39c, 75s 0c, 44s 40c · bounced back 15/16 dips · ~200 sold/day · fast · 43% relisted · yours sell in ~4h
 2. Minor Wizard Oil
    1. Buy: up to 97 at 2s 95c or less (cheapest now 1s 10c)
    2. Sell at: 3s 42c
@@ -19,12 +19,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1243 at 47c or less (cheapest now 30c)
    2. Sell at: 55c
    3. Profit: ~1g 69s 84c
-   - History: 72h low 25c | median 55c | high 1s 25c | last 24h (every 3h): 70c, 74c, 71c, 1s 15c, 70c, 69c, 77c, 30c · bounced back 11/11 dips · ~55973 sold/day · normal · 30% relisted · yours sell in ~7h
+   - History: 72h low 25c | median 55c | high 1s 25c | last 24h (every 3h): 70c, 74c, 71c, 1s 15c, 70c, 69c, 77c, 30c · bounced back 11/11 dips · ~55973 sold/day · normal · 29% relisted · yours sell in ~7h
 4. Brass Knuckles
    1. Buy: up to 3 at 64s 76c or less (cheapest now 45s 0c)
    2. Sell at: 74s 99c
    3. Profit: ~78s 72c
-   - History: 72h low 45s 0c | median 79s 0c | high 1g 24s 0c | last 24h (every 3h): 45s 0c, 45s 0c, 77s 0c, 75s 0c, 75s 0c, 75s 0c, 75s 0c, 45s 0c · bounced back 5/5 dips · ~16 sold/day · normal · 27% relisted · yours sell in ~15h
+   - History: 72h low 45s 0c | median 79s 0c | high 1g 24s 0c | last 24h (every 3h): 45s 0c, 45s 0c, 77s 0c, 75s 0c, 75s 0c, 75s 0c, 75s 0c, 45s 0c · bounced back 5/5 dips · ~15 sold/day · normal · 27% relisted · yours sell in ~16h
 5. Snowball
    1. Buy: up to 218 at 5c or less (cheapest now 4c)
    2. Sell at: 6c
@@ -34,17 +34,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 60 at 6c or less (cheapest now 6c)
    2. Sell at: 7c
    3. Profit: ~39c
-   - History: 72h low 5c | median 7c | high 30c | last 24h (every 3h): 7c, 29c, 20c, 13c, 9c, 9c, 7c, 6c · bounced back 10/10 dips · ~3864 sold/day · normal · 17% relisted · yours sell in ~0h
+   - History: 72h low 5c | median 7c | high 30c | last 24h (every 3h): 7c, 29c, 20c, 13c, 9c, 9c, 7c, 6c · bounced back 10/10 dips · ~3730 sold/day · normal · 17% relisted · yours sell in ~0h
 7. Tough Jerky
    1. Buy: up to 11 at 1c or less (cheapest now 1c)
    2. Sell at: 2c
    3. Profit: ~10c
-   - History: 72h low 1c | median 2c | high 5s 19c | last 24h (every 3h): 1c, 5s 19c, 2c, 2c, 2c, 2c, 2c, 1c · bounced back 6/7 dips · ~442 sold/day · normal · 12% relisted · yours sell in ~1h
+   - History: 72h low 1c | median 2c | high 5s 19c | last 24h (every 3h): 1c, 5s 19c, 2c, 2c, 2c, 2c, 2c, 1c · bounced back 6/7 dips · ~441 sold/day · normal · 12% relisted · yours sell in ~1h
 8. Scroll: KWYJIBO
    1. Buy: up to 3 at 21c or less (cheapest now 21c)
    2. Sell at: 25c
    3. Profit: ~8c
-   - History: 72h low 14c | median 25c | high 89c | last 24h (every 3h): 89c, 50c, 45c, 30c, 22c, 29c, 25c, 21c · bounced back 18/18 dips · ~167 sold/day · normal · 43% relisted · yours sell in ~2h
+   - History: 72h low 14c | median 25c | high 89c | last 24h (every 3h): 89c, 50c, 45c, 30c, 22c, 29c, 25c, 21c · bounced back 18/18 dips · ~143 sold/day · normal · 43% relisted · yours sell in ~3h
 
 Total: 11g 99s 56c spent, ~7g 12s 42c profit.
 
