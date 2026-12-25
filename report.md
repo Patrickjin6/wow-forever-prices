@@ -14,34 +14,34 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 4g 31s 80c or less (cheapest now 3g 95s 99c)
    2. Sell at: 4g 99s 99c
    3. Profit: ~79s 0c
-   - History: 72h low 3g 95s 99c | median 4g 99s 99c | high 9g 50s 50c | last 24h (every 3h): 6g 25s 0c, 5g 34s 95c, 5g 34s 93c, 5g 34s 89c, 5g 34s 89c, 4g 99s 88c, 4g 99s 87c, 3g 95s 99c · bounced back 4/5 dips · ~203 sold/day · fast · 32% relisted · yours sell in ~9h
+   - History: 72h low 3g 95s 99c | median 4g 99s 99c | high 9g 50s 50c | last 24h (every 3h): 6g 25s 0c, 5g 34s 95c, 5g 34s 93c, 5g 34s 89c, 5g 34s 89c, 4g 99s 88c, 4g 99s 87c, 3g 95s 99c · bounced back 4/5 dips · ~202 sold/day · fast · 32% relisted · yours sell in ~9h
 3. Cold Basilisk Eye
    1. Buy: up to 3 at 1g 11s 40c or less (cheapest now 95s 0c)
    2. Sell at: 1g 29s 0c
    3. Profit: ~76s 70c
-   - History: 72h low 90s 0c | median 1g 29s 0c | high 4g 99s 0c | last 24h (every 3h): 1g 30s 0c, 1g 30s 0c, 1g 25s 0c, 1g 29s 0c, 1g 29s 0c, 1g 29s 0c, 1g 29s 0c, 95s 0c · bounced back 12/12 dips · ~17 sold/day · fast · 46% relisted · yours sell in ~4h
+   - History: 72h low 90s 0c | median 1g 29s 0c | high 4g 99s 0c | last 24h (every 3h): 1g 30s 0c, 1g 30s 0c, 1g 25s 0c, 1g 29s 0c, 1g 29s 0c, 1g 29s 0c, 1g 29s 0c, 95s 0c · bounced back 12/12 dips · ~17 sold/day · fast · 45% relisted · yours sell in ~4h
 4. Solid Shot
    1. Buy: up to 8192 at 1c or less (cheapest now 1c)
    2. Sell at: 2c
    3. Profit: ~73s 73c
-   - History: 72h low 1c | median 2c | high 4c | last 24h (every 3h): 3c, 3c, 2c, 2c, 2c, 3c, 3c, 1c · bounced back 11/11 dips · ~64158 sold/day · fast · 4% relisted · yours sell in ~3h
+   - History: 72h low 1c | median 2c | high 4c | last 24h (every 3h): 3c, 3c, 2c, 2c, 2c, 3c, 3c, 1c · bounced back 11/11 dips · ~62627 sold/day · fast · 4% relisted · yours sell in ~3h
 5. Tattered Cloth Vest
-   1. Buy: up to 2 at 21s 58c or less (cheapest now 9s 99c)
-   2. Sell at: 24s 99c
-   3. Profit: ~27s 50c
-   - History: 72h low 2s 0c | median 25s 0c | high 3g 10s 0c | last 24h (every 3h): 25s 0c, 25s 0c, 25s 0c, 25s 0c, 25s 0c, 25s 0c, 24s 99c, 9s 99c · bounced back 3/4 dips · ~11 sold/day · normal · 38% relisted · yours sell in ~4h
+   1. Buy: up to 2 at 21s 57c or less (cheapest now 9s 99c)
+   2. Sell at: 24s 98c
+   3. Profit: ~27s 48c
+   - History: 72h low 2s 0c | median 25s 0c | high 3g 10s 0c | last 24h (every 3h): 25s 0c, 25s 0c, 25s 0c, 25s 0c, 25s 0c, 25s 0c, 24s 99c, 9s 99c · bounced back 3/4 dips · ~10 sold/day · normal · 39% relisted · yours sell in ~5h
 6. Rough Weightstone
    1. Buy: up to 192 at 3c or less (cheapest now 3c)
    2. Sell at: 4c
    3. Profit: ~1s 54c
-   - History: 72h low 3c | median 4c | high 1s 0c | last 24h (every 3h): 4c, 4c, 4c, 4c, 4c, 4c, 3c, 3c · bounced back 9/10 dips · ~912 sold/day · normal · 32% relisted · yours sell in ~5h
+   - History: 72h low 3c | median 4c | high 1s 0c | last 24h (every 3h): 4c, 4c, 4c, 4c, 4c, 4c, 3c, 3c · bounced back 9/10 dips · ~898 sold/day · normal · 32% relisted · yours sell in ~5h
 7. Blended Bean Brew
    1. Buy: up to 2 at 37c or less (cheapest now 30c)
    2. Sell at: 43c
    3. Profit: ~22c
-   - History: 72h low 10c | median 43c | high 5g 0s 0c | last 24h (every 3h): 10c, 5g 0s 0c, 63c, 50c, 49c, 46c, 35c, 30c · bounced back 16/16 dips · ~128 sold/day · normal · 34% relisted · yours sell in ~6h
+   - History: 72h low 10c | median 43c | high 5g 0s 0c | last 24h (every 3h): 10c, 5g 0s 0c, 63c, 50c, 49c, 46c, 35c, 30c · bounced back 16/16 dips · ~116 sold/day · normal · 34% relisted · yours sell in ~7h
 
-Total: 11g 99s 28c spent, ~3g 72s 84c profit.
+Total: 11g 99s 28c spent, ~3g 72s 82c profit.
 
 ## Your holdings
 
