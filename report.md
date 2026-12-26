@@ -9,17 +9,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 293 at 1s 72c or less (cheapest now 1s 0c)
    2. Sell at: 2s 0c
    3. Profit: ~77s 44c
-   - History: 72h low 99c | median 2s 0c | high 5s 64c | last 24h (every 3h): 2s 24c, 5s 64c, 1s 50c, 2s 24c, 2s 9c, 2s 73c, 2s 0c, 1s 0c · bounced back 23/23 dips · ~6750 sold/day · normal · 23% relisted · yours sell in ~3h
+   - History: 72h low 99c | median 2s 0c | high 5s 64c | last 24h (every 3h): 2s 24c, 5s 64c, 1s 50c, 2s 24c, 2s 9c, 2s 73c, 2s 0c, 1s 0c · bounced back 23/23 dips · ~6728 sold/day · normal · 22% relisted · yours sell in ~3h
 2. Recipe: Minor Spellblasting Potion
    1. Buy: up to 4 at 85s 50c or less (cheapest now 75s 0c)
    2. Sell at: 99s 0c
    3. Profit: ~76s 20c
-   - History: 72h low 9s 0c | median 99s 0c | high 1g 40s 0c | last 24h (every 3h): 90s 0c, 1g 0s 0c, 1g 14s 95c, 1g 0s 75c, 1g 0s 69c, 1g 0s 70c, 1g 0s 10c, 75s 0c · bounced back 7/7 dips · ~18 sold/day · normal · 27% relisted · yours sell in ~5h
+   - History: 72h low 9s 0c | median 99s 0c | high 1g 40s 0c | last 24h (every 3h): 90s 0c, 1g 0s 0c, 1g 14s 95c, 1g 0s 75c, 1g 0s 69c, 1g 0s 70c, 1g 0s 10c, 75s 0c · bounced back 7/7 dips · ~18 sold/day · normal · 28% relisted · yours sell in ~5h
 3. Saltstone Surcoat
    1. Buy: up to 2 at 1g 71s 86c or less (cheapest now 1g 50s 98c)
    2. Sell at: 1g 99s 0c
    3. Profit: ~76s 13c
-   - History: 72h low 1g 25s 0c | median 1g 99s 0c | high 4g 33s 53c | last 24h (every 3h): 2g 0s 0c, 2g 0s 0c, 2g 0s 0c, 2g 0s 0c, 2g 0s 0c, 1g 60s 99c, 1g 50s 98c, 1g 50s 98c · bounced back 8/9 dips · ~11 sold/day · normal · 42% relisted · yours sell in ~11h
+   - History: 72h low 1g 25s 0c | median 1g 99s 0c | high 4g 33s 53c | last 24h (every 3h): 2g 0s 0c, 2g 0s 0c, 2g 0s 0c, 2g 0s 0c, 2g 0s 0c, 1g 60s 99c, 1g 50s 98c, 1g 50s 98c · bounced back 8/9 dips · ~11 sold/day · normal · 41% relisted · yours sell in ~11h
 4. Infantry Shield
    1. Buy: up to 3 at 21s 52c or less (cheapest now 10s 0c)
    2. Sell at: 24s 92c
@@ -34,17 +34,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 2 at 21s 15c or less (cheapest now 19s 99c)
    2. Sell at: 24s 49c
    3. Profit: ~6s 55c
-   - History: 72h low 18s 92c | median 24s 99c | high 40s 0c | last 24h (every 3h): 24s 75c, 24s 75c, 24s 50c, 24s 49c, 24s 40c, 24s 40c, 24s 40c, 19s 99c · bounced back 4/5 dips · ~16 sold/day · normal · 47% relisted · yours sell in ~3h
+   - History: 72h low 18s 92c | median 24s 99c | high 40s 0c | last 24h (every 3h): 24s 75c, 24s 75c, 24s 50c, 24s 49c, 24s 40c, 24s 40c, 24s 40c, 19s 99c · bounced back 4/5 dips · ~14 sold/day · normal · 46% relisted · yours sell in ~3h
 7. Scroll: KWYJIBO
    1. Buy: up to 9 at 21c or less (cheapest now 21c)
    2. Sell at: 25c
    3. Profit: ~25c
-   - History: 72h low 15c | median 25c | high 89c | last 24h (every 3h): 34c, 32c, 21c, 39c, 20c, 22c, 20c, 21c · bounced back 18/18 dips · ~174 sold/day · fast · 49% relisted · yours sell in ~4h
+   - History: 72h low 15c | median 25c | high 89c | last 24h (every 3h): 34c, 32c, 21c, 39c, 20c, 22c, 20c, 21c · bounced back 18/18 dips · ~151 sold/day · normal · 50% relisted · yours sell in ~5h
 8. Scroll: CWAL
    1. Buy: up to 3 at 21c or less (cheapest now 21c)
    2. Sell at: 25c
    3. Profit: ~8c
-   - History: 72h low 17c | median 25c | high 35s 0c | last 24h (every 3h): 33c, 29c, 31c, 33c, 20c, 23c, 20c, 21c · bounced back 15/16 dips · ~214 sold/day · fast · 49% relisted · yours sell in ~4h
+   - History: 72h low 17c | median 25c | high 35s 0c | last 24h (every 3h): 33c, 29c, 31c, 33c, 20c, 23c, 20c, 21c · bounced back 15/16 dips · ~213 sold/day · fast · 49% relisted · yours sell in ~4h
 
 Total: 11g 98s 73c spent, ~2g 99s 83c profit.
 
@@ -87,11 +87,11 @@ Total: 11g 98s 73c spent, ~2g 99s 83c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Green Iron Helm: now 40s 50c · flags no-recovery
 - Green Helper Box: now 18s 20c · flags falling-24h, thin-history, no-recovery, sticky
 - Blue Suede Bracers: now 1g 80s 0c · flags no-recovery
 - Stag Meat: now 1s 13c · flags no-recovery
 - Snowman Kit: now 1g 44s 99c · flags falling-24h, thin-history, no-recovery, sticky
 - Preserved Holly: now 1s 83c · flags falling-24h, no-recovery
+- Necklace of Calisea: now 1g 98s 99c · flags sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
