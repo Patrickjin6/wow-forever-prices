@@ -14,27 +14,27 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 12 at 15s 54c or less (cheapest now 10s 73c)
    2. Sell at: 18s 0c
    3. Profit: ~76s 27c
-   - History: 72h low 5s 0c | median 18s 0c | high 300g 16s 0c | last 24h (every 3h): 300g 16s 0c, 50s 0c, 49s 99c, 45s 0c, 25s 0c, 28s 0c, 27s 0c, 10s 73c · bounced back 4/4 dips · ~53 sold/day · normal · 43% relisted · yours sell in ~5h
+   - History: 72h low 5s 0c | median 18s 0c | high 300g 16s 0c | last 24h (every 3h): 300g 16s 0c, 50s 0c, 49s 99c, 45s 0c, 25s 0c, 28s 0c, 27s 0c, 10s 73c · bounced back 4/4 dips · ~53 sold/day · normal · 42% relisted · yours sell in ~5h
 3. Troll-hide Bag
    1. Buy: up to 1 at 2g 93s 63c or less (cheapest now 2g 50s 0c)
    2. Sell at: 3g 40s 0c
    3. Profit: ~73s 0c
-   - History: 72h low 1g 78s 64c | median 3g 40s 0c | high 4g 94s 0c | last 24h (every 3h): 4g 90s 0c, 4g 50s 98c, 1g 99s 99c, 4g 45s 0c, 4g 50s 98c, 4g 94s 0c, 3g 50s 0c, 2g 50s 0c · bounced back 7/7 dips · ~34 sold/day · normal · 44% relisted · yours sell in ~7h
+   - History: 72h low 1g 78s 64c | median 3g 40s 0c | high 4g 94s 0c | last 24h (every 3h): 4g 90s 0c, 4g 50s 98c, 1g 99s 99c, 4g 45s 0c, 4g 50s 98c, 4g 94s 0c, 3g 50s 0c, 2g 50s 0c · bounced back 7/7 dips · ~34 sold/day · normal · 43% relisted · yours sell in ~7h
 4. Upper Map Fragment
    1. Buy: up to 5 at 51s 81c or less (cheapest now 50s 0c)
    2. Sell at: 60s 0c
    3. Profit: ~35s 0c
-   - History: 72h low 35s 30c | median 63s 54c | high 89s 99c | last 24h (every 3h): 59s 89c, 60s 0c, 60s 0c, 69s 29c, 63s 7c, 89s 99c, 54s 0c, 50s 0c · bounced back 13/14 dips · ~166 sold/day · fast · 37% relisted · yours sell in ~6h
+   - History: 72h low 35s 30c | median 63s 54c | high 89s 99c | last 24h (every 3h): 59s 89c, 60s 0c, 60s 0c, 69s 29c, 63s 7c, 89s 99c, 54s 0c, 50s 0c · bounced back 13/14 dips · ~162 sold/day · fast · 37% relisted · yours sell in ~6h
 5. Wicked Chain Helmet
    1. Buy: up to 2 at 60s 45c or less (cheapest now 49s 50c)
    2. Sell at: 70s 0c
    3. Profit: ~33s 0c
-   - History: 72h low 40s 0c | median 70s 0c | high 1g 0s 0c | last 24h (every 3h): 75s 0c, 74s 97c, 74s 97c, 74s 96c, 74s 70c, 50s 50c, 50s 50c, 49s 50c · bounced back 3/4 dips · ~20 sold/day · fast · 49% relisted · yours sell in ~2h
+   - History: 72h low 40s 0c | median 70s 0c | high 1g 0s 0c | last 24h (every 3h): 75s 0c, 74s 97c, 74s 97c, 74s 96c, 74s 70c, 50s 50c, 50s 50c, 49s 50c · bounced back 3/4 dips · ~18 sold/day · normal · 50% relisted · yours sell in ~3h
 6. Minor Wizard Oil
    1. Buy: up to 1 at 3s 18c or less (cheapest now 2s 0c)
    2. Sell at: 3s 69c
    3. Profit: ~1s 51c
-   - History: 72h low 1s 10c | median 3s 69c | high 4s 20c | last 24h (every 3h): 2s 85c, 3s 70c, 3s 60c, 3s 70c, 3s 70c, 3s 70c, 3s 70c, 2s 0c · bounced back 6/7 dips · ~416 sold/day · fast · 31% relisted · yours sell in ~0h
+   - History: 72h low 1s 10c | median 3s 69c | high 4s 20c | last 24h (every 3h): 2s 85c, 3s 70c, 3s 60c, 3s 70c, 3s 70c, 3s 70c, 3s 70c, 2s 0c · bounced back 6/7 dips · ~409 sold/day · fast · 30% relisted · yours sell in ~0h
 7. Ruined Leather Scraps
    1. Buy: up to 67 at 8c or less (cheapest now 7c)
    2. Sell at: 10c
@@ -49,7 +49,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 3 at 51c or less (cheapest now 47c)
    2. Sell at: 60c
    3. Profit: ~30c
-   - History: 72h low 30c | median 60c | high 99c | last 24h (every 3h): 63c, 60c, 60c, 60c, 60c, 30c, 60c, 47c · bounced back 4/5 dips · ~57 sold/day · normal · 33% relisted · yours sell in ~5h
+   - History: 72h low 30c | median 60c | high 99c | last 24h (every 3h): 63c, 60c, 60c, 60c, 60c, 30c, 60c, 47c · bounced back 4/5 dips · ~57 sold/day · normal · 32% relisted · yours sell in ~5h
 
 Total: 11g 99s 62c spent, ~3g 34s 58c profit.
 
@@ -95,8 +95,8 @@ Total: 11g 99s 62c spent, ~3g 34s 58c profit.
 - Preserved Holly: now 1s 55c · flags falling-24h
 - Rabbit Crate (Brown): now 1g 99s 99c · flags no-recovery, sticky
 - Quickdraw Quiver: now 15s 0c · flags falling-24h, no-recovery, sticky
-- Earthen Leather Shoulders: now 50s 0c · flags no-recovery
 - Lean Wolf Steak: now 4s 50c · flags no-recovery
 - Tuxedo Shirt: now 1g 0s 0c · flags no-recovery
+- item 274048: now 1g 29s 95c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
