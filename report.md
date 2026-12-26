@@ -9,42 +9,42 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 53 at 12s 32c or less (cheapest now 8s 90c)
    2. Sell at: 14s 27c
    3. Profit: ~2g 46s 79c
-   - History: 72h low 8s 90c | median 14s 27c | high 19s 99c | last 24h (every 3h): 13s 0c, 14s 99c, 19s 0c, 19s 0c, 14s 67c, 14s 67c, 8s 90c · bounced back 9/10 dips · ~239 sold/day · normal · 27% relisted · yours sell in ~8h
+   - History: 72h low 8s 90c | median 14s 27c | high 19s 99c | last 24h (every 3h): 13s 0c, 14s 99c, 19s 0c, 19s 0c, 14s 67c, 14s 67c, 8s 90c · bounced back 9/10 dips · ~239 sold/day · normal · 24% relisted · yours sell in ~8h
 2. Recipe: Blood Sausage
    1. Buy: up to 5 at 78s 59c or less (cheapest now 55s 0c)
    2. Sell at: 91s 0c
    3. Profit: ~1g 57s 25c
-   - History: 72h low 49s 49c | median 93s 24c | high 1g 0s 0c | last 24h (every 3h): 90s 0c, 88s 99c, 89s 47c, 99s 99c, 96s 0c, 97s 0c, 98s 0c, 55s 0c · bounced back 3/4 dips · ~53 sold/day · normal · 38% relisted · yours sell in ~2h
+   - History: 72h low 49s 49c | median 93s 24c | high 1g 0s 0c | last 24h (every 3h): 90s 0c, 88s 99c, 89s 47c, 99s 99c, 96s 0c, 97s 0c, 98s 0c, 55s 0c · bounced back 3/4 dips · ~42 sold/day · normal · 41% relisted · yours sell in ~3h
 3. Formula: Enchant Bracer - Greater Stamina
    1. Buy: up to 11 at 40s 15c or less (cheapest now 30s 99c)
    2. Sell at: 46s 49c
    3. Profit: ~1g 22s 93c
-   - History: 72h low 20s 67c | median 47s 0c | high 65s 0c | last 24h (every 3h): 48s 10c, 48s 10c, 48s 10c, 47s 0c, 46s 99c, 45s 99c, 45s 99c, 30s 99c · bounced back 3/4 dips · ~70 sold/day · normal · 45% relisted · yours sell in ~14h
+   - History: 72h low 20s 67c | median 47s 0c | high 65s 0c | last 24h (every 3h): 48s 10c, 48s 10c, 48s 10c, 47s 0c, 46s 99c, 45s 99c, 45s 99c, 30s 99c · bounced back 3/4 dips · ~70 sold/day · normal · 44% relisted · yours sell in ~14h
 4. Flame Deflector
    1. Buy: up to 4 at 43s 1c or less (cheapest now 20s 0c)
    2. Sell at: 49s 81c
    3. Profit: ~1g 9s 28c
-   - History: 72h low 20s 0c | median 49s 83c | high 94s 25c | last 24h (every 3h): 49s 81c, 49s 81c, 49s 81c, 94s 25c, 20s 0c, 20s 0c, 20s 0c, 20s 0c · bounced back 2/2 dips · ~32 sold/day · fast · 35% relisted · yours sell in ~4h
+   - History: 72h low 20s 0c | median 49s 83c | high 94s 25c | last 24h (every 3h): 49s 81c, 49s 81c, 49s 81c, 94s 25c, 20s 0c, 20s 0c, 20s 0c, 20s 0c · bounced back 2/2 dips · ~18 sold/day · normal · 39% relisted · yours sell in ~7h
 5. Gooey Spider Leg
    1. Buy: up to 43 at 22c or less (cheapest now 17c)
    2. Sell at: 26c
    3. Profit: ~3s 11c
-   - History: 72h low 14c | median 26c | high 61c | last 24h (every 3h): 29c, 35c, 34c, 61c, 32c, 19c, 22c, 17c · bounced back 30/30 dips · ~5816 sold/day · fast · 24% relisted · yours sell in ~0h
+   - History: 72h low 14c | median 26c | high 61c | last 24h (every 3h): 29c, 35c, 34c, 61c, 32c, 19c, 22c, 17c · bounced back 30/30 dips · ~5356 sold/day · fast · 25% relisted · yours sell in ~0h
 6. Scroll: CWAL
    1. Buy: up to 10 at 23c or less (cheapest now 19c)
    2. Sell at: 27c
    3. Profit: ~60c
-   - History: 72h low 17c | median 27c | high 35s 0c | last 24h (every 3h): 33c, 28c, 40c, 38c, 31c, 27c, 26c, 19c · bounced back 19/20 dips · ~257 sold/day · fast · 48% relisted · yours sell in ~3h
+   - History: 72h low 17c | median 27c | high 35s 0c | last 24h (every 3h): 33c, 28c, 40c, 38c, 31c, 27c, 26c, 19c · bounced back 19/20 dips · ~206 sold/day · normal · 48% relisted · yours sell in ~3h
 7. Ice Cold Milk
    1. Buy: up to 2 at 17c or less (cheapest now 17c)
    2. Sell at: 20c
    3. Profit: ~4c
-   - History: 72h low 9c | median 20c | high 1s 0c | last 24h (every 3h): 22c, 20c, 83c, 14c, 9c, 14c, 30c, 17c · bounced back 12/12 dips · ~2914 sold/day · fast · 10% relisted · yours sell in ~9h
+   - History: 72h low 9c | median 20c | high 1s 0c | last 24h (every 3h): 22c, 20c, 83c, 14c, 9c, 14c, 30c, 17c · bounced back 12/12 dips · ~2878 sold/day · fast · 10% relisted · yours sell in ~9h
 8. Holiday Cheesewheel
    1. Buy: up to 1 at 6c or less (cheapest now 5c)
    2. Sell at: 8c
    3. Profit: ~2c
-   - History: 72h low 4c | median 8c | high 50c | last 24h (every 3h): 13c, 12c, 17c, 16c, 7c, 7c, 12c, 5c · bounced back 5/5 dips · ~120 sold/day · normal · 26% relisted · yours sell in ~0h
+   - History: 72h low 4c | median 8c | high 50c | last 24h (every 3h): 13c, 12c, 17c, 16c, 7c, 7c, 12c, 5c · bounced back 5/5 dips · ~120 sold/day · normal · 25% relisted · yours sell in ~0h
 
 Total: 11g 99s 25c spent, ~6g 40s 3c profit.
 
@@ -87,11 +87,11 @@ Total: 11g 99s 25c spent, ~6g 40s 3c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Quickdraw Quiver: now 15s 0c · flags falling-24h, no-recovery, sticky
 - Plans: Green Iron Gauntlets: now 24s 0c · flags no-recovery, sticky
-- Pattern: Gloves of the Greatfather: now 14s 97c · flags falling-24h
+- Quickdraw Quiver: now 15s 0c · flags falling-24h, no-recovery, sticky
 - Ornate Spyglass: now 20s 85c · flags falling-24h, no-recovery, sticky
 - Blood Sausage: now 1s 69c · flags no-recovery
-- Manual: Clever Poultice: now 2g 11s 0c · flags no-recovery, sticky
+- Pattern: Shadowskin Gloves: now 1g 0s 0c · flags falling-24h, no-recovery
+- Craftsman's Writ: Lesser Mana Potion: now 43s 96c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
