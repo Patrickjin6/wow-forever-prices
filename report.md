@@ -6,20 +6,20 @@ Houses: Horde 114, Blackwater 117
 ## Buy now
 
 1. Tuxedo Shirt
-   1. Buy: up to 4 at 1g 33s 86c or less (cheapest now 1g 1s 0c)
-   2. Sell at: 1g 55s 0c
-   3. Profit: ~1g 85s 0c
-   - History: 72h low 95s 0c | median 1g 59s 50c | high 2g 0s 60c | last 24h (every 3h): 1g 60s 0c, 1g 0s 0c, 1g 0s 0c, 1g 59s 0c, 1g 55s 0c, 1g 50s 0c, 1g 55s 0c, 1g 1s 0c · bounced back 5/7 dips · ~28 sold/day · normal · 46% relisted · yours sell in ~11h
+   1. Buy: up to 4 at 1g 33s 85c or less (cheapest now 1g 1s 0c)
+   2. Sell at: 1g 54s 99c
+   3. Profit: ~1g 84s 96c
+   - History: 72h low 95s 0c | median 1g 59s 50c | high 2g 0s 60c | last 24h (every 3h): 1g 60s 0c, 1g 0s 0c, 1g 0s 0c, 1g 59s 0c, 1g 55s 0c, 1g 50s 0c, 1g 55s 0c, 1g 1s 0c · bounced back 5/7 dips · ~26 sold/day · normal · 47% relisted · yours sell in ~12h
 2. Manual: Major Healing Potion
    1. Buy: up to 1 at 3g 88s 63c or less (cheapest now 3g 0s 0c)
    2. Sell at: 4g 50s 0c
    3. Profit: ~1g 27s 50c
-   - History: 72h low 2g 88s 96c | median 4g 89s 94c | high 8g 0s 0c | last 24h (every 3h): 4g 9s 0c, 4g 99s 99c, 5g 0s 0c, 4g 24s 99c, 3g 19s 88c, 5g 8s 0c, 3g 0s 0c, 3g 0s 0c · bounced back 15/16 dips · ~156 sold/day · fast · 42% relisted · yours sell in ~3h
+   - History: 72h low 2g 88s 96c | median 4g 89s 94c | high 8g 0s 0c | last 24h (every 3h): 4g 9s 0c, 4g 99s 99c, 5g 0s 0c, 4g 24s 99c, 3g 19s 88c, 5g 8s 0c, 3g 0s 0c, 3g 0s 0c · bounced back 15/16 dips · ~146 sold/day · fast · 42% relisted · yours sell in ~3h
 3. Swollen Venom Sac
    1. Buy: up to 24 at 22s 6c or less (cheapest now 18s 94c)
    2. Sell at: 25s 54c
    3. Profit: ~1g 10s 48c
-   - History: 72h low 15s 79c | median 29s 25c | high 1g 0s 0c | last 24h (every 3h): 29s 50c, 28s 0c, 24s 0c, 31s 20c, 20s 0c, 19s 95c, 19s 0c, 18s 94c · bounced back 10/10 dips · ~202 sold/day · fast · 47% relisted · yours sell in ~4h
+   - History: 72h low 15s 79c | median 29s 25c | high 1g 0s 0c | last 24h (every 3h): 29s 50c, 28s 0c, 24s 0c, 31s 20c, 20s 0c, 19s 95c, 19s 0c, 18s 94c · bounced back 10/10 dips · ~200 sold/day · fast · 47% relisted · yours sell in ~4h
 4. Dark Iron Ale Mug
    1. Buy: up to 8 at 2s 56c or less (cheapest now 2s 0c)
    2. Sell at: 2s 97c
@@ -29,9 +29,9 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 5 at 1s 63c or less (cheapest now 1s 50c)
    2. Sell at: 1s 90c
    3. Profit: ~1s 50c
-   - History: 72h low 1s 50c | median 1s 99c | high 30s 50c | last 24h (every 3h): 2s 3c, 2s 0c, 1s 98c, 1s 75c, 1s 98c, 1s 75c, 1s 75c, 1s 50c · bounced back 4/4 dips · ~106 sold/day · normal · 42% relisted · yours sell in ~7h
+   - History: 72h low 1s 50c | median 1s 99c | high 30s 50c | last 24h (every 3h): 2s 3c, 2s 0c, 1s 98c, 1s 75c, 1s 98c, 1s 75c, 1s 75c, 1s 50c · bounced back 4/4 dips · ~94 sold/day · normal · 44% relisted · yours sell in ~8h
 
-Total: 11g 99s 45c spent, ~4g 31s 4c profit.
+Total: 11g 99s 45c spent, ~4g 31s 1c profit.
 
 ## Your holdings
 
@@ -46,12 +46,12 @@ Total: 11g 99s 45c spent, ~4g 31s 4c profit.
 
 - Shining Mithril Breastplate: now 5g 0s 0c, buy at 5g 18s 18c or less · 72h low 4g 0s 32c | median 6g 0s 0c | high 13g 90s 32c | last 24h (every 3h): 12g 0s 0c, 7g 0s 0c, 7g 0s 0c, 6g 75s 75c, 6g 75s 75c, 5g 0s 75c, 5g 0s 75c, 5g 0s 0c
 - Thunderwood: now 8g 49s 99c, buy at 8g 62s 77c or less · 72h low 7g 50s 96c | median 9g 99s 0c | high 17g 29s 42c | last 24h (every 3h): 9g 60s 95c, 17g 29s 42c, 9g 50s 0c, 14g 99s 99c, 10g 0s 0c, 9g 99s 0c, 9g 99s 0c, 8g 49s 99c
-- Volcanic Breastplate: now 5g 99s 0c, buy at 6g 3s 68c or less · 72h low 5g 50s 99c | median 6g 99s 0c | high 11g 99s 99c | last 24h (every 3h): 6g 99s 0c, 6g 99s 0c, 6g 98s 0c, 6g 99s 0c, 6g 99s 0c, 5g 99s 0c, 5g 99s 0c
 - Kaleidoscope Chain: now 7g 50s 0c, buy at 7g 42s 66c or less · 72h low 6g 99s 99c | median 8g 59s 93c | high 20g 0s 0c | last 24h (every 3h): 8g 75s 0c, 8g 50s 0c, 8g 80s 0c, 9g 0s 99c, 8g 50s 99c, 8g 45s 0c, 7g 56s 66c, 7g 50s 0c
 - item 287025: now 21g 0s 0c, buy at 20g 70s 13c or less · 72h low 20g 0s 0c | median 25g 0s 0c | high 38g 99s 99c | last 24h (every 3h): 24g 0s 0c, 23g 99s 0c, 23g 97s 0c, 21g 96s 99c, 23g 97s 0c, 23g 97s 0c, 21g 97s 0c, 21g 0s 0c
 - Golden Scale Coif: now 1g 30s 98c, buy at 1g 28s 68c or less · 72h low 1g 0s 98c | median 1g 49s 0c | high 2g 50s 0c | last 24h (every 3h): 1g 73s 98c, 1g 49s 96c, 1g 49s 96c, 1g 49s 0c, 1g 49s 96c, 1g 73s 0c, 1g 30s 99c, 1g 30s 98c
 - Plans: Gemmed Copper Gauntlets: now 1s 5c, buy at 1s 3c or less · 72h low 70c | median 1s 20c | high 4s 0c | last 24h (every 3h): 4s 0c, 4s 0c, 2s 97c, 2s 75c, 1s 5c, 1s 99c, 1s 0c, 1s 5c
 - Thunder Lizard Tail: now 2s 0c, buy at 1s 96c or less · 72h low 1s 69c | median 2s 34c | high 2s 79c | last 24h (every 3h): 2s 75c, 2s 59c, 2s 30c, 2s 47c, 1s 99c, 1s 74c, 2s 49c, 2s 0c
+- Formula: Enchant Weapon - Minor Beastslayer: now 2s 40c, buy at 2s 35c or less · 72h low 1s 40c | median 2s 73c | high 2s 95c | last 24h (every 3h): 2s 73c, 2s 73c, 2s 72c, 2s 73c, 2s 0c, 2s 73c, 2s 70c, 2s 40c
 
 ## High now (sell if you hold)
 
