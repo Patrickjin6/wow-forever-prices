@@ -14,39 +14,24 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 11 at 47s 95c or less (cheapest now 40s 68c)
    2. Sell at: 55s 53c
    3. Profit: ~1g 19s 79c
-   - History: 72h low 20s 0c | median 55s 53c | high 96s 43c | last 24h (every 3h): 60s 0c, 70s 0c, 63s 70c, 62s 95c, 48s 99c, 49s 50c, 45s 69c, 40s 68c · bounced back 12/12 dips · ~177 sold/day · normal · 49% relisted · yours sell in ~6h
+   - History: 72h low 20s 0c | median 55s 53c | high 96s 43c | last 24h (every 3h): 60s 0c, 70s 0c, 63s 70c, 62s 95c, 48s 99c, 49s 50c, 45s 69c, 40s 68c · bounced back 12/12 dips · ~177 sold/day · normal · 48% relisted · yours sell in ~6h
 3. Elixir of Lesser Fortitude
    1. Buy: up to 101 at 5s 16c or less (cheapest now 4s 73c)
    2. Sell at: 5s 98c
    3. Profit: ~95s 47c
-   - History: 72h low 3s 13c | median 5s 98c | high 6s 88c | last 24h (every 3h): 6s 50c, 6s 70c, 6s 59c, 6s 55c, 4s 99c, 6s 21c, 5s 74c, 4s 73c · bounced back 5/7 dips · ~1321 sold/day · normal · 22% relisted · yours sell in ~12h
-4. Embossed Leather Boots
-   1. Buy: up to 12 at 3s 87c or less (cheapest now 3s 0c)
-   2. Sell at: 4s 49c
-   3. Profit: ~15s 19c
-   - History: 72h low 3s 0c | median 4s 50c | high 6s 11c | last 24h (every 3h): 5s 30c, 4s 99c, 4s 98c, 4s 80c, 4s 85c, 3s 98c, 4s 50c, 3s 0c · bounced back 9/10 dips · ~64 sold/day · normal · 42% relisted · yours sell in ~6h
-5. Buckskin Cape
-   1. Buy: up to 1 at 12s 84c or less (cheapest now 8s 0c)
-   2. Sell at: 14s 87c
-   3. Profit: ~6s 13c
-   - History: 72h low 8s 0c | median 18s 96c | high 20s 51c | last 24h (every 3h): 18s 96c, 18s 89c, 18s 88c, 18s 88c, 18s 88c, 9s 88c, 14s 86c, 8s 0c · bounced back 7/7 dips · ~10 sold/day · normal · 35% relisted · yours sell in ~9h
-6. Frayed Bracers
-   1. Buy: up to 2 at 3s 62c or less (cheapest now 2s 0c)
-   2. Sell at: 4s 20c
-   3. Profit: ~3s 98c
-   - History: 72h low 2s 0c | median 4s 20c | high 35s 85c | last 24h (every 3h): 5s 85c, 35s 85c, 35s 85c, 35s 84c, 5s 0c, 35s 80c, 9s 99c, 2s 0c · bounced back 3/4 dips · ~10 sold/day · normal · 30% relisted · yours sell in ~5h
-7. Pattern: Phoenix Gloves
-   1. Buy: up to 6 at 2s 6c or less (cheapest now 2s 5c)
-   2. Sell at: 2s 39c
-   3. Profit: ~1s 32c
-   - History: 72h low 2s 0c | median 2s 39c | high 65s 0c | last 24h (every 3h): 2s 50c, 2s 50c, 2s 50c, 2s 50c, 2s 50c, 2s 48c, 2s 25c, 2s 5c · bounced back 7/8 dips · ~31 sold/day · normal · 34% relisted · yours sell in ~13h
-8. Shiny Fish Scales
+   - History: 72h low 3s 13c | median 5s 98c | high 6s 88c | last 24h (every 3h): 6s 50c, 6s 70c, 6s 59c, 6s 55c, 4s 99c, 6s 21c, 5s 74c, 4s 73c · bounced back 5/7 dips · ~1278 sold/day · normal · 22% relisted · yours sell in ~12h
+4. Scroll of Spirit III
+   1. Buy: up to 27 at 2s 56c or less (cheapest now 2s 23c)
+   2. Sell at: 2s 97c
+   3. Profit: ~15s 80c
+   - History: 72h low 1s 89c | median 3s 36c | high 8s 99c | last 24h (every 3h): 5s 85c, 5s 51c, 5s 40c, 3s 0c, 4s 99c, 4s 80c, 2s 25c, 2s 23c · bounced back 6/6 dips · ~112 sold/day · normal · 45% relisted · yours sell in ~15h
+5. Shiny Fish Scales
    1. Buy: up to 4 at 6c or less (cheapest now 6c)
    2. Sell at: 8c
    3. Profit: ~6c
-   - History: 72h low 6c | median 8c | high 3s 95c | last 24h (every 3h): 8c, 8c, 8c, 7c, 7c, 8c, 8c, 6c · bounced back 2/2 dips · ~2006 sold/day · normal · 38% relisted · yours sell in ~1h
+   - History: 72h low 6c | median 8c | high 3s 95c | last 24h (every 3h): 8c, 8c, 8c, 7c, 7c, 8c, 8c, 6c · bounced back 2/2 dips · ~1956 sold/day · normal · 38% relisted · yours sell in ~1h
 
-Total: 11g 99s 52c spent, ~3g 71s 33c profit.
+Total: 11g 99s 60c spent, ~3g 60s 51c profit.
 
 ## Your holdings
 
@@ -87,8 +72,8 @@ Total: 11g 99s 52c spent, ~3g 71s 33c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Mithril Warhammer: now 95s 0c · flags falling-24h, no-recovery
-- Snowball: now 2c · flags falling-24h, no-recovery
+- Mithril Warhammer: now 95s 0c · flags falling-24h, no-recovery, sticky
+- Snowball: now 2c · flags falling-24h, glut, no-recovery
 - Red Helper Box: now 1g 0s 0c · flags falling-24h, thin-history, no-recovery, sticky
 - Runecloth: now 1s 21c · flags no-recovery
 - SAF-T Dynamite: now 1s 15c · flags falling-24h, no-recovery
