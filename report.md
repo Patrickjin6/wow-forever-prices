@@ -9,17 +9,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 4g 28s 35c or less (cheapest now 3g 25s 69c)
    2. Sell at: 4g 95s 99c
    3. Profit: ~1g 45s 50c
-   - History: 72h low 3g 0s 0c | median 4g 95s 99c | high 16g 63s 81c | last 24h (every 3h): 4g 94s 99c, 4g 95s 99c, 4g 99s 99c, 15g 63s 81c, 8g 0s 96c, 7g 30s 80c, 5g 40s 0c, 3g 25s 69c · bounced back 14/17 dips · ~26 sold/day · normal · 39% relisted · yours sell in ~5h
+   - History: 72h low 3g 0s 0c | median 4g 95s 99c | high 16g 63s 81c | last 24h (every 3h): 4g 94s 99c, 4g 95s 99c, 4g 99s 99c, 15g 63s 81c, 8g 0s 96c, 7g 30s 80c, 5g 40s 0c, 3g 25s 69c · bounced back 14/17 dips · ~26 sold/day · normal · 38% relisted · yours sell in ~6h
 2. Pattern: Runecloth Bag
    1. Buy: up to 6 at 86s 36c or less (cheapest now 70s 98c)
    2. Sell at: 1g 0s 0c
    3. Profit: ~1g 44s 12c
-   - History: 72h low 60s 0c | median 1g 0s 0c | high 2g 85s 0c | last 24h (every 3h): 1g 20s 99c, 1g 0s 0c, 1g 0s 0c, 1g 0s 0c, 1g 0s 0c, 1g 0s 0c, 65s 0c, 70s 98c · bounced back 4/4 dips · ~86 sold/day · fast · 43% relisted · yours sell in ~5h
+   - History: 72h low 60s 0c | median 1g 0s 0c | high 2g 85s 0c | last 24h (every 3h): 1g 20s 99c, 1g 0s 0c, 1g 0s 0c, 1g 0s 0c, 1g 0s 0c, 1g 0s 0c, 65s 0c, 70s 98c · bounced back 4/4 dips · ~79 sold/day · fast · 43% relisted · yours sell in ~5h
 3. Jet Black Feather
-   1. Buy: up to 245 at 1s 51c or less (cheapest now 1s 15c)
+   1. Buy: up to 241 at 1s 51c or less (cheapest now 1s 15c)
    2. Sell at: 1s 76c
-   3. Profit: ~1g 26s 73c
-   - History: 72h low 1s 0c | median 1s 79c | high 3s 98c | last 24h (every 3h): 1s 95c, 1s 82c, 1s 79c, 1s 79c, 1s 50c, 1s 24c, 1s 15c, 1s 15c · bounced back 7/7 dips · ~980 sold/day · normal · 19% relisted · yours sell in ~15h
+   3. Profit: ~1g 24s 66c
+   - History: 72h low 1s 0c | median 1s 79c | high 3s 98c | last 24h (every 3h): 1s 95c, 1s 82c, 1s 79c, 1s 79c, 1s 50c, 1s 24c, 1s 15c, 1s 15c · bounced back 7/7 dips · ~966 sold/day · normal · 19% relisted · yours sell in ~15h
 4. Saltstone Shoulder Pads
    1. Buy: up to 1 at 1g 87s 83c or less (cheapest now 98s 0c)
    2. Sell at: 2g 17s 50c
@@ -29,39 +29,34 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 3 at 18s 13c or less (cheapest now 15s 0c)
    2. Sell at: 21s 0c
    3. Profit: ~14s 85c
-   - History: 72h low 8s 0c | median 22s 49c | high 25s 0c | last 24h (every 3h): 21s 0c, 22s 0c, 20s 0c, 21s 99c, 22s 99c, 20s 0c, 15s 0c · bounced back 6/7 dips · ~20 sold/day · fast · 31% relisted · yours sell in ~12h
+   - History: 72h low 8s 0c | median 22s 49c | high 25s 0c | last 24h (every 3h): 21s 0c, 22s 0c, 20s 0c, 21s 99c, 22s 99c, 20s 0c, 15s 0c · bounced back 6/7 dips · ~20 sold/day · fast · 30% relisted · yours sell in ~12h
 6. Craftsman's Writ: Swift Boots
    1. Buy: up to 14 at 74c or less (cheapest now 5c)
    2. Sell at: 86c
    3. Profit: ~10s 74c
-   - History: 72h low 2c | median 94c | high 5s 0c | last 24h (every 3h): 2c, 87c, 87c, 86c, 87c, 5c, 5c, 5c · bounced back 2/2 dips · ~57 sold/day · normal · 47% relisted · yours sell in ~8h
+   - History: 72h low 2c | median 94c | high 5s 0c | last 24h (every 3h): 2c, 87c, 87c, 86c, 87c, 5c, 5c, 5c · bounced back 2/2 dips · ~56 sold/day · normal · 47% relisted · yours sell in ~8h
 7. Fine Leather Belt
    1. Buy: up to 8 at 2s 45c or less (cheapest now 2s 0c)
    2. Sell at: 2s 84c
    3. Profit: ~5s 58c
    - History: 72h low 2s 0c | median 2s 88c | high 3s 49c | last 24h (every 3h): 2s 84c, 2s 85c, 2s 90c, 2s 25c, 2s 70c, 2s 83c, 2s 49c, 2s 0c · bounced back 12/12 dips · ~566 sold/day · fast · 41% relisted · yours sell in ~3h
-8. Small Brown Pouch
-   1. Buy: up to 2 at 1s 67c or less (cheapest now 1s 55c)
-   2. Sell at: 1s 94c
-   3. Profit: ~59c
-   - History: 72h low 1s 45c | median 1s 95c | high 2s 90c | last 24h (every 3h): 1s 94c, 1s 96c, 1s 77c, 1s 97c, 1s 95c, 2s 42c, 1s 94c, 1s 55c · bounced back 9/9 dips · ~120 sold/day · normal · 37% relisted · yours sell in ~6h
+8. Ice Cold Milk
+   1. Buy: up to 61 at 17c or less (cheapest now 14c)
+   2. Sell at: 20c
+   3. Profit: ~2s 37c
+   - History: 72h low 9c | median 20c | high 83c | last 24h (every 3h): 34c, 31c, 23c, 22c, 18c, 18c, 10c, 14c · bounced back 13/13 dips · ~1482 sold/day · normal · 11% relisted · yours sell in ~1h
 9. Candy Cane
    1. Buy: up to 22 at 2c or less (cheapest now 1c)
    2. Sell at: 3c
    3. Profit: ~35c
-   - History: 72h low 1c | median 4c | high 2s 99c | last 24h (every 3h): 4c, 4c, 3c, 3c, 2c, 1c, 4c, 1c · bounced back 6/7 dips · ~525 sold/day · normal · 47% relisted · yours sell in ~1h
+   - History: 72h low 1c | median 4c | high 2s 99c | last 24h (every 3h): 4c, 4c, 3c, 3c, 2c, 1c, 4c, 1c · bounced back 6/7 dips · ~525 sold/day · normal · 46% relisted · yours sell in ~1h
 10. Simple Cape
    1. Buy: up to 2 at 1s 6c or less (cheapest now 1s 0c)
    2. Sell at: 1s 23c
    3. Profit: ~34c
    - History: 72h low 98c | median 1s 26c | high 3s 25c | last 24h (every 3h): 1s 26c, 1s 26c, 1s 26c, 1s 24c, 1s 24c, 1s 24c, 98c, 1s 0c · bounced back 2/2 dips · ~10 sold/day · normal · 48% relisted · yours sell in ~5h
-11. Minor Arcane Elixir
-   1. Buy: up to 3 at 24c or less (cheapest now 24c)
-   2. Sell at: 28c
-   3. Profit: ~8c
-   - History: 72h low 19c | median 29c | high 50c | last 24h (every 3h): 28c, 28c, 27c, 23c, 29c, 28c, 33c, 24c · bounced back 8/8 dips · ~2864 sold/day · fast · 6% relisted · yours sell in ~0h
 
-Total: 11g 99s 12c spent, ~5g 57s 49c profit.
+Total: 11g 99s 92c spent, ~5g 57s 12c profit.
 
 ## Your holdings
 
