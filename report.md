@@ -19,22 +19,22 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 5 at 47s 45c or less (cheapest now 40s 0c)
    2. Sell at: 54s 95c
    3. Profit: ~61s 1c
-   - History: 72h low 40s 0c | median 55s 0c | high 80s 96c | last 24h (every 3h): 55s 0c, 55s 0c, 54s 95c, 54s 95c, 54s 49c, 54s 50c, 54s 50c, 40s 0c · bounced back 3/3 dips · ~628 sold/day · fast · 26% relisted · yours sell in ~0h
+   - History: 72h low 40s 0c | median 55s 0c | high 80s 96c | last 24h (every 3h): 55s 0c, 55s 0c, 54s 95c, 54s 95c, 54s 49c, 54s 50c, 54s 50c, 40s 0c · bounced back 3/3 dips · ~620 sold/day · fast · 26% relisted · yours sell in ~0h
 4. Scroll: THAW WORDS
    1. Buy: up to 19 at 4s 17c or less (cheapest now 3s 0c)
    2. Sell at: 4s 83c
    3. Profit: ~25s 12c
-   - History: 72h low 2s 99c | median 4s 83c | high 1g 0s 0c | last 24h (every 3h): 12s 79c, 10s 0c, 6s 66c, 7s 30c, 4s 25c, 3s 98c, 3s 87c, 3s 0c · bounced back 17/17 dips · ~326 sold/day · normal · 44% relisted · yours sell in ~5h
+   - History: 72h low 2s 99c | median 4s 83c | high 1g 0s 0c | last 24h (every 3h): 12s 79c, 10s 0c, 6s 66c, 7s 30c, 4s 25c, 3s 98c, 3s 87c, 3s 0c · bounced back 17/17 dips · ~326 sold/day · normal · 43% relisted · yours sell in ~5h
 5. Patched Leather Shoulderpads
    1. Buy: up to 1 at 17s 26c or less (cheapest now 4s 0c)
    2. Sell at: 19s 99c
    3. Profit: ~14s 99c
-   - History: 72h low 4s 0c | median 20s 0c | high 45s 0c | last 24h (every 3h): 19s 99c, 21s 69c, 17s 82c, 20s 0c, 22s 0c, 9s 99c, 20s 0c, 4s 0c · bounced back 10/10 dips · ~30 sold/day · fast · 29% relisted · yours sell in ~1h
+   - History: 72h low 4s 0c | median 20s 0c | high 45s 0c | last 24h (every 3h): 19s 99c, 21s 69c, 17s 82c, 20s 0c, 22s 0c, 9s 99c, 20s 0c, 4s 0c · bounced back 10/10 dips · ~26 sold/day · fast · 29% relisted · yours sell in ~1h
 6. Infantry Shield
    1. Buy: up to 1 at 21s 59c or less (cheapest now 10s 90c)
    2. Sell at: 25s 0c
    3. Profit: ~12s 85c
-   - History: 72h low 8s 50c | median 25s 0c | high 1g 0s 0c | last 24h (every 3h): 38s 61c, 49s 0c, 30s 0c, 15s 0c, 14s 0c, 38s 50c, 40s 0c, 10s 90c · bounced back 17/18 dips · ~29 sold/day · fast · 50% relisted · yours sell in ~1h
+   - History: 72h low 8s 50c | median 25s 0c | high 1g 0s 0c | last 24h (every 3h): 38s 61c, 49s 0c, 30s 0c, 15s 0c, 14s 0c, 38s 50c, 40s 0c, 10s 90c · bounced back 17/18 dips · ~27 sold/day · normal · 50% relisted · yours sell in ~1h
 7. Bright Gloves
    1. Buy: up to 1 at 5s 14c or less (cheapest now 5s 0c)
    2. Sell at: 5s 96c
@@ -84,9 +84,9 @@ Total: 11g 99s 41c spent, ~6g 76s 13c profit.
 
 - Blueprint: Trapper's Workbench: now 2g 22s 0c · flags falling-24h, no-recovery, sticky
 - Schematic: EZ-Thro Grenade: now 1g 44s 0c · flags falling-24h, no-recovery
-- Pattern: Living Breastplate: now 95s 0c · flags falling-24h, no-recovery, sticky
 - Ornate Spyglass: now 23s 0c · flags falling-24h, no-recovery, sticky
 - Gnomish Universal Remote: now 40s 99c · flags no-recovery, sticky
 - Craftsman's Writ: Lesser Mana Potion: now 58s 25c · flags no-recovery
+- Moonsight Rifle: now 60s 69c · flags no-recovery, sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
