@@ -6,10 +6,10 @@ Houses: Horde 114, Blackwater 117
 ## Buy now
 
 1. Mild Spices
-   1. Buy: up to 8954 at 6c or less (cheapest now 5c)
+   1. Buy: up to 8809 at 6c or less (cheapest now 5c)
    2. Sell at: 7c
-   3. Profit: ~1g 47s 74c
-   - History: 72h low 3c | median 7c | high 20c | last 24h (every 3h): 8c, 7c, 8c, 7c, 8c, 5c, 5c, 5c · bounced back 13/14 dips · ~35816 sold/day · fast · 7% relisted · yours sell in ~9h
+   3. Profit: ~1g 45s 35c
+   - History: 72h low 3c | median 7c | high 20c | last 24h (every 3h): 8c, 7c, 8c, 7c, 8c, 5c, 5c, 5c · bounced back 13/14 dips · ~35236 sold/day · fast · 7% relisted · yours sell in ~9h
 2. Waylaid Crate: Apprentice Fabrics
    1. Buy: up to 11 at 46s 62c or less (cheapest now 38s 50c)
    2. Sell at: 53s 99c
@@ -19,44 +19,39 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 73 at 3s 15c or less (cheapest now 1s 97c)
    2. Sell at: 3s 65c
    3. Profit: ~80s 8c
-   - History: 72h low 1s 97c | median 3s 65c | high 50s 39c | last 24h (every 3h): 9s 19c, 5s 82c, 3s 78c, 3s 90c, 3s 65c, 3s 50c, 3s 98c, 1s 97c · bounced back 35/35 dips · ~860 sold/day · normal · 28% relisted · yours sell in ~6h
+   - History: 72h low 1s 97c | median 3s 65c | high 50s 39c | last 24h (every 3h): 9s 19c, 5s 82c, 3s 78c, 3s 90c, 3s 65c, 3s 50c, 3s 98c, 1s 97c · bounced back 35/35 dips · ~846 sold/day · normal · 27% relisted · yours sell in ~6h
 4. Spiced Chili Crab
    1. Buy: up to 11 at 6s 90c or less (cheapest now 5s 0c)
    2. Sell at: 7s 99c
    3. Profit: ~28s 50c
    - History: 72h low 4s 50c | median 7s 99c | high 11s 34c | last 24h (every 3h): 10s 30c, 11s 34c, 11s 34c, 11s 34c, 11s 34c, 10s 0c, 11s 0c, 5s 0c · bounced back 3/3 dips · ~224 sold/day · fast · 11% relisted · yours sell in ~1h
 5. Frayed Bracers
-   1. Buy: up to 5 at 8s 29c or less (cheapest now 6s 0c)
+   1. Buy: up to 4 at 8s 29c or less (cheapest now 6s 0c)
    2. Sell at: 9s 60c
-   3. Profit: ~9s 60c
-   - History: 72h low 2s 0c | median 10s 87c | high 13s 0c | last 24h (every 3h): 9s 28c, 9s 50c, 10s 80c, 5s 86c, 5s 86c, 10s 86c, 10s 86c, 6s 0c · bounced back 5/6 dips · ~20 sold/day · normal · 48% relisted · yours sell in ~8h
+   3. Profit: ~8s 48c
+   - History: 72h low 2s 0c | median 10s 87c | high 13s 0c | last 24h (every 3h): 9s 28c, 9s 50c, 10s 80c, 5s 86c, 5s 86c, 10s 86c, 10s 86c, 6s 0c · bounced back 5/6 dips · ~18 sold/day · normal · 50% relisted · yours sell in ~10h
 6. Heavy Weave Armor
    1. Buy: up to 1 at 20s 71c or less (cheapest now 17s 0c)
    2. Sell at: 23s 99c
    3. Profit: ~5s 79c
-   - History: 72h low 17s 0c | median 24s 0c | high 25s 0c | last 24h (every 3h): 24s 0c, 24s 0c, 24s 0c, 24s 0c, 20s 0c, 20s 0c, 24s 0c, 17s 0c · bounced back 3/4 dips · ~10 sold/day · normal · 12% relisted · yours sell in ~2h
+   - History: 72h low 17s 0c | median 24s 0c | high 25s 0c | last 24h (every 3h): 24s 0c, 24s 0c, 24s 0c, 24s 0c, 20s 0c, 20s 0c, 24s 0c, 17s 0c · bounced back 3/4 dips · ~10 sold/day · normal · 8% relisted · yours sell in ~2h
 7. Shiny Red Apple
    1. Buy: up to 366 at 7c or less (cheapest now 7c)
    2. Sell at: 9c
    3. Profit: ~5s 67c
-   - History: 72h low 1c | median 9c | high 1s 25c | last 24h (every 3h): 10c, 9c, 8c, 9c, 9c, 9c, 7c, 7c · bounced back 5/7 dips · ~4826 sold/day · fast · 1% relisted · yours sell in ~2h
-8. Pattern: Red Linen Robe
+   - History: 72h low 1c | median 9c | high 1s 25c | last 24h (every 3h): 10c, 9c, 8c, 9c, 9c, 9c, 7c, 7c · bounced back 5/7 dips · ~4338 sold/day · fast · 2% relisted · yours sell in ~2h
+8. Small Quiver
+   1. Buy: up to 9 at 2s 37c or less (cheapest now 1s 95c)
+   2. Sell at: 2s 75c
+   3. Profit: ~5s 56c
+   - History: 72h low 1s 95c | median 3s 21c | high 3s 39c | last 24h (every 3h): 3s 16c, 3s 0c, 2s 95c, 2s 75c, 2s 75c, 2s 75c, 2s 75c, 1s 95c · bounced back 3/3 dips · ~36 sold/day · normal · 45% relisted · yours sell in ~7h
+9. Pattern: Red Linen Robe
    1. Buy: up to 6 at 38c or less (cheapest now 34c)
    2. Sell at: 45c
    3. Profit: ~46c
-   - History: 72h low 30c | median 45c | high 99c | last 24h (every 3h): 65c, 64c, 64c, 64c, 61c, 50c, 45c, 34c · bounced back 6/6 dips · ~40 sold/day · normal · 44% relisted · yours sell in ~8h
-9. Handstitched Leather Boots
-   1. Buy: up to 10 at 31c or less (cheapest now 30c)
-   2. Sell at: 36c
-   3. Profit: ~42c
-   - History: 72h low 25c | median 39c | high 49c | last 24h (every 3h): 40c, 40c, 40c, 39c, 35c, 30c, 30c, 30c · bounced back 4/4 dips · ~44 sold/day · normal · 33% relisted · yours sell in ~15h
-10. Waylaid Crate: Artisan Ingots
-   1. Buy: up to 4 at 9c or less (cheapest now 1c)
-   2. Sell at: 11c
-   3. Profit: ~38c
-   - History: 72h low 1c | median 11c | high 45c | last 24h (every 3h): 25c, 14c, 9c, 42c, 29c, 10c, 18c, 1c · bounced back 18/18 dips · ~496 sold/day · normal · 41% relisted · yours sell in ~0h
+   - History: 72h low 30c | median 45c | high 99c | last 24h (every 3h): 65c, 64c, 64c, 64c, 61c, 50c, 45c, 34c · bounced back 6/6 dips · ~38 sold/day · normal · 43% relisted · yours sell in ~8h
 
-Total: 11g 99s 39c spent, ~4g 2s 96c profit.
+Total: 11g 99s 5c spent, ~4g 4s 21c profit.
 
 ## Your holdings
 
@@ -76,7 +71,7 @@ Total: 11g 99s 39c spent, ~4g 2s 96c profit.
 - Buzzard Wing: now 2s 98c, buy at 2s 96c or less · 72h low 2s 50c | median 3s 43c | high 33s 33c | last 24h (every 3h): 3s 4c, 3s 9c, 3s 35c, 3s 40c, 3s 62c, 3s 56c, 3s 57c, 2s 98c
 - Scroll of Spirit II: now 3s 40c, buy at 3s 35c or less · 72h low 1s 45c | median 3s 98c | high 10s 0c | last 24h (every 3h): 3s 60c, 3s 50c, 4s 40c, 4s 48c, 3s 89c, 3s 88c, 3s 60c, 3s 40c
 - Meaty Bat Wing: now 1s 99c, buy at 1s 96c or less · 72h low 1s 88c | median 2s 28c | high 50g 0s 0c | last 24h (every 3h): 2s 52c, 2s 69c, 2s 10c, 2s 9c, 2s 26c, 1s 97c, 2s 14c, 1s 99c
-- EZ-Thro Shell: now 2g 50s 0c, buy at 2g 46s 13c or less · 72h low 31s 0c | median 2g 85s 0c | high 3g 99s 99c | last 24h (every 3h): 3g 99s 89c, 3g 89s 99c, 3g 89s 97c, 3g 89s 97c, 3g 80s 97c, 3g 78s 97c, 3g 50s 0c, 2g 50s 0c
+- Bent Large Shield: now 2s 44c, buy at 2s 40c or less · 72h low 1s 0c | median 2s 78c | high 3s 88c | last 24h (every 3h): 2s 65c, 2s 79c, 2s 80c, 2s 79c, 2s 80c, 2s 80c, 2s 78c, 2s 44c
 
 ## High now (sell if you hold)
 
