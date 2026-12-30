@@ -24,27 +24,27 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 187 at 8c or less (cheapest now 1c)
    2. Sell at: 10c
    3. Profit: ~15s 60c
-   - History: 72h low 1c | median 10c | high 45c | last 24h (every 3h): 45c, 40c, 28c, 27c, 18c, 43c, 2c, 1c · bounced back 17/17 dips · ~750 sold/day · normal · 42% relisted · yours sell in ~13h
+   - History: 72h low 1c | median 10c | high 45c | last 24h (every 3h): 45c, 40c, 28c, 27c, 18c, 43c, 2c, 1c · bounced back 17/17 dips · ~748 sold/day · normal · 41% relisted · yours sell in ~13h
 5. Waylaid Crate: Apprentice Textiles
    1. Buy: up to 1 at 14s 66c or less (cheapest now 10s 99c)
    2. Sell at: 16s 98c
    3. Profit: ~5s 14c
-   - History: 72h low 9s 0c | median 16s 98c | high 49s 99c | last 24h (every 3h): 19s 30c, 17s 8c, 22s 43c, 30s 99c, 25s 97c, 29s 89c, 17s 4c, 10s 99c · bounced back 24/24 dips · ~502 sold/day · normal · 37% relisted · yours sell in ~0h
+   - History: 72h low 9s 0c | median 16s 98c | high 49s 99c | last 24h (every 3h): 19s 30c, 17s 8c, 22s 43c, 30s 99c, 25s 97c, 29s 89c, 17s 4c, 10s 99c · bounced back 24/24 dips · ~464 sold/day · normal · 38% relisted · yours sell in ~0h
 6. Raw Spotted Yellowtail
    1. Buy: up to 16 at 27c or less (cheapest now 15c)
    2. Sell at: 32c
    3. Profit: ~2s 46c
-   - History: 72h low 7c | median 32c | high 2s 3c | last 24h (every 3h): 22c, 2s 3c, 94c, 32c, 40c, 30c, 21c, 15c · bounced back 15/16 dips · ~11230 sold/day · normal · 16% relisted · yours sell in ~1h
+   - History: 72h low 7c | median 32c | high 2s 3c | last 24h (every 3h): 22c, 2s 3c, 94c, 32c, 40c, 30c, 21c, 15c · bounced back 15/16 dips · ~11228 sold/day · normal · 16% relisted · yours sell in ~1h
 7. Waylaid Crate: Apprentice Curiosities
    1. Buy: up to 1 at 1s 66c or less (cheapest now 50c)
    2. Sell at: 1s 93c
    3. Profit: ~1s 33c
-   - History: 72h low 50c | median 1s 93c | high 9s 50c | last 24h (every 3h): 2s 10c, 2s 0c, 5s 96c, 5s 0c, 2s 95c, 3s 19c, 1s 99c, 50c · bounced back 27/27 dips · ~446 sold/day · normal · 32% relisted · yours sell in ~3h
+   - History: 72h low 50c | median 1s 93c | high 9s 50c | last 24h (every 3h): 2s 10c, 2s 0c, 5s 96c, 5s 0c, 2s 95c, 3s 19c, 1s 99c, 50c · bounced back 27/27 dips · ~430 sold/day · normal · 32% relisted · yours sell in ~3h
 8. Longjaw Mud Snapper
    1. Buy: up to 21 at 12c or less (cheapest now 10c)
    2. Sell at: 15c
    3. Profit: ~89c
-   - History: 72h low 5c | median 16c | high 90c | last 24h (every 3h): 10c, 32c, 24c, 20c, 11c, 13c, 12c, 10c · bounced back 12/12 dips · ~5027 sold/day · fast · 14% relisted · yours sell in ~0h
+   - History: 72h low 5c | median 16c | high 90c | last 24h (every 3h): 10c, 32c, 24c, 20c, 11c, 13c, 12c, 10c · bounced back 12/12 dips · ~4857 sold/day · fast · 14% relisted · yours sell in ~1h
 
 Total: 11g 98s 16c spent, ~15g 8s 93c profit.
 
@@ -59,7 +59,7 @@ Total: 11g 98s 16c spent, ~15g 8s 93c profit.
 
 ## Watch (close to buy price)
 
-- Blessed Plate Gauntlet: now 8g 50s 98c, buy at 11g 20s 97c or less · 72h low 8g 50s 98c | median 13g 98s 99c | high 17g 0s 0c | last 24h (every 3h): 13g 97s 98c, 13g 97s 98c, 13g 97s 98c, 12g 97s 98c, 12g 97s 98c, 11g 50s 97c, 11g 50s 97c, 8g 50s 98c
+- Blessed Plate Gauntlet: now 8g 50s 98c, buy at 10g 36s 35c or less · 72h low 8g 50s 98c | median 13g 98s 99c | high 17g 0s 0c | last 24h (every 3h): 13g 97s 98c, 13g 97s 98c, 13g 97s 98c, 12g 97s 98c, 12g 97s 98c, 11g 50s 97c, 11g 50s 97c, 8g 50s 98c
 - Five of Elementals: now 23g 0s 0c, buy at 24g 57s 0c or less · 72h low 22g 0s 0c | median 28g 45s 0c | high 58g 98s 87c | last 24h (every 3h): 29g 0s 0c, 28g 45s 0c, 28g 45s 0c, 28g 44s 98c, 28g 44s 95c, 25g 99s 99c, 26g 0s 0c, 23g 0s 0c
 - Thunderwood: now 11g 27s 89c, buy at 11g 65s 90c or less · 72h low 7g 99s 0c | median 14g 30s 0c | high 30g 45s 0c | last 24h (every 3h): 14g 0s 0c, 14g 80s 0c, 15g 0s 0c, 15g 0s 0c, 15g 0s 0c, 13g 50s 0c, 11g 27s 88c, 11g 27s 89c
 - Heart of Fire: now 76s 95c, buy at 76s 93c or less · 72h low 75s 0c | median 91s 0c | high 1g 27s 31c | last 24h (every 3h): 95s 88c, 83s 16c, 98s 66c, 98s 0c, 83s 63c, 89s 8c, 81s 74c, 76s 95c
