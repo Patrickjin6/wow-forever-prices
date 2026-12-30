@@ -14,17 +14,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 3g 44s 58c or less (cheapest now 2g 90s 0c)
    2. Sell at: 3g 98s 99c
    3. Profit: ~89s 4c
-   - History: 72h low 2g 85s 0c | median 3g 98s 99c | high 9g 99s 99c | last 24h (every 3h): 3g 95s 99c, 4g 35s 60c, 3g 40s 38c, 4g 10s 60c, 4g 10s 60c, 4g 10s 60c, 4g 0s 0c, 2g 90s 0c · bounced back 5/6 dips · ~17 sold/day · normal · 45% relisted · yours sell in ~8h
+   - History: 72h low 2g 85s 0c | median 3g 98s 99c | high 9g 99s 99c | last 24h (every 3h): 3g 95s 99c, 4g 35s 60c, 3g 40s 38c, 4g 10s 60c, 4g 10s 60c, 4g 10s 60c, 4g 0s 0c, 2g 90s 0c · bounced back 5/6 dips · ~17 sold/day · normal · 44% relisted · yours sell in ~8h
 3. Prairie Wolf Pup Carrier
    1. Buy: up to 3 at 1g 38s 18c or less (cheapest now 1g 25s 0c)
    2. Sell at: 1g 60s 0c
    3. Profit: ~81s 0c
-   - History: 72h low 1g 25s 0c | median 1g 70s 0c | high 5g 50s 0c | last 24h (every 3h): 1g 64s 0c, 1g 49s 0c, 1g 69s 0c, 1g 68s 0c, 1g 60s 0c, 1g 59s 0c, 1g 60s 0c, 1g 25s 0c · bounced back 2/2 dips · ~42 sold/day · normal · 49% relisted · yours sell in ~10h
+   - History: 72h low 1g 25s 0c | median 1g 70s 0c | high 5g 50s 0c | last 24h (every 3h): 1g 64s 0c, 1g 49s 0c, 1g 69s 0c, 1g 68s 0c, 1g 60s 0c, 1g 59s 0c, 1g 60s 0c, 1g 25s 0c · bounced back 2/2 dips · ~42 sold/day · normal · 48% relisted · yours sell in ~10h
 4. Sentry's Leggings
    1. Buy: up to 4 at 51s 80c or less (cheapest now 40s 0c)
    2. Sell at: 59s 99c
    3. Profit: ~57s 96c
-   - History: 72h low 29s 99c | median 67s 97c | high 69s 21c | last 24h (every 3h): 68s 10c, 68s 10c, 29s 99c, 35s 0c, 59s 99c, 68s 10c, 40s 0c, 40s 0c · bounced back 7/9 dips · ~20 sold/day · normal · 48% relisted · yours sell in ~5h
+   - History: 72h low 29s 99c | median 67s 97c | high 69s 21c | last 24h (every 3h): 68s 10c, 68s 10c, 29s 99c, 35s 0c, 59s 99c, 68s 10c, 40s 0c, 40s 0c · bounced back 7/9 dips · ~20 sold/day · normal · 47% relisted · yours sell in ~5h
 5. Waylaid Crate: Journeyman Curiosities
    1. Buy: up to 109 at 11c or less (cheapest now 2c)
    2. Sell at: 13c
@@ -34,12 +34,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1035 at 4c or less (cheapest now 4c)
    2. Sell at: 5c
    3. Profit: ~7s 76c
-   - History: 72h low 2c | median 5c | high 15c | last 24h (every 3h): 5c, 5c, 5c, 5c, 4c, 5c, 6c, 4c · bounced back 32/32 dips · ~8117 sold/day · fast · 11% relisted · yours sell in ~3h
+   - History: 72h low 2c | median 5c | high 15c | last 24h (every 3h): 5c, 5c, 5c, 5c, 4c, 5c, 6c, 4c · bounced back 32/32 dips · ~8073 sold/day · fast · 11% relisted · yours sell in ~3h
 7. Swiftthistle
    1. Buy: up to 1 at 1s 28c or less (cheapest now 29c)
    2. Sell at: 1s 49c
    3. Profit: ~1s 13c
-   - History: 72h low 29c | median 1s 52c | high 3s 67c | last 24h (every 3h): 2s 5c, 2s 29c, 29c, 1s 39c, 1s 65c, 1s 44c, 1s 50c, 29c · bounced back 29/29 dips · ~13728 sold/day · normal · 21% relisted · yours sell in ~1h
+   - History: 72h low 29c | median 1s 52c | high 3s 67c | last 24h (every 3h): 2s 5c, 2s 29c, 29c, 1s 39c, 1s 65c, 1s 44c, 1s 50c, 29c · bounced back 29/29 dips · ~13723 sold/day · normal · 21% relisted · yours sell in ~1h
 
 Total: 11g 99s 93c spent, ~3g 54s 4c profit.
 
