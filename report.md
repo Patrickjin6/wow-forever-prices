@@ -9,7 +9,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 4g 10s 22c or less (cheapest now 3g 12s 0c)
    2. Sell at: 4g 75s 0c
    3. Profit: ~1g 39s 25c
-   - History: 72h low 3g 0s 0c | median 4g 75s 0c | high 13g 0s 99c | last 24h (every 3h): 4g 90s 0c, 4g 89s 99c, 12g 99s 98c, 7g 0s 0c, 4g 50s 0c, 5g 0s 0c, 3g 99s 0c, 3g 12s 0c · bounced back 3/3 dips · ~20 sold/day · normal · 48% relisted · yours sell in ~8h
+   - History: 72h low 3g 0s 0c | median 4g 75s 0c | high 13g 0s 99c | last 24h (every 3h): 4g 90s 0c, 4g 89s 99c, 12g 99s 98c, 7g 0s 0c, 4g 50s 0c, 5g 0s 0c, 3g 99s 0c, 3g 12s 0c · bounced back 3/3 dips · ~18 sold/day · normal · 49% relisted · yours sell in ~9h
 2. Steel Breastplate
    1. Buy: up to 3 at 1g 51s 90c or less (cheapest now 1g 25s 0c)
    2. Sell at: 1g 75s 89c
@@ -19,12 +19,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 203 at 2s 58c or less (cheapest now 2s 32c)
    2. Sell at: 2s 99c
    3. Profit: ~97s 62c
-   - History: 72h low 2s 0c | median 3s 19c | high 3s 86c | last 24h (every 3h): 3s 30c, 3s 38c, 3s 22c, 3s 86c, 2s 98c, 2s 0c, 2s 49c, 2s 32c · bounced back 13/15 dips · ~1125 sold/day · normal · 22% relisted · yours sell in ~8h
+   - History: 72h low 2s 0c | median 3s 19c | high 3s 86c | last 24h (every 3h): 3s 30c, 3s 38c, 3s 22c, 3s 86c, 2s 98c, 2s 0c, 2s 49c, 2s 32c · bounced back 13/15 dips · ~1120 sold/day · normal · 21% relisted · yours sell in ~8h
 4. Melon Juice
    1. Buy: up to 57 at 65c or less (cheapest now 55c)
    2. Sell at: 76c
    3. Profit: ~7s 70c
-   - History: 72h low 55c | median 78c | high 98c | last 24h (every 3h): 96c, 75c, 78c, 82c, 64c, 60c, 77c, 55c · bounced back 15/15 dips · ~1122 sold/day · fast · 23% relisted · yours sell in ~1h
+   - History: 72h low 55c | median 78c | high 98c | last 24h (every 3h): 96c, 75c, 78c, 82c, 64c, 60c, 77c, 55c · bounced back 15/15 dips · ~1116 sold/day · fast · 23% relisted · yours sell in ~1h
 
 Total: 11g 99s 55c spent, ~3g 70s 76c profit.
 
@@ -68,10 +68,10 @@ Total: 11g 99s 55c spent, ~3g 70s 76c profit.
 ## Risky (profitable on paper, don't buy)
 
 - Surgical Tourniquet: now 7s 61c · flags no-recovery
-- Pattern: Stormcloth Headband: now 1g 0s 0c · flags no-recovery
 - Smoked Sagefish: now 99c · flags no-recovery
 - Brutish Breastplate: now 2g 28s 99c · flags sticky
-- Invisibility Potion: now 25s 0c · flags no-recovery, sticky
 - Goblin Land Mine: now 20s 99c · flags no-recovery
+- Horizon Choker: now 2g 99s 98c · flags no-recovery
+- Pattern: Earthenweave Mantle: now 1g 0s 99c · flags falling-24h, no-recovery, sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
