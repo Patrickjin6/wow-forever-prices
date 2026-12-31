@@ -6,15 +6,15 @@ Houses: Horde 114, Blackwater 117
 ## Buy now
 
 1. Bottle of Dalaran Noir
-   1. Buy: up to 954 at 59c or less (cheapest now 45c)
+   1. Buy: up to 834 at 59c or less (cheapest now 45c)
    2. Sell at: 69c
-   3. Profit: ~1g 96s 5c
-   - History: 72h low 44c | median 75c | high 5s 0c | last 24h (every 3h): 75c, 65c, 70c, 69c, 45c, 45c, 75c, 45c · bounced back 7/7 dips · ~3820 sold/day · normal · 0% relisted · yours sell in ~8h
+   3. Profit: ~1g 71s 39c
+   - History: 72h low 44c | median 75c | high 5s 0c | last 24h (every 3h): 75c, 65c, 70c, 69c, 45c, 45c, 75c, 45c · bounced back 7/7 dips · ~3336 sold/day · normal · 0% relisted · yours sell in ~9h
 2. Moonberry Juice
    1. Buy: up to 226 at 2s 53c or less (cheapest now 2s 0c)
    2. Sell at: 2s 94c
    3. Profit: ~1g 51s 11c
-   - History: 72h low 2s 0c | median 3s 0c | high 4s 19c | last 24h (every 3h): 3s 0c, 3s 95c, 2s 58c, 2s 99c, 2s 88c, 2s 90c, 2s 91c, 2s 0c · bounced back 14/14 dips · ~1952 sold/day · normal · 21% relisted · yours sell in ~9h
+   - History: 72h low 2s 0c | median 3s 0c | high 4s 19c | last 24h (every 3h): 3s 0c, 3s 95c, 2s 58c, 2s 99c, 2s 88c, 2s 90c, 2s 91c, 2s 0c · bounced back 14/14 dips · ~1952 sold/day · normal · 20% relisted · yours sell in ~9h
 3. Zealot Blade
    1. Buy: up to 1 at 3g 35s 95c or less (cheapest now 2g 75s 0c)
    2. Sell at: 3g 89s 0c
@@ -24,14 +24,19 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 5 at 4s 14c or less (cheapest now 3s 0c)
    2. Sell at: 4s 80c
    3. Profit: ~7s 80c
-   - History: 72h low 3s 0c | median 4s 88c | high 5s 80c | last 24h (every 3h): 4s 75c, 3s 0c, 5s 0c, 4s 74c, 4s 80c, 4s 68c, 4s 99c, 3s 0c · bounced back 10/10 dips · ~35388 sold/day · fast · 15% relisted · yours sell in ~0h
-5. Uncommon Herb Seeds
-   1. Buy: up to 6 at 25c or less (cheapest now 25c)
-   2. Sell at: 30c
-   3. Profit: ~21c
-   - History: 72h low 25c | median 30c | high 10s 5c | last 24h (every 3h): 40c, 1s 49c, 59c, 42c, 30c, 34c, 54c, 25c · bounced back 9/9 dips · ~346 sold/day · normal · 31% relisted · yours sell in ~0h
+   - History: 72h low 3s 0c | median 4s 88c | high 5s 80c | last 24h (every 3h): 4s 75c, 3s 0c, 5s 0c, 4s 74c, 4s 80c, 4s 68c, 4s 99c, 3s 0c · bounced back 10/10 dips · ~33666 sold/day · fast · 15% relisted · yours sell in ~0h
+5. Tiger Meat
+   1. Buy: up to 7 at 6s 65c or less (cheapest now 6s 50c)
+   2. Sell at: 7s 70c
+   3. Profit: ~5s 70c
+   - History: 72h low 1s 43c | median 7s 70c | high 78s 99c | last 24h (every 3h): 7s 90c, 6s 41c, 78s 99c, 5s 24c, 9s 0c, 8s 0c, 9s 72c, 6s 50c · bounced back 26/26 dips · ~6502 sold/day · fast · 29% relisted · yours sell in ~0h
+6. Journeyman's Bracers
+   1. Buy: up to 2 at 6s 21c or less (cheapest now 3s 0c)
+   2. Sell at: 7s 20c
+   3. Profit: ~4s 68c
+   - History: 72h low 3s 0c | median 7s 21c | high 10s 0c | last 24h (every 3h): 7s 21c, 7s 15c, 7s 14c, 7s 21c, 7s 21c, 7s 21c, 7s 21c, 3s 0c · bounced back 3/4 dips · ~10 sold/day · normal · 41% relisted · yours sell in ~7h
 
-Total: 11g 99s 83c spent, ~4g 49s 72c profit.
+Total: 11g 98s 83c spent, ~4g 35s 24c profit.
 
 ## Your holdings
 
@@ -51,7 +56,7 @@ Total: 11g 99s 83c spent, ~4g 49s 72c profit.
 - Recipe: Elixir of Intellect: now 80s 0c, buy at 79s 45c or less · 72h low 75s 50c | median 99s 0c | high 1g 70s 98c | last 24h (every 3h): 1g 55s 0c, 1g 0s 0c, 1g 19s 0c, 92s 0c, 91s 0c, 92s 0c, 80s 0c, 80s 0c
 - Hulking Belt: now 8s 0c, buy at 7s 94c or less · 72h low 7s 88c | median 9s 25c | high 10s 0c | last 24h (every 3h): 7s 88c, 9s 48c, 9s 0c, 9s 20c, 9s 20c, 9s 24c, 9s 24c, 8s 0c
 - Big Bear Meat: now 2s 10c, buy at 2s 7c or less · 72h low 1s 79c | median 2s 40c | high 3s 55c | last 24h (every 3h): 2s 95c, 2s 94c, 2s 17c, 2s 35c, 2s 44c, 2s 44c, 2s 21c, 2s 10c
-- Coarse Grinding Stone: now 2s 25c, buy at 2s 21c or less · 72h low 2s 15c | median 2s 64c | high 5s 0c | last 24h (every 3h): 3s 29c, 2s 99c, 2s 55c, 2s 59c, 2s 15c, 2s 56c, 2s 32c, 2s 25c
+- Winterfall E'ko: now 85s 99c, buy at 84s 36c or less · 72h low 71s 84c | median 97s 69c | high 1g 43s 0c | last 24h (every 3h): 95s 45c, 95s 44c, 1g 42s 0c, 1g 28s 27c, 1g 25s 0c, 1g 15s 0c, 1g 0s 86c, 85s 99c
 
 ## High now (sell if you hold)
 
