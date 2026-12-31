@@ -9,12 +9,12 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 12206 at 4c or less (cheapest now 3c)
    2. Sell at: 5c
    3. Profit: ~99s 80c
-   - History: 72h low 3c | median 5c | high 5c | last 24h (every 3h): 5c, 5c, 5c, 5c, 5c, 5c, 5c, 3c · bounced back 15/15 dips · ~206234 sold/day · fast · 0% relisted · yours sell in ~2h
+   - History: 72h low 3c | median 5c | high 5c | last 24h (every 3h): 5c, 5c, 5c, 5c, 5c, 5c, 5c, 3c · bounced back 15/15 dips · ~205340 sold/day · fast · 0% relisted · yours sell in ~2h
 2. Claw of the Shadowmancer
    1. Buy: up to 1 at 3g 44s 58c or less (cheapest now 2g 90s 0c)
    2. Sell at: 3g 98s 99c
    3. Profit: ~89s 4c
-   - History: 72h low 2g 40s 0c | median 3g 98s 99c | high 9g 99s 99c | last 24h (every 3h): 4g 9s 60c, 4g 9s 60c, 4g 10s 60c, 3g 50s 60c, 4g 10s 60c, 2g 99s 0c, 2g 74s 0c, 2g 90s 0c · bounced back 5/6 dips · ~26 sold/day · fast · 39% relisted · yours sell in ~5h
+   - History: 72h low 2g 40s 0c | median 3g 98s 99c | high 9g 99s 99c | last 24h (every 3h): 4g 9s 60c, 4g 9s 60c, 4g 10s 60c, 3g 50s 60c, 4g 10s 60c, 2g 99s 0c, 2g 74s 0c, 2g 90s 0c · bounced back 5/6 dips · ~21 sold/day · fast · 41% relisted · yours sell in ~6h
 3. Thorbia's Gauntlets
    1. Buy: up to 2 at 1g 90s 0c or less (cheapest now 1g 70s 0c)
    2. Sell at: 2g 20s 0c
@@ -24,27 +24,27 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 13 at 5s 87c or less (cheapest now 5s 0c)
    2. Sell at: 6s 80c
    3. Profit: ~18s 53c
-   - History: 72h low 1s 0c | median 6s 80c | high 41s 50c | last 24h (every 3h): 4s 89c, 10s 49c, 7s 0c, 7s 10c, 8s 67c, 11s 0c, 8s 89c, 5s 0c · bounced back 15/16 dips · ~426 sold/day · normal · 47% relisted · yours sell in ~1h
+   - History: 72h low 1s 0c | median 6s 80c | high 41s 50c | last 24h (every 3h): 4s 89c, 10s 49c, 7s 0c, 7s 10c, 8s 67c, 11s 0c, 8s 89c, 5s 0c · bounced back 15/16 dips · ~396 sold/day · normal · 46% relisted · yours sell in ~2h
 5. Dry Pork Ribs
    1. Buy: up to 27 at 64c or less (cheapest now 49c)
    2. Sell at: 75c
    3. Profit: ~5s 81c
-   - History: 72h low 40c | median 75c | high 90c | last 24h (every 3h): 75c, 65c, 75c, 73c, 69c, 75c, 75c, 49c · bounced back 4/5 dips · ~1798 sold/day · fast · 11% relisted · yours sell in ~0h
+   - History: 72h low 40c | median 75c | high 90c | last 24h (every 3h): 75c, 65c, 75c, 73c, 69c, 75c, 75c, 49c · bounced back 4/5 dips · ~1790 sold/day · fast · 10% relisted · yours sell in ~0h
 6. Mystery Meat
    1. Buy: up to 1 at 2s 69c or less (cheapest now 1s 4c)
    2. Sell at: 3s 12c
    3. Profit: ~1s 92c
-   - History: 72h low 1s 0c | median 3s 21c | high 3s 96c | last 24h (every 3h): 3s 24c, 2s 90c, 3s 68c, 3s 0c, 2s 50c, 3s 29c, 1s 85c, 1s 4c · bounced back 12/12 dips · ~13834 sold/day · fast · 25% relisted · yours sell in ~0h
+   - History: 72h low 1s 0c | median 3s 21c | high 3s 96c | last 24h (every 3h): 3s 24c, 2s 90c, 3s 68c, 3s 0c, 2s 50c, 3s 29c, 1s 85c, 1s 4c · bounced back 12/12 dips · ~12280 sold/day · fast · 25% relisted · yours sell in ~0h
 7. Bear Meat
    1. Buy: up to 61 at 16c or less (cheapest now 15c)
    2. Sell at: 19c
    3. Profit: ~1s 86c
-   - History: 72h low 15c | median 19c | high 1s 69c | last 24h (every 3h): 20c, 19c, 1s 69c, 68c, 69c, 40c, 20c, 15c · bounced back 11/11 dips · ~2414 sold/day · normal · 32% relisted · yours sell in ~2h
+   - History: 72h low 15c | median 19c | high 1s 69c | last 24h (every 3h): 20c, 19c, 1s 69c, 68c, 69c, 40c, 20c, 15c · bounced back 11/11 dips · ~2414 sold/day · normal · 31% relisted · yours sell in ~2h
 8. Strider Meat
    1. Buy: up to 3 at 20c or less (cheapest now 20c)
    2. Sell at: 24c
    3. Profit: ~8c
-   - History: 72h low 10c | median 24c | high 39c | last 24h (every 3h): 26c, 26c, 27c, 27c, 24c, 28c, 23c, 20c · bounced back 31/31 dips · ~4166 sold/day · fast · 20% relisted · yours sell in ~0h
+   - History: 72h low 10c | median 24c | high 39c | last 24h (every 3h): 26c, 26c, 27c, 27c, 24c, 28c, 23c, 20c · bounced back 31/31 dips · ~4056 sold/day · fast · 19% relisted · yours sell in ~0h
 
 Total: 11g 99s 65c spent, ~2g 95s 5c profit.
 
@@ -87,11 +87,11 @@ Total: 11g 99s 65c spent, ~2g 95s 5c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Ornate Mithril Pants: now 1g 75s 0c · flags falling-24h, no-recovery, sticky
 - Ornate Mithril Gloves: now 1g 25s 0c · flags falling-24h, no-recovery, sticky
-- Clever Poultice: now 3s 0c · flags no-recovery
 - Turtle Scale Bracers: now 85s 55c · flags glut, sticky
-- Stormbringer Belt: now 1g 32s 44c · flags falling-24h
+- Stormbringer Belt: now 1g 32s 44c · flags falling-24h, sticky
 - Cold Basilisk Eye: now 1g 8s 98c · flags falling-24h, sticky
+- Ornate Mithril Pants: now 1g 75s 0c · flags falling-24h, no-recovery, sticky
+- Ghostweave Vest: now 4g 50s 98c · flags sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
