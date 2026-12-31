@@ -1,70 +1,80 @@
 # WoW Forever flip report (US Horde)
 
-Snapshot: **Wed 30 Dec 23:15 UK** · history: 168 hourly snapshots · budget 12g 0s 0c
+Snapshot: **Thu 31 Dec 00:15 UK** · history: 168 hourly snapshots · budget 12g 0s 0c
 Houses: Horde 114, Blackwater 117
 
 ## Buy now
 
-1. Hi-Impact Mithril Slugs
-   1. Buy: up to 11914 at 3c or less (cheapest now 2c)
-   2. Sell at: 4c
-   3. Profit: ~1g 54s 31c
-   - History: 72h low 2c | median 4c | high 10c | last 24h (every 3h): 4c, 9c, 5c, 4c, 5c, 5c, 5c, 2c · bounced back 18/18 dips · ~79442 sold/day · fast · 5% relisted · yours sell in ~4h
-2. Mystery Meat
-   1. Buy: up to 165 at 2s 74c or less (cheapest now 1s 85c)
-   2. Sell at: 3s 18c
-   3. Profit: ~1g 36s 6c
-   - History: 72h low 1s 85c | median 3s 21c | high 3s 96c | last 24h (every 3h): 3s 25c, 3s 24c, 2s 90c, 3s 68c, 3s 0c, 2s 50c, 3s 29c, 1s 85c · bounced back 12/12 dips · ~9783 sold/day · fast · 25% relisted · yours sell in ~1h
-3. Troll-hide Bag
-   1. Buy: up to 2 at 2g 59s 94c or less (cheapest now 2g 22s 22c)
-   2. Sell at: 3g 0s 99c
-   3. Profit: ~1g 27s 44c
-   - History: 72h low 94s 0c | median 3g 0s 99c | high 7g 0s 99c | last 24h (every 3h): 6g 43s 50c, 4g 95s 39c, 4g 0s 38c, 3g 50s 38c, 3g 49s 99c, 2g 49s 99c, 2g 86s 25c, 2g 22s 22c · bounced back 14/14 dips · ~38 sold/day · fast · 46% relisted · yours sell in ~3h
-4. Twilight Lexicon - Chapter 2
-   1. Buy: up to 1 at 80s 31c or less (cheapest now 40s 3c)
-   2. Sell at: 93s 0c
-   3. Profit: ~48s 32c
-   - History: 72h low 40s 3c | median 93s 0c | high 2g 0s 0c | last 24h (every 3h): 1g 50s 0c, 1g 49s 0c, 1g 49s 0c, 1g 49s 0c, 1g 49s 0c, 1g 29s 0c, 1g 29s 0c, 40s 3c · bounced back 2/2 dips · ~20 sold/day · normal · 39% relisted · yours sell in ~1h
-5. Mageweave Cloth
-   1. Buy: up to 20 at 3s 82c or less (cheapest now 2s 70c)
-   2. Sell at: 4s 42c
-   3. Profit: ~30s 8c
-   - History: 72h low 2s 50c | median 4s 53c | high 4s 94c | last 24h (every 3h): 4s 28c, 4s 37c, 4s 49c, 4s 54c, 4s 54c, 4s 50c, 4s 10c, 2s 70c · bounced back 14/14 dips · ~50476 sold/day · fast · 17% relisted · yours sell in ~0h
+1. Mystery Meat
+   1. Buy: up to 64 at 2s 71c or less (cheapest now 1s 0c)
+   2. Sell at: 3s 14c
+   3. Profit: ~1g 27s 22c
+   - History: 72h low 1s 0c | median 3s 21c | high 3s 96c | last 24h (every 3h): 2s 20c, 3s 15c, 3s 24c, 3s 39c, 2s 64c, 3s 30c, 3s 10c, 1s 0c · bounced back 12/12 dips · ~10070 sold/day · fast · 26% relisted · yours sell in ~0h
+2. Steel Breastplate
+   1. Buy: up to 3 at 1g 61s 99c or less (cheapest now 1g 50s 0c)
+   2. Sell at: 1g 87s 57c
+   3. Profit: ~84s 57c
+   - History: 72h low 1g 0s 0c | median 1g 87s 57c | high 10g 0s 0c | last 24h (every 3h): 1g 95s 0c, 1g 99s 99c, 1g 50s 0c, 1g 99s 97c, 1g 25s 0c, 1g 99s 69c, 2g 9s 99c, 1g 50s 0c · bounced back 10/14 dips · ~90 sold/day · fast · 43% relisted · yours sell in ~2h
+3. Silk-Threaded Trousers
+   1. Buy: up to 3 at 1g 28s 67c or less (cheapest now 1g 14s 0c)
+   2. Sell at: 1g 48s 99c
+   3. Profit: ~80s 62c
+   - History: 72h low 1g 14s 0c | median 1g 49s 99c | high 2g 99s 99c | last 24h (every 3h): 1g 20s 0c, 1g 49s 0c, 1g 50s 99c, 1g 50s 0c, 1g 50s 98c, 1g 50s 0c, 1g 49s 0c, 1g 14s 0c · bounced back 7/7 dips · ~14 sold/day · normal · 45% relisted · yours sell in ~16h
+4. Elixir of Minor Force
+   1. Buy: up to 747 at 34c or less (cheapest now 33c)
+   2. Sell at: 40c
+   3. Profit: ~37s 35c
+   - History: 72h low 33c | median 45c | high 73c | last 24h (every 3h): 41c, 42c, 40c, 42c, 38c, 36c, 33c, 33c · bounced back 7/7 dips · ~4558 sold/day · fast · 7% relisted · yours sell in ~4h
+5. Scroll: THAW WORDS
+   1. Buy: up to 19 at 4s 64c or less (cheapest now 3s 80c)
+   2. Sell at: 5s 38c
+   3. Profit: ~21s 32c
+   - History: 72h low 2s 50c | median 5s 90c | high 1g 0s 0c | last 24h (every 3h): 4s 50c, 2s 50c, 4s 99c, 3s 9c, 5s 75c, 11s 66c, 10s 0c, 3s 80c · bounced back 14/15 dips · ~550 sold/day · normal · 46% relisted · yours sell in ~3h
+6. Thick Leather
+   1. Buy: up to 5 at 4s 22c or less (cheapest now 3s 0c)
+   2. Sell at: 4s 89c
+   3. Profit: ~8s 23c
+   - History: 72h low 3s 0c | median 4s 89c | high 5s 80c | last 24h (every 3h): 4s 54c, 5s 0c, 4s 95c, 5s 0c, 4s 55c, 5s 3c, 4s 75c, 3s 0c · bounced back 9/9 dips · ~32518 sold/day · fast · 16% relisted · yours sell in ~0h
+7. Raw Glossy Mightfish
+   1. Buy: up to 10 at 37c or less (cheapest now 33c)
+   2. Sell at: 44c
+   3. Profit: ~88c
+   - History: 72h low 24c | median 45c | high 1s 39c | last 24h (every 3h): 39c, 33c, 43c, 45c, 44c, 45c, 40c, 33c · bounced back 8/8 dips · ~2483 sold/day · normal · 18% relisted · yours sell in ~9h
 
-Total: 11g 99s 29c spent, ~4g 96s 21c profit.
+Total: 11g 98s 51c spent, ~3g 60s 19c profit.
 
 ## Your holdings
 
-- **Devilsaur Leather** x8 · paid 65s 0c · break-even 68s 42c · now 82s 0c
-  - Above break-even now: undercut at 81s 99c for ~1g 3s 12c profit
-  - History: 72h low 79s 96c | median 91s 88c | high 1g 10s 0c | last 24h (every 3h): 90s 0c, 88s 0c, 82s 90c, 82s 98c, 79s 96c, 89s 97c, 85s 0c, 82s 0c
-- **Mountain Silversage** x20 · paid 12s 0c · break-even 12s 63c · now 4s 0c
+- **Devilsaur Leather** x8 · paid 65s 0c · break-even 68s 42c · now 81s 0c
+  - Above break-even now: undercut at 80s 99c for ~95s 52c profit
+  - History: 72h low 79s 96c | median 91s 88c | high 1g 10s 0c | last 24h (every 3h): 86s 98c, 84s 0c, 83s 0c, 82s 89c, 83s 0c, 86s 0c, 84s 99c, 81s 0c
+- **Mountain Silversage** x20 · paid 12s 0c · break-even 12s 63c · now 4s 48c
   - Hold: under break-even for most of the last 72h (high 8s 98c)
-  - History: 72h low 3s 40c | median 4s 5c | high 8s 98c | last 24h (every 3h): 3s 97c, 4s 0c, 3s 95c, 3s 78c, 3s 92c, 8s 98c, 4s 29c, 4s 0c
+  - History: 72h low 3s 40c | median 4s 5c | high 8s 98c | last 24h (every 3h): 4s 5c, 3s 50c, 3s 91c, 4s 0c, 3s 85c, 5s 0c, 4s 14c, 4s 48c
 
 ## Watch (close to buy price)
 
-- Radiant Circlet: now 5g 49s 0c, buy at 7g 21s 97c or less · 72h low 4g 98s 0c | median 8g 35s 97c | high 8g 56s 0c | last 24h (every 3h): 7g 75s 0c, 8g 35s 96c, 8g 40s 0c, 8g 50s 0c, 8g 50s 0c, 8g 50s 0c, 7g 80s 98c, 5g 49s 0c
-- Elven Chain Boots: now 6g 99s 99c, buy at 7g 77s 13c or less · 72h low 5g 75s 0c | median 8g 99s 93c | high 11g 97s 0c | last 24h (every 3h): 8g 99s 95c, 8g 99s 95c, 8g 99s 95c, 8g 99s 93c, 8g 0s 0c, 5g 99s 99c, 6g 99s 98c, 6g 99s 99c
-- Deepfury Bracers: now 5g 39s 0c, buy at 5g 82s 93c or less · 72h low 4g 0s 0c | median 6g 74s 98c | high 32g 57s 95c | last 24h (every 3h): 4g 0s 0c, 7g 99s 92c, 7g 99s 91c, 7g 99s 91c, 6g 99s 90c, 6g 94s 98c, 6g 45s 0c, 5g 39s 0c
-- Runed Stygian Leggings: now 4g 88s 95c, buy at 5g 13s 84c or less · 72h low 4g 88s 95c | median 6g 0s 99c | high 8g 0s 0c | last 24h (every 3h): 6g 0s 98c, 6g 0s 98c, 6g 0s 99c, 5g 30s 0c, 6g 0s 99c, 5g 94s 98c, 5g 94s 89c, 4g 88s 95c
-- Warmonger: now 15g 0s 0c, buy at 15g 54s 51c or less · 72h low 12g 50s 0c | median 17g 99s 96c | high 40g 0s 0c | last 24h (every 3h): 23g 99s 99c, 29g 50s 0c, 29g 24s 98c, 23g 33s 76c, 23g 33s 76c, 15g 0s 95c, 15g 0s 0c, 15g 0s 0c
-- Wildkin E'ko: now 12s 44c, buy at 12s 40c or less · 72h low 8s 50c | median 14s 67c | high 16s 0c | last 24h (every 3h): 14s 0c, 14s 41c, 14s 32c, 14s 32c, 12s 1c, 15s 0c, 15s 48c, 12s 44c
-- Recipe: Elixir of Fortitude: now 5g 1s 0c, buy at 4g 96s 59c or less · 72h low 4g 0s 0c | median 6g 94s 50c | high 7g 78s 0c | last 24h (every 3h): 6g 99s 0c, 6g 89s 99c, 5g 75s 0c, 5g 75s 0c, 5g 75s 0c, 5g 74s 0c, 5g 75s 0c, 5g 1s 0c
-- Veteran Armor: now 6s 10c, buy at 6s 4c or less · 72h low 5s 98c | median 7s 0c | high 9s 0c | last 24h (every 3h): 8s 22c, 7s 82c, 7s 80c, 7s 80c, 7s 41c, 6s 10c, 6s 0c, 6s 10c
+- Giantslayer Bracers: now 7g 87s 97c, buy at 8g 11s 55c or less · 72h low 6g 99s 99c | median 9g 39s 69c | high 19g 71s 0c | last 24h (every 3h): 7g 40s 13c, 8g 95s 14c, 9g 95s 14c, 9g 95s 13c, 19g 50s 0c, 9g 88s 0c, 9g 88s 0c, 7g 87s 97c
+- Eight of Elementals: now 27g 0s 0c, buy at 27g 37s 45c or less · 72h low 20g 0s 0c | median 31g 69s 69c | high 49g 99s 95c | last 24h (every 3h): 40g 0s 0c, 40g 92s 99c, 38g 78s 0c, 38g 78s 0c, 38g 50s 0c, 33g 78s 0c, 32g 78s 0c, 27g 0s 0c
+- Wildkin E'ko: now 12s 40c, buy at 12s 37c or less · 72h low 8s 50c | median 14s 66c | high 16s 0c | last 24h (every 3h): 14s 44c, 14s 40c, 14s 32c, 14s 28c, 12s 1c, 15s 48c, 15s 48c, 12s 40c
+- Cloudy Stormsewn Cuffs: now 25s 99c, buy at 25s 83c or less · 72h low 22s 99c | median 29s 98c | high 35s 95c | last 24h (every 3h): 34s 97c, 34s 98c, 34s 97c, 30s 93c, 30s 92c, 29s 92c, 29s 0c, 25s 99c
+- Veteran Armor: now 6s 9c, buy at 6s 4c or less · 72h low 5s 98c | median 7s 0c | high 9s 0c | last 24h (every 3h): 8s 0c, 7s 81c, 7s 80c, 7s 81c, 7s 0c, 6s 9c, 6s 10c, 6s 9c
+- Tiger Meat: now 6s 41c, buy at 6s 34c or less · 72h low 5s 0c | median 7s 35c | high 10s 35c | last 24h (every 3h): 6s 78c, 8s 25c, 8s 0c, 8s 99c, 9s 0c, 7s 98c, 7s 90c, 6s 41c
+- Waylaid Crate: Apprentice Textiles: now 15s 0c, buy at 14s 76c or less · 72h low 9s 0c | median 17s 10c | high 49s 99c | last 24h (every 3h): 18s 0c, 19s 83c, 18s 92c, 14s 84c, 20s 98c, 20s 96c, 24s 86c, 15s 0c
+- Powerful Mojo: now 45s 0c, buy at 44s 4c or less · 72h low 34s 99c | median 51s 0c | high 70s 18c | last 24h (every 3h): 54s 89c, 57s 98c, 53s 75c, 53s 50c, 47s 99c, 55s 48c, 51s 0c, 45s 0c
 
 ## High now (sell if you hold)
 
-- Translated Tale of I'lalai: 50s 1c vs usual ~1c
-- Craftsman's Writ: Gordok Ogre Suit: 39s 0c vs usual ~1c
-- Craftsman's Writ: Arcanite Skeleton Key: 85s 97c vs usual ~3c
-- Craftsman's Writ: Wicked Leather Pants: 21s 99c vs usual ~1c
-- Craftsman's Writ: Fire Goggles: 80s 50c vs usual ~5c
-- A Thoroughly Read Copy of "Nat Pagle's Extreme' Anglin.": 13g 0s 0c vs usual ~99c
-- Craftsman's Writ: Felcloth Boots: 19s 27c vs usual ~2c
-- Craftsman's Writ: Wizardweave Turban: 95s 0c vs usual ~11c
-- Craftsman's Writ: Moonsteel Broadsword: 22s 73c vs usual ~3c
-- Craftsman's Writ: Cindercloth Robe: 29s 97c vs usual ~4c
+- Craftsman's Writ: Gordok Ogre Suit: 25s 7c vs usual ~1c
+- Craftsman's Writ: Fire Goggles: 99s 50c vs usual ~5c
+- A Thoroughly Read Copy of "Nat Pagle's Extreme' Anglin.": 9g 99s 99c vs usual ~99c
+- Craftsman's Writ: Moonsteel Broadsword: 22s 74c vs usual ~3c
+- Craftsman's Writ: Felcloth Boots: 15s 0c vs usual ~2c
+- Craftsman's Writ: Cindercloth Robe: 29s 0c vs usual ~4c
+- Craftsman's Writ: Mechanical Repair Kit: 87s 99c vs usual ~14c
+- Craftsman's Writ: Wicked Leather Pants: 5s 82c vs usual ~1c
+- Craftsman's Writ: Wizardweave Turban: 55s 0c vs usual ~11c
+- Craftsman's Writ: Field Repair Bot 74A: 4s 71c vs usual ~1c
 
 ## Blackwater (buy on Horde, sell at a neutral AH, 15% cut)
 
@@ -72,11 +82,11 @@ Total: 11g 99s 29c spent, ~4g 96s 21c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Pattern: Stormcloth Headband: now 89s 0c · flags falling-24h, no-recovery
 - Black Rose: now 99s 99c · flags no-recovery
+- Pattern: Stormcloth Headband: now 95s 0c · flags falling-24h, no-recovery
 - Accurate Slugs: now 3c · flags falling-24h, no-recovery
-- Stormbringer Belt: now 1g 32s 44c · flags falling-24h, sticky
+- Pattern: Bottomless Reagent Bag: now 1g 0s 99c · flags falling-24h, no-recovery, sticky
+- Stormbringer Belt: now 1g 22s 0c · flags falling-24h, sticky
 - item 287008: now 1g 25s 0c · flags falling-24h, sticky
-- Manual: Heavy Silk Bandage: now 19s 5c · flags no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
