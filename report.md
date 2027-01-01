@@ -9,27 +9,27 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 327 at 2s 2c or less (cheapest now 1s 40c)
    2. Sell at: 2s 35c
    3. Profit: ~2g 51s 28c
-   - History: 72h low 75c | median 2s 35c | high 9s 45c | last 24h (every 3h): 1s 99c, 3s 9c, 3s 0c, 2s 59c, 2s 51c, 1s 89c, 1s 50c, 1s 40c · bounced back 21/21 dips · ~2204 sold/day · normal · 24% relisted · yours sell in ~13h
+   - History: 72h low 75c | median 2s 35c | high 9s 45c | last 24h (every 3h): 1s 99c, 3s 9c, 3s 0c, 2s 59c, 2s 51c, 1s 89c, 1s 50c, 1s 40c · bounced back 21/21 dips · ~2204 sold/day · normal · 23% relisted · yours sell in ~13h
 2. Elixir of Minor Agility
    1. Buy: up to 195 at 2s 94c or less (cheapest now 2s 39c)
    2. Sell at: 3s 42c
    3. Profit: ~1g 53s 60c
-   - History: 72h low 2s 15c | median 3s 42c | high 8s 0c | last 24h (every 3h): 3s 72c, 3s 49c, 3s 25c, 3s 55c, 3s 45c, 3s 10c, 3s 9c, 2s 39c · bounced back 8/8 dips · ~2369 sold/day · normal · 10% relisted · yours sell in ~11h
+   - History: 72h low 2s 15c | median 3s 42c | high 8s 0c | last 24h (every 3h): 3s 72c, 3s 49c, 3s 25c, 3s 55c, 3s 45c, 3s 10c, 3s 9c, 2s 39c · bounced back 8/8 dips · ~1884 sold/day · normal · 10% relisted · yours sell in ~14h
 3. Thick Scale Shoulder Pads
    1. Buy: up to 3 at 84s 63c or less (cheapest now 44s 0c)
    2. Sell at: 98s 0c
    3. Profit: ~1g 47s 30c
-   - History: 72h low 40s 0c | median 98s 0c | high 1g 15s 0c | last 24h (every 3h): 98s 0c, 98s 0c, 98s 0c, 98s 0c, 98s 0c, 97s 96c, 44s 0c, 44s 0c · bounced back 4/5 dips · ~17 sold/day · normal · 49% relisted · yours sell in ~7h
+   - History: 72h low 40s 0c | median 98s 0c | high 1g 15s 0c | last 24h (every 3h): 98s 0c, 98s 0c, 98s 0c, 98s 0c, 98s 0c, 97s 96c, 44s 0c, 44s 0c · bounced back 4/5 dips · ~17 sold/day · normal · 48% relisted · yours sell in ~7h
 4. Waylaid Crate: Artisan Textiles
    1. Buy: up to 56 at 1s 16c or less (cheapest now 48c)
    2. Sell at: 1s 35c
    3. Profit: ~44s 68c
-   - History: 72h low 31c | median 1s 35c | high 88s 25c | last 24h (every 3h): 5s 98c, 4s 73c, 1s 94c, 1s 78c, 1s 77c, 1s 89c, 1s 49c, 48c · bounced back 22/22 dips · ~440 sold/day · normal · 34% relisted · yours sell in ~3h
+   - History: 72h low 31c | median 1s 35c | high 88s 25c | last 24h (every 3h): 5s 98c, 4s 73c, 1s 94c, 1s 78c, 1s 77c, 1s 89c, 1s 49c, 48c · bounced back 22/22 dips · ~440 sold/day · normal · 33% relisted · yours sell in ~3h
 5. Waylaid Crate: Flowering Artisan Herbs
    1. Buy: up to 37 at 1s 70c or less (cheapest now 99c)
    2. Sell at: 1s 98c
    3. Profit: ~32s 79c
-   - History: 72h low 15c | median 1s 98c | high 57s 33c | last 24h (every 3h): 8s 66c, 2s 94c, 2s 88c, 1s 50c, 2s 50c, 1s 89c, 11s 98c, 99c · bounced back 9/13 dips · ~1616 sold/day · fast · 21% relisted · yours sell in ~1h
+   - History: 72h low 15c | median 1s 98c | high 57s 33c | last 24h (every 3h): 8s 66c, 2s 94c, 2s 88c, 1s 50c, 2s 50c, 1s 89c, 11s 98c, 99c · bounced back 9/13 dips · ~1608 sold/day · fast · 20% relisted · yours sell in ~1h
 6. Forest Leather Mantle
    1. Buy: up to 1 at 34s 45c or less (cheapest now 15s 0c)
    2. Sell at: 39s 90c
@@ -39,24 +39,24 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 96 at 25c or less (cheapest now 14c)
    2. Sell at: 30c
    3. Profit: ~13s 87c
-   - History: 72h low 14c | median 30c | high 1s 0c | last 24h (every 3h): 32c, 34c, 32c, 14c, 32c, 30c, 1s 0c, 14c · bounced back 6/7 dips · ~734 sold/day · fast · 5% relisted · yours sell in ~3h
-8. Crocolisk Meat
-   1. Buy: up to 44 at 32c or less (cheapest now 25c)
-   2. Sell at: 38c
-   3. Profit: ~2s 42c
-   - History: 72h low 20c | median 38c | high 2s 50c | last 24h (every 3h): 41c, 77c, 1s 93c, 70c, 68c, 38c, 53c, 25c · bounced back 8/10 dips · ~840 sold/day · normal · 24% relisted · yours sell in ~1h
+   - History: 72h low 14c | median 30c | high 1s 0c | last 24h (every 3h): 32c, 34c, 32c, 14c, 32c, 30c, 1s 0c, 14c · bounced back 6/7 dips · ~718 sold/day · fast · 5% relisted · yours sell in ~3h
+8. Runic Cane
+   1. Buy: up to 1 at 10s 63c or less (cheapest now 9s 31c)
+   2. Sell at: 12s 31c
+   3. Profit: ~2s 38c
+   - History: 72h low 9s 31c | median 12s 97c | high 12s 98c | last 24h (every 3h): 12s 32c, 12s 32c, 12s 32c, 12s 32c, 12s 32c, 12s 32c, 12s 32c, 9s 31c · bounced back 3/4 dips · ~10 sold/day · normal · 31% relisted · yours sell in ~2h
 9. Pioneer Gloves
    1. Buy: up to 3 at 1s 51c or less (cheapest now 1s 0c)
    2. Sell at: 1s 75c
    3. Profit: ~1s 99c
-   - History: 72h low 1s 0c | median 2s 0c | high 4s 0c | last 24h (every 3h): 1s 55c, 2s 0c, 2s 75c, 4s 0c, 1s 0c, 1s 0c, 1s 0c · bounced back 3/4 dips · ~14 sold/day · fast · 36% relisted · yours sell in ~7h
-10. Copper Chain Pants
-   1. Buy: up to 1 at 1s 29c or less (cheapest now 1s 20c)
-   2. Sell at: 1s 50c
-   3. Profit: ~22c
-   - History: 72h low 1s 20c | median 1s 50c | high 8s 65c | last 24h (every 3h): 1s 65c, 1s 58c, 1s 53c, 1s 49c, 1s 48c, 3s 0c, 1s 89c, 1s 20c · bounced back 8/8 dips · ~310 sold/day · normal · 37% relisted · yours sell in ~2h
+   - History: 72h low 1s 0c | median 2s 0c | high 4s 0c | last 24h (every 3h): 1s 55c, 2s 0c, 2s 75c, 4s 0c, 1s 0c, 1s 0c, 1s 0c · bounced back 3/4 dips · ~12 sold/day · fast · 37% relisted · yours sell in ~8h
+10. Scroll: KWYJIBO
+   1. Buy: up to 28 at 19c or less (cheapest now 19c)
+   2. Sell at: 23c
+   3. Profit: ~80c
+   - History: 72h low 15c | median 23c | high 96c | last 24h (every 3h): 20c, 35c, 47c, 80c, 38c, 28c, 28c, 19c · bounced back 17/17 dips · ~307 sold/day · normal · 45% relisted · yours sell in ~3h
 
-Total: 11g 99s 70c spent, ~6g 71s 6c profit.
+Total: 11g 99s 67c spent, ~6g 71s 59c profit.
 
 ## Your holdings
 
@@ -99,9 +99,9 @@ Total: 11g 99s 70c spent, ~6g 71s 6c profit.
 
 - Winter Kimchi: now 25s 0c · flags falling-24h
 - Peace Tea: now 1s 99c · flags no-recovery
-- Blueprint: Field Guide: now 90s 99c · flags glut, no-recovery, sticky
 - Deepfury Bracers: now 4g 0s 0c · flags no-recovery
 - Lower Map Fragment: now 30s 0c · flags no-recovery
 - Night Watch Shortsword: now 2g 0s 0c · flags no-recovery
+- Ornate Mithril Pants: now 2g 0s 99c · flags glut, no-recovery, sticky
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
