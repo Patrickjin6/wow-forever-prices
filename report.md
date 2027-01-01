@@ -9,27 +9,27 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 13 at 52s 56c or less (cheapest now 35s 62c)
    2. Sell at: 60s 87c
    3. Profit: ~2g 88s 68c
-   - History: 72h low 35s 62c | median 60s 87c | high 2g 1s 0c | last 24h (every 3h): 61s 90c, 59s 99c, 69s 99c, 64s 94c, 65s 99c, 69s 83c, 59s 99c, 35s 62c · bounced back 14/14 dips · ~148 sold/day · fast · 31% relisted · yours sell in ~2h
+   - History: 72h low 35s 62c | median 60s 87c | high 2g 1s 0c | last 24h (every 3h): 61s 90c, 59s 99c, 69s 99c, 64s 94c, 65s 99c, 69s 83c, 59s 99c, 35s 62c · bounced back 14/14 dips · ~148 sold/day · fast · 30% relisted · yours sell in ~2h
 2. Lower Map Fragment
    1. Buy: up to 13 at 50s 53c or less (cheapest now 34s 82c)
    2. Sell at: 58s 52c
    3. Profit: ~2g 53s 62c
-   - History: 72h low 34s 82c | median 58s 52c | high 77s 69c | last 24h (every 3h): 56s 51c, 56s 50c, 51s 49c, 51s 29c, 74s 69c, 62s 33c, 60s 0c, 34s 82c · bounced back 25/25 dips · ~226 sold/day · fast · 34% relisted · yours sell in ~2h
+   - History: 72h low 34s 82c | median 58s 52c | high 77s 69c | last 24h (every 3h): 56s 51c, 56s 50c, 51s 49c, 51s 29c, 74s 69c, 62s 33c, 60s 0c, 34s 82c · bounced back 25/25 dips · ~226 sold/day · fast · 33% relisted · yours sell in ~2h
 3. Ghostwalker Pads
    1. Buy: up to 3 at 64s 77c or less (cheapest now 47s 0c)
    2. Sell at: 75s 0c
    3. Profit: ~64s 76c
-   - History: 72h low 45s 0c | median 75s 0c | high 1g 0s 0c | last 24h (every 3h): 88s 0c, 88s 0c, 75s 0c, 88s 53c, 85s 0c, 54s 99c, 54s 99c, 47s 0c · bounced back 3/4 dips · ~12 sold/day · normal · 50% relisted · yours sell in ~6h
+   - History: 72h low 45s 0c | median 75s 0c | high 1g 0s 0c | last 24h (every 3h): 88s 0c, 88s 0c, 75s 0c, 88s 53c, 85s 0c, 54s 99c, 54s 99c, 47s 0c · bounced back 3/4 dips · ~12 sold/day · normal · 49% relisted · yours sell in ~6h
 4. Craftsman's Writ: Goblin Rocket Fuel
    1. Buy: up to 7 at 17s 27c or less (cheapest now 10s 0c)
    2. Sell at: 20s 0c
    3. Profit: ~63s 0c
-   - History: 72h low 4s 8c | median 20s 0c | high 99s 3c | last 24h (every 3h): 19s 99c, 99s 3c, 98s 96c, 98s 95c, 98s 54c, 79s 92c, 70s 0c, 10s 0c · bounced back 4/5 dips · ~34 sold/day · normal · 29% relisted · yours sell in ~5h
-5. Pattern: Filigreed Silky Gown
-   1. Buy: up to 9 at 6s 12c or less (cheapest now 4s 99c)
-   2. Sell at: 7s 9c
-   3. Profit: ~15s 69c
-   - History: 72h low 4s 94c | median 7s 10c | high 8s 0c | last 24h (every 3h): 7s 12c, 7s 11c, 5s 10c, 7s 10c, 7s 9c, 4s 99c, 4s 99c, 4s 99c · bounced back 6/6 dips · ~38 sold/day · normal · 35% relisted · yours sell in ~7h
+   - History: 72h low 4s 8c | median 20s 0c | high 99s 3c | last 24h (every 3h): 19s 99c, 99s 3c, 98s 96c, 98s 95c, 98s 54c, 79s 92c, 70s 0c, 10s 0c · bounced back 4/5 dips · ~32 sold/day · normal · 26% relisted · yours sell in ~5h
+5. Tender Crab Meat
+   1. Buy: up to 4 at 12s 38c or less (cheapest now 10s 0c)
+   2. Sell at: 14s 34c
+   3. Profit: ~14s 51c
+   - History: 72h low 10s 0c | median 14s 80c | high 25s 0c | last 24h (every 3h): 15s 82c, 16s 92c, 13s 50c, 13s 17c, 14s 70c, 19s 79c, 13s 0c, 10s 0c · bounced back 14/15 dips · ~3669 sold/day · fast · 30% relisted · yours sell in ~3h
 6. Sealed Expert's Writ
    1. Buy: up to 11 at 50c or less (cheapest now 17c)
    2. Sell at: 59c
@@ -39,19 +39,24 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 1 at 4s 27c or less (cheapest now 1s 1c)
    2. Sell at: 4s 94c
    3. Profit: ~3s 69c
-   - History: 72h low 1s 1c | median 4s 95c | high 5s 29c | last 24h (every 3h): 4s 69c, 5s 5c, 4s 95c, 4s 90c, 4s 99c, 5s 3c, 4s 99c, 1s 1c · bounced back 10/10 dips · ~57972 sold/day · fast · 17% relisted · yours sell in ~0h
-8. Leg Meat
+   - History: 72h low 1s 1c | median 4s 95c | high 5s 29c | last 24h (every 3h): 4s 69c, 5s 5c, 4s 95c, 4s 90c, 4s 99c, 5s 3c, 4s 99c, 1s 1c · bounced back 10/10 dips · ~55454 sold/day · fast · 17% relisted · yours sell in ~0h
+8. Double-Stitched Woolen Shoulders
+   1. Buy: up to 1 at 4s 95c or less (cheapest now 4s 87c)
+   2. Sell at: 5s 74c
+   3. Profit: ~58c
+   - History: 72h low 3s 85c | median 5s 74c | high 13s 32c | last 24h (every 3h): 5s 71c, 4s 75c, 5s 99c, 6s 35c, 6s 34c, 6s 28c, 6s 0c, 4s 87c · bounced back 5/6 dips · ~461 sold/day · fast · 39% relisted · yours sell in ~0h
+9. Leg Meat
    1. Buy: up to 10 at 9c or less (cheapest now 5c)
    2. Sell at: 11c
    3. Profit: ~54c
    - History: 72h low 5c | median 11c | high 1s 0c | last 24h (every 3h): 1s 0c, 1s 0c, 1s 0c, 1s 0c, 54c, 54c, 30c, 5c · bounced back 4/4 dips · ~42 sold/day · normal · 17% relisted · yours sell in ~6h
-9. Craftsman's Writ: Chimeric Vest
+10. Craftsman's Writ: Chimeric Vest
    1. Buy: up to 6 at 1c or less (cheapest now 1c)
    2. Sell at: 2c
    3. Profit: ~5c
-   - History: 72h low 1c | median 2c | high 2s 0c | last 24h (every 3h): 29c, 29c, 50c, 2s 0c, 50c, 50c, 1c, 1c · bounced back 3/3 dips · ~67 sold/day · normal · 44% relisted · yours sell in ~2h
+   - History: 72h low 1c | median 2c | high 2s 0c | last 24h (every 3h): 29c, 29c, 50c, 2s 0c, 50c, 50c, 1c, 1c · bounced back 3/3 dips · ~65 sold/day · normal · 44% relisted · yours sell in ~2h
 
-Total: 11g 99s 53c spent, ~6g 94s 33c profit.
+Total: 11g 99s 47c spent, ~6g 93s 73c profit.
 
 ## Your holdings
 
@@ -92,11 +97,11 @@ Total: 11g 99s 53c spent, ~6g 94s 33c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Juno's Shadow: now 2g 99s 99c · flags falling-24h, no-recovery
 - Tuxedo Jacket: now 1g 11s 0c · flags no-recovery, sticky
-- Craftsman's Writ: Mana Potion: now 25s 0c · flags no-recovery
+- Craftsman's Writ: Mana Potion: now 25s 0c · flags glut, no-recovery
 - Barbed Thorn Necklace: now 3g 60s 95c · flags no-recovery
 - Dirty Leather Bracers: now 40s 0c · flags falling-24h, no-recovery
 - Snowmaster 9000: now 1g 0s 50c · flags falling-24h, no-recovery, sticky
+- Argent Boots: now 4g 49s 0c · flags falling-24h, no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
