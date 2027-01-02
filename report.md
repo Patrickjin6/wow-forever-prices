@@ -14,17 +14,17 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 74 at 6s 60c or less (cheapest now 6s 39c)
    2. Sell at: 7s 64c
    3. Profit: ~58s 97c
-   - History: 72h low 1s 43c | median 7s 94c | high 78s 99c | last 24h (every 3h): 8s 4c, 6s 75c, 6s 99c, 8s 55c, 6s 63c, 7s 50c, 8s 49c, 6s 39c · bounced back 18/18 dips · ~8266 sold/day · fast · 29% relisted · yours sell in ~1h
+   - History: 72h low 1s 43c | median 7s 94c | high 78s 99c | last 24h (every 3h): 8s 4c, 6s 75c, 6s 99c, 8s 55c, 6s 63c, 7s 50c, 8s 49c, 6s 39c · bounced back 18/18 dips · ~8246 sold/day · fast · 28% relisted · yours sell in ~1h
 3. Bruiseweed
    1. Buy: up to 979 at 31c or less (cheapest now 29c)
    2. Sell at: 36c
    3. Profit: ~46s 23c
-   - History: 72h low 27c | median 36c | high 4s 41c | last 24h (every 3h): 35c, 55c, 43c, 44c, 46c, 35c, 36c, 29c · bounced back 26/26 dips · ~16350 sold/day · fast · 22% relisted · yours sell in ~2h
+   - History: 72h low 27c | median 36c | high 4s 41c | last 24h (every 3h): 35c, 55c, 43c, 44c, 46c, 35c, 36c, 29c · bounced back 26/26 dips · ~15086 sold/day · fast · 22% relisted · yours sell in ~2h
 4. Scroll: THAW WORDS
    1. Buy: up to 7 at 3s 47c or less (cheapest now 2s 0c)
    2. Sell at: 4s 2c
    3. Profit: ~12s 77c
-   - History: 72h low 2s 0c | median 4s 72c | high 38s 0c | last 24h (every 3h): 6s 0c, 4s 73c, 2s 86c, 2s 98c, 4s 0c, 3s 82c, 4s 34c, 2s 0c · bounced back 9/9 dips · ~412 sold/day · fast · 48% relisted · yours sell in ~0h
+   - History: 72h low 2s 0c | median 4s 72c | high 38s 0c | last 24h (every 3h): 6s 0c, 4s 73c, 2s 86c, 2s 98c, 4s 0c, 3s 82c, 4s 34c, 2s 0c · bounced back 9/9 dips · ~401 sold/day · fast · 48% relisted · yours sell in ~0h
 5. Feral Shoulder Pads
    1. Buy: up to 1 at 18s 93c or less (cheapest now 12s 99c)
    2. Sell at: 21s 92c
@@ -39,7 +39,7 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 29 at 4c or less (cheapest now 4c)
    2. Sell at: 5c
    3. Profit: ~22c
-   - History: 72h low 4c | median 5c | high 67c | last 24h (every 3h): 7c, 34c, 8c, 5c, 4c, 6c, 4c, 4c · bounced back 28/28 dips · ~5282 sold/day · normal · 8% relisted · yours sell in ~0h
+   - History: 72h low 4c | median 5c | high 67c | last 24h (every 3h): 7c, 34c, 8c, 5c, 4c, 6c, 4c, 4c · bounced back 28/28 dips · ~4942 sold/day · normal · 8% relisted · yours sell in ~0h
 
 Total: 12g 0s 0c spent, ~2g 31s 49c profit.
 
@@ -57,11 +57,11 @@ Total: 12g 0s 0c spent, ~2g 31s 49c profit.
 - Dense Triangle Mace: now 5g 0s 0c, buy at 5g 18s 60c or less · 72h low 4g 97s 99c | median 6g 75s 50c | high 9g 89s 0c | last 24h (every 3h): 6g 95s 0c, 7g 98s 99c, 6g 0s 0c, 6g 93s 98c, 6g 0s 98c, 5g 0s 0c, 5g 0s 0c, 5g 0s 0c
 - Troll's Bane Leggings: now 5g 0s 0c, buy at 5g 18s 23c or less · 72h low 4g 49s 99c | median 6g 0s 6c | high 10g 0s 0c | last 24h (every 3h): 7g 9s 6c, 7g 10s 5c, 6g 25s 98c, 6g 75s 99c, 6g 75s 99c, 6g 67s 0c, 5g 29s 69c, 5g 0s 0c
 - Scarlet Chestpiece: now 48g 50s 99c, buy at 50g 5s 62c or less · 72h low 45g 90s 97c | median 57g 95s 99c | high 59g 96s 99c | last 24h (every 3h): 59g 96s 99c, 57g 96s 99c, 57g 96s 99c, 57g 96s 99c, 56g 95s 99c, 57g 95s 99c, 56g 95s 99c, 48g 50s 99c
-- Timbermaw Brawlers: now 75g 99s 88c, buy at 76g 86s 36c or less · 72h low 75g 99s 88c | median 89g 0s 0c | high 109g 99s 99c | last 24h (every 3h): 89g 99s 99c, 89g 99s 95c, 89g 99s 95c, 89g 99s 95c, 79g 99s 94c, 75g 99s 88c, 75g 99s 88c, 75g 99s 88c
 - Mystic's Belt: now 2s 79c, buy at 2s 78c or less · 72h low 2s 70c | median 3s 24c | high 4s 99c | last 24h (every 3h): 4s 46c, 4s 0c, 3s 80c, 3s 20c, 3s 14c, 2s 94c, 2s 90c, 2s 79c
 - Frostsaber E'ko: now 14s 78c, buy at 14s 68c or less · 72h low 9s 75c | median 18s 88c | high 64s 4c | last 24h (every 3h): 14s 99c, 19s 38c, 17s 0c, 19s 15c, 14s 98c, 17s 0c, 16s 83c, 14s 78c
 - Marefoil: now 1g 39s 93c, buy at 1g 38s 58c or less · 72h low 1g 35s 98c | median 1g 63s 99c | high 2g 18s 98c | last 24h (every 3h): 1g 65s 0c, 1g 68s 0c, 1g 63s 0c, 1g 78s 98c, 1g 57s 98c, 1g 59s 0c, 1g 49s 20c, 1g 39s 93c
 - Heavy Dynamite: now 4s 0c, buy at 3s 94c or less · 72h low 4s 0c | median 4s 94c | high 20s 0c | last 24h (every 3h): 4s 58c, 4s 57c, 4s 50c, 4s 57c, 5s 50c, 5s 48c, 5s 0c, 4s 0c
+- Wispy Cloak: now 85s 99c, buy at 84s 63c or less · 72h low 29s 99c | median 99s 0c | high 1g 0s 99c | last 24h (every 3h): 85s 0c, 90s 50c, 89s 0c, 1g 0s 0c, 1g 0s 0c, 98s 1c, 96s 20c, 85s 99c
 
 ## High now (sell if you hold)
 
