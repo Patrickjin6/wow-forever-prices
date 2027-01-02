@@ -9,39 +9,54 @@ Houses: Horde 114, Blackwater 117
    1. Buy: up to 2 at 2g 47s 83c or less (cheapest now 2g 0s 0c)
    2. Sell at: 2g 86s 97c
    3. Profit: ~1g 45s 24c
-   - History: 72h low 1g 49s 99c | median 2g 86s 97c | high 6g 89s 98c | last 24h (every 3h): 2g 86s 97c, 2g 65s 97c, 2g 0s 0c, 1g 50s 99c, 6g 89s 98c, 4g 7s 98c, 3g 75s 0c, 2g 0s 0c · bounced back 3/4 dips · ~16 sold/day · normal · 43% relisted · yours sell in ~4h
+   - History: 72h low 1g 49s 99c | median 2g 86s 97c | high 6g 89s 98c | last 24h (every 3h): 2g 86s 97c, 2g 65s 97c, 2g 0s 0c, 1g 50s 99c, 6g 89s 98c, 4g 7s 98c, 3g 75s 0c, 2g 0s 0c · bounced back 3/4 dips · ~16 sold/day · normal · 40% relisted · yours sell in ~5h
 2. Blinding Powder
    1. Buy: up to 578 at 93c or less (cheapest now 82c)
    2. Sell at: 1s 8c
    3. Profit: ~1g 16s 49c
-   - History: 72h low 82c | median 1s 11c | high 1s 33c | last 24h (every 3h): 1s 27c, 1s 22c, 1s 14c, 1s 20c, 1s 14c, 89c, 1s 11c, 82c · bounced back 7/7 dips · ~13394 sold/day · normal · 3% relisted · yours sell in ~7h
+   - History: 72h low 82c | median 1s 11c | high 1s 33c | last 24h (every 3h): 1s 27c, 1s 22c, 1s 14c, 1s 20c, 1s 14c, 89c, 1s 11c, 82c · bounced back 7/7 dips · ~13390 sold/day · normal · 3% relisted · yours sell in ~7h
 3. Hillman's Shoulders
    1. Buy: up to 23 at 11s 83c or less (cheapest now 8s 75c)
    2. Sell at: 13s 70c
    3. Profit: ~91s 34c
-   - History: 72h low 8s 75c | median 13s 70c | high 20s 0c | last 24h (every 3h): 13s 9c, 15s 91c, 14s 99c, 13s 70c, 13s 95c, 14s 10c, 9s 99c, 8s 75c · bounced back 14/14 dips · ~992 sold/day · fast · 29% relisted · yours sell in ~3h
+   - History: 72h low 8s 75c | median 13s 70c | high 20s 0c | last 24h (every 3h): 13s 9c, 15s 91c, 14s 99c, 13s 70c, 13s 95c, 14s 10c, 9s 99c, 8s 75c · bounced back 14/14 dips · ~992 sold/day · fast · 28% relisted · yours sell in ~3h
 4. item 286755
    1. Buy: up to 2 at 64s 82c or less (cheapest now 35s 0c)
    2. Sell at: 75s 6c
    3. Profit: ~72s 60c
    - History: 72h low 35s 0c | median 75s 12c | high 78s 13c | last 24h (every 3h): 77s 12c, 77s 11c, 77s 11c, 65s 11c, 65s 0c, 74s 99c, 70s 0c, 35s 0c · bounced back 4/5 dips · ~13 sold/day · fast · 21% relisted · yours sell in ~4h
 5. Warrior's Tunic
-   1. Buy: up to 5 at 10s 26c or less (cheapest now 6s 90c)
+   1. Buy: up to 4 at 10s 26c or less (cheapest now 6s 90c)
    2. Sell at: 11s 89c
-   3. Profit: ~18s 98c
-   - History: 72h low 5s 25c | median 11s 90c | high 25s 0c | last 24h (every 3h): 11s 50c, 11s 50c, 15s 0c, 15s 0c, 11s 90c, 11s 90c, 7s 90c, 6s 90c · bounced back 14/14 dips · ~20 sold/day · normal · 43% relisted · yours sell in ~12h
-6. Craftsman's Writ: Dark Leather Shoulders
-   1. Buy: up to 9 at 85c or less (cheapest now 40c)
+   3. Profit: ~15s 58c
+   - History: 72h low 5s 25c | median 11s 90c | high 25s 0c | last 24h (every 3h): 11s 50c, 11s 50c, 15s 0c, 15s 0c, 11s 90c, 11s 90c, 7s 90c, 6s 90c · bounced back 14/14 dips · ~17 sold/day · normal · 44% relisted · yours sell in ~14h
+6. Prospector's Cuffs
+   1. Buy: up to 1 at 10s 36c or less (cheapest now 5s 50c)
+   2. Sell at: 12s 0c
+   3. Profit: ~5s 90c
+   - History: 72h low 5s 50c | median 12s 0c | high 44s 49c | last 24h (every 3h): 15s 49c, 12s 0c, 12s 95c, 12s 95c, 12s 95c, 11s 50c, 10s 64c, 5s 50c · bounced back 14/15 dips · ~40 sold/day · fast · 34% relisted · yours sell in ~4h
+7. Craftsman's Writ: Dark Leather Shoulders
+   1. Buy: up to 8 at 85c or less (cheapest now 40c)
    2. Sell at: 99c
-   3. Profit: ~4s 36c
-   - History: 72h low 30c | median 99c | high 17s 30c | last 24h (every 3h): 4s 0c, 2s 99c, 2s 98c, 2s 98c, 2s 90c, 1s 0c, 1s 0c, 40c · bounced back 3/4 dips · ~36 sold/day · normal · 48% relisted · yours sell in ~6h
-7. Scroll: KWYJIBO
+   3. Profit: ~3s 92c
+   - History: 72h low 30c | median 99c | high 17s 30c | last 24h (every 3h): 4s 0c, 2s 99c, 2s 98c, 2s 98c, 2s 90c, 1s 0c, 1s 0c, 40c · bounced back 3/4 dips · ~34 sold/day · normal · 48% relisted · yours sell in ~6h
+8. Scroll of Spirit II
+   1. Buy: up to 1 at 2s 53c or less (cheapest now 2s 0c)
+   2. Sell at: 2s 94c
+   3. Profit: ~79c
+   - History: 72h low 1s 0c | median 2s 94c | high 6s 93c | last 24h (every 3h): 5s 81c, 5s 25c, 5s 75c, 3s 94c, 3s 14c, 4s 50c, 4s 94c, 2s 0c · bounced back 9/9 dips · ~191 sold/day · normal · 31% relisted · yours sell in ~0h
+9. Scroll: KWYJIBO
    1. Buy: up to 4 at 16c or less (cheapest now 14c)
    2. Sell at: 19c
    3. Profit: ~13c
-   - History: 72h low 14c | median 23c | high 96c | last 24h (every 3h): 96c, 47c, 40c, 26c, 25c, 19c, 18c, 14c · bounced back 5/5 dips · ~176 sold/day · normal · 44% relisted · yours sell in ~4h
+   - History: 72h low 14c | median 23c | high 96c | last 24h (every 3h): 96c, 47c, 40c, 26c, 25c, 19c, 18c, 14c · bounced back 5/5 dips · ~169 sold/day · normal · 44% relisted · yours sell in ~5h
+10. Raw Rockscale Cod
+   1. Buy: up to 15 at 4c or less (cheapest now 4c)
+   2. Sell at: 5c
+   3. Profit: ~11c
+   - History: 72h low 4c | median 5c | high 67c | last 24h (every 3h): 5c, 4c, 5c, 50c, 15c, 6c, 5c, 4c · bounced back 27/27 dips · ~3916 sold/day · normal · 9% relisted · yours sell in ~0h
 
-Total: 11g 99s 47c spent, ~4g 49s 16c profit.
+Total: 11g 99s 17c spent, ~4g 52s 13c profit.
 
 ## Your holdings
 
@@ -82,11 +97,11 @@ Total: 11g 99s 47c spent, ~4g 49s 16c profit.
 
 ## Risky (profitable on paper, don't buy)
 
-- Opal Ring: now 3g 99s 99c · flags no-recovery
 - Crocolisk Steak: now 1s 49c · flags falling-24h
 - Toughened Leather Gloves: now 30s 0c · flags falling-24h, no-recovery, sticky
 - Thick Scale Shoulder Pads: now 40s 0c · flags sticky
 - Aquadynamic Fish Lens: now 16s 89c · flags no-recovery
 - Sword of Corruption: now 2g 34s 99c · flags falling-24h, sticky
+- Ghostweave Boots: now 2g 18s 95c · flags glut, no-recovery
 
 _Sales per day are estimated from listings that disappear between hourly snapshots, so cancels count as sales. Confirm prices in game._
